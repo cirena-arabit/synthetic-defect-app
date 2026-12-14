@@ -1,0 +1,17 @@
+# secrets - never commit
+.env
+*.key
+
+# local environment
+.venv/
+__pycache__/
+
+# generated output
+output/
+
+# photos and source data stay out of version control
+Bad Samples/
+Good Samples/
+More Defect Images/
+assets/
+*.xlsx

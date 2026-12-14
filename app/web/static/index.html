@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Synthetic Defect Generator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="brand">Synthetic Defect Generator</div>
+  <nav>
+    <button data-tab="photos" class="active">1 · Photos</button>
+    <button data-tab="generate">2 · Generate</button>
+    <button data-tab="runs">3 · Review runs</button>
+  </nav>
+  <div id="sys" class="sys"></div>
+</header>
+
+<div id="jobbar" class="jobbar hidden">
+  <div class="jobtext"><b id="jobkind"></b> <span id="jobstatus"></span> <span id="jobcount"></span></div>
+  <div class="bar"><div id="jobprog"></div></div>
+  <button id="jobstop" class="ghost">Stop</button>
+  <button id="joblogtoggle" class="ghost">Log</button>
+  <pre id="joblog" class="hidden"></pre>
+</div>
+
+<main>
+  <!-- PHOTOS -->
+  <section id="tab-photos" class="tab active">
+    <div class="toolbar">
+      <div class="lead">
+        <h1>Source photos</h1>
+        <p>Clean panels are used as bases, defect photos as sources. The automatic analysis is only a
+          first guess: click a photo to check it - confirm or fix each defect's type, remove wrong
+          boxes, draw missed ones, and check the panel outline on clean photos. Only checked photos
+          are used for generating.</p>
+      </div>
+      <div class="actions">
+        <label class="btn ghost">Upload clean…<input type="file" id="upClean" accept="image/*" multiple hidden></label>
+        <label class="btn ghost">Upload defect…<input type="file" id="upDefect" accept="image/*" multiple hidden></label>
+        <button id="analyzeBtn">Analyze new photos</button>
+        <button id="outlineBtn" class="ghost" title="Free, runs on this computer's GPU">Auto-outline defects</button>
+      </div>
+    </div>
+    <div class="filters">
+      <span id="photoCounts" class="muted"></span>
+      <div class="seg" id="photoFilter">
+        <button data-f="all" class="on">All</button>
+        <button data-f="check">Needs a check</button>
+        <button data-f="outline">Outlines to check</button>
+        <button data-f="clean">Clean</button>
+        <button data-f="defect">Defect</button>
+        <button data-f="new">Not analyzed</button>
+      </div>
+    </div>
+    <div id="photoGrid" class="grid"></div>
+  </section>
+
+  <!-- GENERATE -->
+  <section id="tab-generate" class="tab">
+    <div class="toolbar"><div class="lead">
+      <h1>Generate from the master defect plan</h1>
+      <p>Pick which scenarios to make. Each scenario's zone, orientation and size come from
+        the plan; the defect is taken from a source photo of the same type.</p>
+    </div></div>
+    <div class="gen">
+      <div class="panel">
+        <h3>Scenarios</h3>
+        <label>Defect types</label>
+        <div id="typeChecks" class="checks"></div>
+        <label>Faces</label>
+        <div id="faceChecks" class="checks"></div>
+        <label for="scIds">Scenario IDs or prefixes <span class="muted">(optional, comma-separated)</span></label>
+        <input id="scIds" placeholder="e.g. MAT-001, MAT-005-C04">
+        <label for="count">Images per scenario <span class="muted">(blank = plan's quantity)</span></label>
+        <input id="count" type="number" min="1" max="50" placeholder="plan">
+        <h3>How defects are made</h3>
+        <p class="small muted">Your real defect is cut out of its photo and placed on a real clean panel
+          (zone, orientation, size and pattern from the plan). It takes on that panel's lighting; nothing
+          else in the photo changes and no AI draws any pixels.</p>
+        <label for="placement">Where defects go</label>
+        <select id="placement">
+          <option value="both">Own panel or a clean panel of the same color (recommended)</option>
+          <option value="same-panel">Only on its own panel (most realistic)</option>
+          <option value="same-material">Only on clean panels of the same color</option>
+        </select>
+        <label for="planColor">Plan's panel color</label>
+        <select id="planColor">
+          <option value="prefer">Use the scenario's color when there is a defect on it (recommended)</option>
+          <option value="strict">Only the scenario's color (skip the scenario otherwise)</option>
+          <option value="ignore">Ignore the plan's color</option>
+        </select>
+        <div class="row">
+          <button id="dryBtn" class="ghost">Check plan</button>
+          <button id="genBtn">Generate</button>
+        </div>
+        <p class="muted small">Free: everything runs on this computer. The paid API is not used by the app.</p>
+      </div>
+      <div class="panel grow">
+        <h3>What you can make <span class="muted small">(confirmed defects by panel color)</span></h3>
+        <div id="coverage" class="tablewrap"><p class="muted small">loading…</p></div>
+        <h3>Matching scenarios <span id="scCount" class="muted"></span></h3>
+        <div class="tablewrap"><table id="scTable"><thead><tr>
+          <th>ID</th><th>Type</th><th>Appearance</th><th>Face</th><th>Zone</th><th>Orientation</th><th>Size</th><th>CAT</th><th>Qty</th>
+        </tr></thead><tbody></tbody></table></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RUNS -->
+  <section id="tab-runs" class="tab">
+    <div class="toolbar"><div class="lead">
+      <h1>Review generated images</h1>
+      <p>Mark each image <b>✓ Looks real</b> or <b>✕ Reject</b>; only approved images go into the download.
+        Tip: "Review one by one" goes through them full screen with keyboard shortcuts.</p>
+    </div></div>
+    <div class="runs">
+      <div class="panel runlist" id="runList"></div>
+      <div class="panel grow" id="runDetail"><p class="muted">Pick a run.</p></div>
+    </div>
+  </section>
+</main>
+
+<div id="editor" class="editor hidden">
+  <div id="edPhoto" class="edphoto"></div>
+  <aside id="edSide" class="edside"></aside>
+</div>
+<div id="viewer" class="viewer hidden">
+  <div class="vtop">
+    <div class="vinfo"><b id="vPos"></b> <span id="vCap"></span></div>
+    <div class="seg" id="vWhich"><button data-w="after">New image</button><button data-w="before">Original</button></div>
+    <label class="vchk"><input type="checkbox" id="vBox" checked> Red box</label>
+    <span class="vote"><button id="vYes">✓ Looks real</button><button id="vNo">✕ Reject</button></span>
+    <button id="vClose" class="ghost">Close</button>
+  </div>
+  <div class="vstage">
+    <button id="vPrev" class="vnav" title="Previous (←)">‹</button>
+    <div class="vimg"><div class="vwrap"><img id="viewerImg" alt="" title="Click to flip between new image and original"><span id="vTag" class="rtag"></span></div></div>
+    <button id="vNext" class="vnav" title="Next (→)">›</button>
+  </div>
+  <div class="vkeys">Keys: <kbd>A</kbd> looks real · <kbd>R</kbd> reject (both jump to the next one) · <kbd>Space</kbd> flip new / original · <kbd>B</kbd> red box · <kbd>←</kbd> <kbd>→</kbd> previous / next · <kbd>Esc</kbd> close</div>
+</div>
+<script src="shapes.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
