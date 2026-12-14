@@ -1,0 +1,29 @@
+{
+  "scenarios": [
+    "MAT-063-C01",
+    "MAT-063-C02",
+    "MAT-063-C03",
+    "MAT-001-C01",
+    "MAT-001-C02"
+  ],
+  "types": null,
+  "faces": null,
+  "max_scenarios": null,
+  "count": 1,
+  "method": [
+    "openai"
+  ],
+  "analyzer": "local",
+  "allow_paid": true,
+  "strength": 0.5,
+  "quality": "low",
+  "allow_text_only": false,
+  "clean": null,
+  "defect": null,
+  "min_change": 4.0,
+  "workers": 1,
+  "seed": 1,
+  "confirmed_only": true,
+  "no_analyze": true,
+  "dry_run": false
+}

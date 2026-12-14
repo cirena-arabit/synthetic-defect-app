@@ -1,0 +1,4724 @@
+{
+ "1673048d763e4d156115be8f0ff2f56aeb7a6c75": {
+  "file": "Good Samples\\IMG_4872.jpg",
+  "size": [
+   2214,
+   2951
+  ],
+  "kind": "clean",
+  "front_face": [
+   [
+    128,
+    543
+   ],
+   [
+    2214,
+    543
+   ],
+   [
+    2214,
+    2349
+   ],
+   [
+    155,
+    2432
+   ]
+  ],
+  "edge": [
+   [
+    190,
+    505
+   ],
+   [
+    2214,
+    508
+   ],
+   [
+    2214,
+    543
+   ],
+   [
+    128,
+    543
+   ]
+  ],
+  "panel_color": "off-white textured laminate",
+  "defects": [],
+  "notes": "The right side of the panel is cropped by the photo frame.",
+  "model": "gpt-5.5",
+  "refined": true
+ },
+ "6416b695bb13f9cd6198cbd9b98dc46fbc994b34": {
+  "file": "Bad Samples\\IMG_4856.jpg",
+  "size": [
+   2214,
+   2951
+  ],
+  "kind": "defect",
+  "front_face": [
+   [
+    0,
+    97
+   ],
+   [
+    2214,
+    124
+   ],
+   [
+    2214,
+    2668
+   ],
+   [
+    0,
+    2730
+   ]
+  ],
+  "edge": null,
+  "panel_color": "light gray woven fabric-like laminate pattern",
+  "defects": [
+   {
+    "type": "Deep Cut into Phenolic",
+    "box": [
+     321,
+     1892,
+     916,
+     2004
+    ],
+    "on": "front_face",
+    "description": "Elongated gouge with dark exposed material near lower left-center.",
+    "confidence": 0.86,
+    "box_coarse": [
+     321,
+     1965,
+     906,
+     2107
+    ]
+   },
+   {
+    "type": "Chips",
+    "box": [
+     1496,
+     2229,
+     1580,
+     2373
+    ],
+    "on": "front_face",
+    "description": "Small chip or puncture with brown exposed core near lower right-center.",
+    "confidence": 0.76,
+    "box_coarse": [
+     1448,
+     2269,
+     1521,
+     2399
+    ]
+   }
+  ],
+  "notes": "Panel face fills most of the image with dark background bands at top and bottom.",
+  "model": "gpt-5.5",
+  "refined": true
+ },
+ "1673048d763e4d156115be8f0ff2f56aeb7a6c75:local": {
+  "file": "Good Samples\\IMG_4872.jpg",
+  "size": [
+   2214,
+   2951
+  ],
+  "kind": "clean",
+  "front_face": [
+   [
+    148,
+    546
+   ],
+   [
+    2198,
+    553
+   ],
+   [
+    2198,
+    2350
+   ],
+   [
+    155,
+    2412
+   ]
+  ],
+  "edge": null,
+  "panel_color": "",
+  "defects": [],
+  "notes": "local: 1 boxes, 0 defects",
+  "model": "local",
+  "refined": true
+ },
+ "6416b695bb13f9cd6198cbd9b98dc46fbc994b34:local": {
+  "file": "Bad Samples\\IMG_4856.jpg",
+  "size": [
+   2214,
+   2951
+  ],
+  "kind": "defect",
+  "front_face": [
+   [
+    37,
+    96
+   ],
+   [
+    2198,
+    129
+   ],
+   [
+    2176,
+    2626
+   ],
+   [
+    37,
+    2575
+   ]
+  ],
+  "edge": null,
+  "panel_color": "",
+  "defects": [
+   {
+    "type": "Surface Bumps",
+    "box": [
+     1488,
+     2226,
+     1584,
+     2365
+    ],
+    "on": "front_face",
+    "description": "surface bumps",
+    "confidence": 0.582
+   },
+   {
+    "type": "Discoloration",
+    "box": [
+     322,
+     1884,
+     926,
+     2011
+    ],
+    "on": "front_face",
+    "description": "discoloration",
+    "confidence": 0.566
+   }
+  ],
+  "notes": "local: 3 boxes, 2 defects",
+  "model": "local",
+  "refined": true
+ },
+ "36f3bac9dc0324e6a228c76b0273051a132ae48c:local": {
+  "file": "Good Samples\\IMG_4813.jpg",
+  "size": [
+   2214,
+   2951
+  ],
+  "kind": "clean",
+  "front_face": [
+   [
+    15,
+    513
+   ],
+   [
+    2184,
+    491
+   ],
+   [
+    2125,
+    2398
+   ],
+   [
+    15,
+    2560
+   ]
+  ],
+  "edge": null,
+  "panel_color": "",
+  "defects": [],
+  "notes": "local: 1 boxes, 0 defects",
+  "model": "local",
+  "refined": true
+ },
+ "fa04b001dd03e0cc7783e16933470760f1fca995:local": {
+  "file": "Good Samples\\IMG_4814.jpg",
+  "size": [
+   2214,
+   2951
+  ],
+  "kind": "clean",
+  "front_face": [
+   [
+    0,
+    301
+   ],
+   [
+    2124,
+    239
+   ],
+   [
+    2198,
+    2818
+   ],
+   [
+    15,
+    2881
+   ]
+  ],
+  "edge": null,
+  "panel_color": "",
+  "defects": [],
+  "notes": "local: 1 boxes, 0 defects",
+  "model": "local",
+  "refined": true
+ },
+ "17d9c5c3dc66dd5a2208961a3180ddfff50d4c32:local": {
+  "file": "Good Samples\\IMG_4815.jpg",
+  "size": [
+   2214,
+   2951
+  ],
+  "kind": "clean",
+  "front_face": [
+   [
+    0,
+    253
+   ],
+   [
+    2167,
+    213
+   ],
+   [
+    2210,
+    2617
+   ],
+   [
+    14,
+    2656
+   ]
+  ],
+  "edge": null,
+  "panel_color": "",
+  "defects": [],
+  "notes": "local: 1 boxes, 0 defects",
+  "model": "local",
+  "refined": true
+ },
+ "911f7a0fe704536df04499401a13f50bd13c2a3a:local": {
+  "file": "Good Samples\\IMG_4820.jpg",
+  "size": [
+   2214,
+   2951
+  ],
+  "kind": "clean",
+  "front_face": [
+   [
+    63,
+    199
+   ],
+   [
+    2187,
+    225
+   ],
+   [
+    2106,
+    2704
+   ],
+   [
+    15,
+    2660
+   ]
+  ],
+  "edge": null,
+  "panel_color": "",
+  "defects": [],
+  "notes": "local: 1 boxes, 0 defects",
+  "model": "local",
+  "refined": true
+ },
+ "56ff5e74aeab01872492512fad5c0a50fb1e0ead:local": {
+  "file": "Good Samples\\IMG_4821.jpg",
+  "size": [
+   2214,
+   2951
+  ],
+  "kind": "clean",
+  "front_face": [
+   [
+    16,
+    191
+   ],
+   [
+    2203,
+    199
+   ],
+   [
+    2193,
+    2846
+   ],
+   [
+    6,
+    2838
+   ]
+  ],
+  "edge": null,
+  "panel_color": "",
+  "defects": [],
+  "notes": "local: 1 boxes, 0 defects",
+  "model": "local",
+  "refined": true
+ },
+ "f06a17b8d703aa9be3edff11f6db3994b9580fbc:local": {
+  "file": "Good Samples\\IMG_4825.jpg",
+  "size": [
+   2951,
+   2214
+  ],
+  "kind": "clean",
+  "front_face": [
+   [
+    66,
+    111
+   ],
+   [
+    2770,
+    111
+   ],
+   [
+    2770,
+    2191
+   ],
+   [
+    66,
+    2191
+   ]
+  ],
+  "edge": null,
+  "panel_color": "",
+  "defects": [],
+  "notes": "local: 1 boxes, 0 defects",
+  "model": "local",
+  "refined": true
+ },
+ "7e5bd7209022eb1588e424d5376316b4ece92015:local": {
+  "file": "Good Samples\\IMG_4826.jpg",
+  "size": [
+   2951,
+   2214
+  ],
+  "kind": "clean",
+  "front_face": [
+   [
+    147,
+    329
+   ],
+   [
+    2860,
+    336
+   ],
+   [
+    2855,
+    2193
+   ],
+   [
+    142,
+    2186
+   ]
+  ],
+  "edge": null,
+  "panel_color": "",
+  "defects": [],
+  "notes": "local: 1 boxes, 0 defects",
+  "model": "local",
+  "refined": true
+ },
+ "74ca3840691c7aa25e61621f88aa717b9a865cf8:local": {
+  "file": "Good Samples\\IMG_4829.jpg",
+  "size": [
+   2214,
+   2951
+  ],
+  "kind": "clean",
+  "front_face": [
+   [
+    22,
+    15
+   ],
+   [
+    2202,
+    37
+   ],
+   [
+    2191,
+    439
+   ],
+   [
+    4,
+    520
+   ]
+  ],
+  "edge": null,
+  "panel_color": "",
+  "defects": [],
+  "notes": "local: 2 boxes, 0 defects",
+  "model": "local",
+  "refined": true
+ },
+ "e0f4c3e0a70e3c12aafbbd85e04448e63a4b0237:local": {
+  "file": "Good Samples\\IMG_4835.jpg",
+  "size": [
+   2214,
+   2951
+  ],
+  "kind": "clean",
+  "front_face": [
+   [
+    48,
+    1158
+   ],
+   [
+    1881,
+    1007
+   ],
+   [
+    1988,
+    1671
+   ],
+   [
+    11,
+    1826
+   ]
+  ],
+  "edge": null,
+  "panel_color": "",
+  "defects": [],
+  "notes": "local: 2 boxes, 0 defects",
+  "model": "local",
+  "refined": true
+ },
+ "44c4f97b07debb49ae7a171468f2d8dfc5737d41:local": {
+  "file": "Good Samples\\IMG_4841.jpg",
+  "size": [
+   2214,
+   2951
+  ],
+  "kind": "clean",
+  "front_face": null,
+  "edge": null,
+  "panel_color": "",
+  "defects": [],
+  "notes": "local: 2 boxes, 0 defects",
+  "model": "local",
+  "refined": true
+ },
+ "ac67f742fb39b0e261ef0ecbea81d46e1908c93a:local": {
+  "file": "Good Samples\\IMG_4844.jpg",
+  "size": [
+   2214,
+   2951
+  ],
+  "kind": "clean",
+  "front_face": [
+   [
+    310,
+    277
+   ],
+   [
+    2198,
+    280
+   ],
+   [
+    2198,
+    2748
+   ],
+   [
+    328,
+    2778
+   ]
+  ],
+  "edge": null,
+  "panel_color": "",
+  "defects": [],
+  "notes": "local: 3 boxes, 0 defects",
+  "model": "local",
+  "refined": true
+ },
+ "7810de6ee818eeb112d9cc5c43408288fc46d27c:local": {
+  "file": "Good Samples\\IMG_4845.jpg",
+  "size": [
+   2214,
+   2951
+  ],
+  "kind": "clean",
+  "front_face": [
+   [
+    231,
+    118
+   ],
+   [
+    2185,
+    105
+   ],
+   [
+    2201,
+    2418
+   ],
+   [
+    247,
+    2431
+   ]
+  ],
+  "edge": null,
+  "panel_color": "",
+  "defects": [],
+  "notes": "local: 2 boxes, 0 defects",
+  "model": "local",
+  "refined": true
+ },
+ "e445d6f31ab7a01336f44215a6cfc9fd21df3f3a:local": {
+  "file": "Good Samples\\IMG_4846.jpg",
+  "size": [
+   2214,
+   2951
+  ],
+  "kind": "clean",
+  "front_face": [
+   [
+    36,
+    434
+   ],
+   [
+    2150,
+    399
+   ],
+   [
+    2191,
+    2859
+   ],
+   [
+    77,
+    2894
+   ]
+  ],
+  "edge": null,
+  "panel_color": "",
+  "defects": [],
+  "notes": "local: 3 boxes, 0 defects",
+  "model": "local",
+  "refined": true
+ },
+ "a9efdf6489470d53b061f1bcc22b697943698ce9:local": {
+  "file": "Good Samples\\IMG_4849.jpg",
+  "size": [
+   2214,
+   2951
+  ],
+  "kind": "clean",
+  "front_face": [
+   [
+    33,
+    1118
+   ],
+   [
+    1605,
+    1022
+   ],
+   [
+    1649,
+    1697
+   ],
+   [
+    4,
+    1789
+   ]
+  ],
+  "edge": null,
+  "panel_color": "",
+  "defects": [],
+  "notes": "local: 1 boxes, 0 defects",
+  "model": "local",
+  "refined": true
+ },
+ "4c45117df1b9a3b63961958c80bc3c8c19824df5:local": {
+  "file": "Good Samples\\IMG_4853.jpg",
+  "size": [
+   2214,
+   2951
+  ],
+  "kind": "clean",
+  "front_face": null,
+  "edge": null,
+  "panel_color": "",
+  "defects": [],
+  "notes": "local: 2 boxes, 0 defects",
+  "model": "local",
+  "refined": true
+ },
+ "a75f5177bebb87efa146ad3a80310ea38d4fc6b8:local": {
+  "file": "Good Samples\\IMG_4868.jpg",
+  "size": [
+   2214,
+   2951
+  ],
+  "kind": "clean",
+  "front_face": [
+   [
+    240,
+    819
+   ],
+   [
+    2191,
+    789
+   ],
+   [
+    2187,
+    2132
+   ],
+   [
+    255,
+    2147
+   ]
+  ],
+  "edge": null,
+  "panel_color": "",
+  "defects": [],
+  "notes": "local: 1 boxes, 0 defects",
+  "model": "local",
+  "refined": true
+ },
+ "6702542adfcf39001b7ab0a66f85c19e39254be7:local": {
+  "file": "Good Samples\\IMG_4869.jpg",
+  "size": [
+   2214,
+   2951
+  ],
+  "kind": "clean",
+  "front_face": [
+   [
+    89,
+    756
+   ],
+   [
+    2195,
+    741
+   ],
+   [
+    2151,
+    2438
+   ],
+   [
+    18,
+    2505
+   ]
+  ],
+  "edge": null,
+  "panel_color": "",
+  "defects": [],
+  "notes": "local: 1 boxes, 0 defects",
+  "model": "local",
+  "refined": true
+ },
+ "04c8bbfcef91a652e2304f3daa7a846b6926ff7c:local": {
+  "file": "Good Samples\\IMG_4870.jpg",
+  "size": [
+   2214,
+   2951
+  ],
+  "kind": "clean",
+  "front_face": [
+   [
+    922,
+    454
+   ],
+   [
+    2195,
+    491
+   ],
+   [
+    2191,
+    2468
+   ],
+   [
+    937,
+    2497
+   ]
+  ],
+  "edge": null,
+  "panel_color": "",
+  "defects": [],
+  "notes": "local: 2 boxes, 0 defects",
+  "model": "local",
+  "refined": true
+ },
+ "2276a53fc5b53fe9650ef8f3984283273eba5049:local": {
+  "file": "Good Samples\\IMG_4871.jpg",
+  "size": [
+   2214,
+   2951
+  ],
+  "kind": "clean",
+  "front_face": [
+   [
+    7,
+    491
+   ],
+   [
+    2191,
+    472
+   ],
+   [
+    2169,
+    2682
+   ],
+   [
+    74,
+    2652
+   ]
+  ],
+  "edge": null,
+  "panel_color": "",
+  "defects": [],
+  "notes": "local: 1 boxes, 0 defects",
+  "model": "local",
+  "refined": true
+ },
+ "5c4e587ed30da23fc4f2e11d2ac27e5f3e72dcd7:local": {
+  "file": "Good Samples\\IMG_4873.jpg",
+  "size": [
+   2214,
+   2951
+  ],
+  "kind": "clean",
+  "front_face": [
+   [
+    173,
+    535
+   ],
+   [
+    2191,
+    516
+   ],
+   [
+    2187,
+    2383
+   ],
+   [
+    170,
+    2390
+   ]
+  ],
+  "edge": null,
+  "panel_color": "",
+  "defects": [],
+  "notes": "local: 1 boxes, 0 defects",
+  "model": "local",
+  "refined": true
+ },
+ "4969b250d252fca6bba3c6fba78a509c0f40a1eb:local": {
+  "file": "Bad Samples\\IMG_4778.jpg",
+  "size": [
+   2214,
+   2951
+  ],
+  "kind": "defect",
+  "front_face": [
+   [
+    885,
+    0
+   ],
+   [
+    2213,
+    789
+   ],
+   [
+    1504,
+    2787
+   ],
+   [
+    0,
+    1845
+   ]
+  ],
+  "edge": null,
+  "panel_color": "",
+  "defects": [
+   {
+    "type": "Burns",
+    "box": [
+     988,
+     1329,
+     1072,
+     1479
+    ],
+    "on": "front_face",
+    "description": "burns",
+    "confidence": 0.303
+   }
+  ],
+  "notes": "local: 2 boxes, 1 defects",
+  "model": "local",
+  "refined": true
+ },
+ "c80240a2a78d8e259d6f7990229383f801bd2e44:local": {
+  "file": "Bad Samples\\IMG_4779.jpg",
+  "size": [
+   2214,
+   2951
+  ],
+  "kind": "defect",
+  "front_face": [
+   [
+    7,
+    11
+   ],
+   [
+    2195,
+    11
+   ],
+   [
+    2195,
+    2191
+   ],
+   [
+    7,
+    2191
+   ]
+  ],
+  "edge": null,
+  "panel_color": "",
+  "defects": [
+   {
+    "type": "Surface Bumps",
+    "box": [
+     997,
+     1485,
+     1054,
+     1600
+    ],
+    "on": "front_face",
+    "description": "surface bumps",
+    "confidence": 0.33
+   }
+  ],
+  "notes": "local: 2 boxes, 1 defects",
+  "model": "local",
+  "refined": true
+ },
+ "bc9db6006837e83acac53868f3d39acdcfddf463:local": {
+  "file": "Bad Samples\\IMG_4780.jpg",
+  "size": [
+   2214,
+   2951
+  ],
+  "kind": "defect",
+  "front_face": [
+   [
+    22,
+    258
+   ],
+   [
+    2203,
+    274
+   ],
+   [
+    2187,
+    2425
+   ],
+   [
+    6,
+    2409
+   ]
+  ],
+  "edge": null,
+  "panel_color": "",
+  "defects": [],
+  "notes": "local: 1 boxes, 0 defects",
+  "model": "local",
+  "refined": true
+ },
+ "b5e7756ad8ec5c17d8968b12cacccbc27c59ceaa:local": {
+  "file": "Bad Samples\\IMG_4781.jpg",
+  "size": [
+   2214,
+   2951
+  ],
+  "kind": "defect",
+  "front_face": [
+   [
+    66,
+    22
+   ],
+   [
+    2151,
+    177
+   ],
+   [
+    2198,
+    1582
+   ],
+   [
+    7,
+    1678
+   ]
+  ],
+  "edge": null,
+  "panel_color": "",
+  "defects": [
+   {
+    "type": "Blemishes",
+    "box": [
+     7,
+     1226,
+     2206,
+     1353
+    ],
+    "on": "front_face",
+    "description": "blemishes",
+    "confidence": 0.365
+   }
+  ],
+  "notes": "local: 2 boxes, 1 defects",
+  "model": "local",
+  "refined": true
+ },
+ "c313beafa7e4b83d5568d070fa55438f643deddd:local": {
+  "file": "Bad Samples\\IMG_4786.JPG",
+  "size": [
+   3024,
+   4032
+  ],
+  "kind": "defect",
+  "front_face": [
+   [
+    431,
+    0
+   ],
+   [
+    3023,
+    1000
+   ],
+   [
+    2640,
+    3650
+   ],
+   [
+    0,
+    2567
+   ]
+  ],
+  "edge": null,
+  "panel_color": "",
+  "defects": [
+   {
+    "type": "Blemishes",
+    "box": [
+     1386,
+     2066,
+     1846,
+     2505
+    ],
+    "on": "front_face",
+    "description": "blemishes",
+    "confidence": 0.403
+   },
+   {
+    "type": "Blemishes",
+    "box": [
+     1374,
+     1909,
+     2042,
+     2522
+    ],
+    "on": "front_face",
+    "description": "blemishes",
+    "confidence": 0.443
+   }
+  ],
+  "notes": "local: 3 boxes, 2 defects",
+  "model": "local",
+  "refined": true
+ },
+ "76aecf47914dc261835c0bc43a023994221be193:local": {
+  "file": "Bad Samples\\IMG_4787.JPG",
+  "size": [
+   3024,
+   4032
+  ],
+  "kind": "defect",
+  "front_face": [
+   [
+    22,
+    0
+   ],
+   [
+    3023,
+    96
+   ],
+   [
+    2944,
+    3473
+   ],
+   [
+    0,
+    3368
+   ]
+  ],
+  "edge": null,
+  "panel_color": "",
+  "defects": [
+   {
+    "type": "Surface Bumps",
+    "box": [
+     1150,
+     1868,
+     1628,
+     2647
+    ],
+    "on": "front_face",
+    "description": "surface bumps",
+    "confidence": 0.44
+   }
+  ],
+  "notes": "local: 2 boxes, 1 defects",
+  "model": "local",
+  "refined": true
+ },
+ "b7e140903c9518870fece02167b609cdc22a2cfb:local": {
+  "file": "Bad Samples\\IMG_4788.JPG",
+  "size": [
+   3024,
+   4032
+  ],
+  "kind": "defect",
+  "front_face": [
+   [
+    1,
+    2
+   ],
+   [
+    3022,
+    2
+   ],
+   [
+    3022,
+    4029
+   ],
+   [
+    1,
+    4029
+   ]
+  ],
+  "edge": null,
+  "panel_color": "",
+  "defects": [
+   {
+    "type": "Blemishes",
+    "box": [
+     521,
+     1832,
+     1821,
+     2767
+    ],
+    "on": "front_face",
+    "description": "blemishes",
+    "confidence": 0.408
+   }
+  ],
+  "notes": "local: 2 boxes, 1 defects",
+  "model": "local",
+  "refined": true
+ },
+ "dc5db56a35417acbcedbe1a3d834b4979bb7f86a:local": {
+  "file": "Bad Samples\\IMG_4789.JPG",
+  "size": [
+   3024,
+   4032
+  ],
+  "kind": "defect",
+  "front_face": null,
+  "edge": null,
+  "panel_color": "",
+  "defects": [
+   {
+    "type": "Burns",
+    "box": [
+     978,
+     2195,
+     1610,
+     2715
+    ],
+    "on": "front_face",
+    "description": "burns",
+    "confidence": 0.498
+   }
+  ],
+  "notes": "local: 1 boxes, 1 defects",
+  "model": "local",
+  "refined": true
+ },
+ "0fdf5286d2ca10edf6bffa2123c2b84dd2a7ac53:local": {
+  "file": "Bad Samples\\IMG_4791.JPG",
+  "size": [
+   3024,
+   4032
+  ],
+  "kind": "defect",
+  "front_face": [
+   [
+    5,
+    1371
+   ],
+   [
+    2137,
+    1391
+   ],
+   [
+    2021,
+    2591
+   ],
+   [
+    25,
+    2606
+   ]
+  ],
+  "edge": null,
+  "panel_color": "",
+  "defects": [
+   {
+    "type": "Surface Bumps",
+    "box": [
+     10,
+     1005,
+     2605,
+     1421
+    ],
+    "on": "front_face",
+    "description": "surface bumps",
+    "confidence": 0.41
+   }
+  ],
+  "notes": "local: 2 boxes, 1 defects",
+  "model": "local",
+  "refined": true
+ },
+ "72c9f511089643e09f8b8d01dc7a1109ade6e9b7:local": {
+  "file": "Bad Samples\\IMG_4811.JPG",
+  "size": [
+   3024,
+   4032
+  ],
+  "kind": "defect",
+  "front_face": [
+   [
+    81,
+    811
+   ],
+   [
+    2984,
+    403
+   ],
+   [
+    2999,
+    2706
+   ],
+   [
+    726,
+    3881
+   ]
+  ],
+  "edge": null,
+  "panel_color": "",
+  "defects": [],
+  "notes": "local: 1 boxes, 0 defects",
+  "model": "local",
+  "refined": true
+ },
+ "0a0917df12c51d1c38d9f4a8392a573dcd8d7762:local": {
+  "file": "Bad Samples\\IMG_4812.JPG",
+  "size": [
+   3024,
+   4032
+  ],
+  "kind": "defect",
+  "front_face": [
+   [
+    1018,
+    171
+   ],
+   [
+    1018,
+    171
+   ],
+   [
+    1754,
+    4031
+   ],
+   [
+    1754,
+    4031
+   ]
+  ],
+  "edge": null,
+  "panel_color": "",
+  "defects": [],
+  "notes": "local: 1 boxes, 0 defects",
+  "model": "local",
+  "refined": true
+ },
+ "03c8b7bae3d637aeac277144fcd5cfb2b8ba10fe:local": {
+  "file": "Bad Samples\\IMG_4816.jpg",
+  "size": [
+   2214,
+   2951
+  ],
+  "kind": "defect",
+  "front_face": [
+   [
+    11,
+    11
+   ],
+   [
+    2195,
+    11
+   ],
+   [
+    2195,
+    2929
+   ],
+   [
+    11,
+    2929
+   ]
+  ],
+  "edge": null,
+  "panel_color": "",
+  "defects": [],
+  "notes": "local: 1 boxes, 0 defects",
+  "model": "local",
+  "refined": true
+ },
+ "e6388787371174775a8970326ceae3ba6b6fe438:local": {
+  "file": "Bad Samples\\IMG_4817.jpg",
+  "size": [
+   2214,
+   2951
+  ],
+  "kind": "defect",
+  "front_face": [
+   [
+    33,
+    30
+   ],
+   [
+    1737,
+    7
+   ],
+   [
+    1387,
+    2527
+   ],
+   [
+    11,
+    2195
+   ]
+  ],
+  "edge": null,
+  "panel_color": "",
+  "defects": [],
+  "notes": "local: 1 boxes, 0 defects",
+  "model": "local",
+  "refined": true
+ },
+ "a189d2e5226293ed09e4e88e53e85664cce2800c:local": {
+  "file": "Bad Samples\\IMG_4818.jpg",
+  "size": [
+   2214,
+   2951
+  ],
+  "kind": "defect",
+  "front_face": [
+   [
+    7,
+    63
+   ],
+   [
+    2202,
+    424
+   ],
+   [
+    2198,
+    2195
+   ],
+   [
+    15,
+    1405
+   ]
+  ],
+  "edge": null,
+  "panel_color": "",
+  "defects": [],
+  "notes": "local: 1 boxes, 0 defects",
+  "model": "local",
+  "refined": true
+ },
+ "5ee8beca6f85ef8e43e1b7407faa80118b9427bc:local": {
+  "file": "Bad Samples\\IMG_4819.jpg",
+  "size": [
+   2214,
+   2951
+  ],
+  "kind": "defect",
+  "front_face": [
+   [
+    0,
+    938
+   ],
+   [
+    1578,
+    85
+   ],
+   [
+    2213,
+    2501
+   ],
+   [
+    514,
+    2950
+   ]
+  ],
+  "edge": null,
+  "panel_color": "",
+  "defects": [],
+  "notes": "local: 1 boxes, 0 defects",
+  "model": "local",
+  "refined": true
+ },
+ "a461df90917efbfd0ac15c6879abcbc726b0d470:local": {
+  "file": "Bad Samples\\IMG_4822.jpg",
+  "size": [
+   2214,
+   2951
+  ],
+  "kind": "defect",
+  "front_face": [
+   [
+    0,
+    1283
+   ],
+   [
+    1697,
+    123
+   ],
+   [
+    2213,
+    2190
+   ],
+   [
+    1139,
+    2950
+   ]
+  ],
+  "edge": null,
+  "panel_color": "",
+  "defects": [
+   {
+    "type": "Chips",
+    "box": [
+     1289,
+     1689,
+     1371,
+     1769
+    ],
+    "on": "front_face",
+    "description": "chips",
+    "confidence": 0.48
+   },
+   {
+    "type": "Surface Bumps",
+    "box": [
+     855,
+     1,
+     1218,
+     240
+    ],
+    "on": "front_face",
+    "description": "surface bumps",
+    "confidence": 0.452
+   }
+  ],
+  "notes": "local: 3 boxes, 2 defects",
+  "model": "local",
+  "refined": true
+ },
+ "d5bc3a5ec5ceb5d39306d4d9862a9457f8ec3ee7:local": {
+  "file": "Bad Samples\\IMG_4823.jpg",
+  "size": [
+   2214,
+   2951
+  ],
+  "kind": "defect",
+  "front_face": [
+   [
+    0,
+    839
+   ],
+   [
+    1562,
+    0
+   ],
+   [
+    2213,
+    2032
+   ],
+   [
+    1018,
+    2950
+   ]
+  ],
+  "edge": null,
+  "panel_color": "",
+  "defects": [
+   {
+    "type": "Discoloration",
+    "box": [
+     1136,
+     1264,
+     1229,
+     1353
+    ],
+    "on": "front_face",
+    "description": "discoloration",
+    "confidence": 0.385
+   }
+  ],
+  "notes": "local: 2 boxes, 1 defects",
+  "model": "local",
+  "refined": true
+ },
+ "ffb46f9f4c0ec3657c10f408a9d87beac522756b:local": {
+  "file": "Bad Samples\\IMG_4824.jpg",
+  "size": [
+   2214,
+   2951
+  ],
+  "kind": "defect",
+  "front_face": [
+   [
+    14,
+    10
+   ],
+   [
+    2204,
+    10
+   ],
+   [
+    2204,
+    2934
+   ],
+   [
+    14,
+    2934
+   ]
+  ],
+  "edge": null,
+  "panel_color": "",
+  "defects": [],
+  "notes": "local: 1 boxes, 0 defects",
+  "model": "local",
+  "refined": true
+ },
+ "afa6cc2ef469812f515fbb171fdc8002b8739bca:local": {
+  "file": "Bad Samples\\IMG_4827.jpg",
+  "size": [
+   2214,
+   2951
+  ],
+  "kind": "defect",
+  "front_face": [
+   [
+    11,
+    7
+   ],
+   [
+    2184,
+    7
+   ],
+   [
+    2184,
+    2933
+   ],
+   [
+    11,
+    2933
+   ]
+  ],
+  "edge": null,
+  "panel_color": "",
+  "defects": [],
+  "notes": "local: 1 boxes, 0 defects",
+  "model": "local",
+  "refined": true
+ },
+ "043ed21543f52120d6ec4f9ee338494930afb682:local": {
+  "file": "Bad Samples\\IMG_4828.jpg",
+  "size": [
+   2214,
+   2951
+  ],
+  "kind": "defect",
+  "front_face": [
+   [
+    229,
+    26
+   ],
+   [
+    1819,
+    18
+   ],
+   [
+    1863,
+    2671
+   ],
+   [
+    22,
+    2708
+   ]
+  ],
+  "edge": null,
+  "panel_color": "",
+  "defects": [
+   {
+    "type": "Discoloration",
+    "box": [
+     1152,
+     441,
+     1491,
+     801
+    ],
+    "on": "front_face",
+    "description": "discoloration",
+    "confidence": 0.443
+   },
+   {
+    "type": "Surface Bumps",
+    "box": [
+     1174,
+     1813,
+     1610,
+     2194
+    ],
+    "on": "front_face",
+    "description": "surface bumps",
+    "confidence": 0.627
+   }
+  ],
+  "notes": "local: 3 boxes, 2 defects",
+  "model": "local",
+  "refined": true
+ },
+ "b46a1f31b8e62c5cd16930a13c1be0decedb5881:local": {
+  "file": "Bad Samples\\IMG_4830.jpg",
+  "size": [
+   2214,
+   2951
+  ],
+  "kind": "defect",
+  "front_face": [
+   [
+    4,
+    155
+   ],
+   [
+    2198,
+    155
+   ],
+   [
+    2198,
+    1999
+   ],
+   [
+    4,
+    1999
+   ]
+  ],
+  "edge": null,
+  "panel_color": "",
+  "defects": [],
+  "notes": "local: 2 boxes, 0 defects",
+  "model": "local",
+  "refined": true
+ },
+ "187b031c733595584f09ae143e7be8739f6bafe9:local": {
+  "file": "Bad Samples\\IMG_4831.jpg",
+  "size": [
+   2214,
+   2951
+  ],
+  "kind": "defect",
+  "front_face": [
+   [
+    50,
+    0
+   ],
+   [
+    2213,
+    178
+   ],
+   [
+    2055,
+    2540
+   ],
+   [
+    0,
+    2342
+   ]
+  ],
+  "edge": null,
+  "panel_color": "",
+  "defects": [],
+  "notes": "local: 2 boxes, 0 defects",
+  "model": "local",
+  "refined": true
+ },
+ "dae225408bef85561197af988480d4b056cf070b:local": {
+  "file": "Bad Samples\\IMG_4832.jpg",
+  "size": [
+   2214,
+   2951
+  ],
+  "kind": "defect",
+  "front_face": [
+   [
+    1,
+    1
+   ],
+   [
+    2212,
+    1
+   ],
+   [
+    2212,
+    2946
+   ],
+   [
+    1,
+    2946
+   ]
+  ],
+  "edge": null,
+  "panel_color": "",
+  "defects": [],
+  "notes": "local: 2 boxes, 0 defects",
+  "model": "local",
+  "refined": true
+ },
+ "a9bd0a542558b832e787b58a8982f66a9184ccf0:local": {
+  "file": "Bad Samples\\IMG_4834.jpg",
+  "size": [
+   2214,
+   2951
+  ],
+  "kind": "defect",
+  "front_face": [
+   [
+    44,
+    1258
+   ],
+   [
+    2198,
+    1191
+   ],
+   [
+    2132,
+    2103
+   ],
+   [
+    33,
+    2165
+   ]
+  ],
+  "edge": null,
+  "panel_color": "",
+  "defects": [],
+  "notes": "local: 1 boxes, 0 defects",
+  "model": "local",
+  "refined": true
+ },
+ "2d17010f6459dfb0ec4e9897680ffde0431b3984:local": {
+  "file": "Bad Samples\\IMG_4836.jpg",
+  "size": [
+   2214,
+   2951
+  ],
+  "kind": "defect",
+  "front_face": [
+   [
+    242,
+    957
+   ],
+   [
+    2210,
+    985
+   ],
+   [
+    2202,
+    1598
+   ],
+   [
+    234,
+    1571
+   ]
+  ],
+  "edge": null,
+  "panel_color": "",
+  "defects": [
+   {
+    "type": "Blemishes",
+    "box": [
+     390,
+     2288,
+     1258,
+     2943
+    ],
+    "on": "front_face",
+    "description": "blemishes",
+    "confidence": 0.721
+   }
+  ],
+  "notes": "local: 2 boxes, 1 defects",
+  "model": "local",
+  "refined": true
+ },
+ "42d995aedd2674c4342fc725121cd0d36420900c:local": {
+  "file": "Bad Samples\\IMG_4837.jpg",
+  "size": [
+   2214,
+   2951
+  ],
+  "kind": "defect",
+  "front_face": [
+   [
+    4,
+    1014
+   ],
+   [
+    2202,
+    1014
+   ],
+   [
+    2202,
+    2940
+   ],
+   [
+    4,
+    2940
+   ]
+  ],
+  "edge": null,
+  "panel_color": "",
+  "defects": [
+   {
+    "type": "Blemishes",
+    "box": [
+     353,
+     2197,
+     1223,
+     2816
+    ],
+    "on": "front_face",
+    "description": "blemishes",
+    "confidence": 0.596
+   }
+  ],
+  "notes": "local: 3 boxes, 1 defects",
+  "model": "local",
+  "refined": true
+ },
+ "7875b98a3afb248f3bcc0600301abde0b5e3e87b:local": {
+  "file": "Bad Samples\\IMG_4838.jpg",
+  "size": [
+   2951,
+   2214
+  ],
+  "kind": "defect",
+  "front_face": null,
+  "edge": null,
+  "panel_color": "",
+  "defects": [
+   {
+    "type": "Burns",
+    "box": [
+     1199,
+     7,
+     1479,
+     2204
+    ],
+    "on": "front_face",
+    "description": "burns",
+    "confidence": 0.191
+   }
+  ],
+  "notes": "local: 1 boxes, 1 defects",
+  "model": "local",
+  "refined": true
+ },
+ "8e747e77dfc6896bc1649f9e9d47d70c2b10aff6:local": {
+  "file": "Bad Samples\\IMG_4843.jpg",
+  "size": [
+   2214,
+   2951
+  ],
+  "kind": "defect",
+  "front_face": [
+   [
+    22,
+    59
+   ],
+   [
+    1889,
+    22
+   ],
+   [
+    2202,
+    2704
+   ],
+   [
+    89,
+    2811
+   ]
+  ],
+  "edge": null,
+  "panel_color": "",
+  "defects": [
+   {
+    "type": "Deep Cut into Phenolic",
+    "box": [
+     339,
+     382,
+     720,
+     748
+    ],
+    "on": "front_face",
+    "description": "deep cut into phenolic",
+    "confidence": 0.688
+   },
+   {
+    "type": "Deep Cut into Phenolic",
+    "box": [
+     366,
+     1863,
+     729,
+     2256
+    ],
+    "on": "front_face",
+    "description": "deep cut into phenolic",
+    "confidence": 0.853
+   }
+  ],
+  "notes": "local: 3 boxes, 2 defects",
+  "model": "local",
+  "refined": true
+ },
+ "51ce3033fc8878ea7144f2c51a23095c20696142:local": {
+  "file": "Bad Samples\\IMG_4847.jpg",
+  "size": [
+   2214,
+   2951
+  ],
+  "kind": "defect",
+  "front_face": [
+   [
+    391,
+    1144
+   ],
+   [
+    2173,
+    1092
+   ],
+   [
+    2195,
+    1907
+   ],
+   [
+    395,
+    1940
+   ]
+  ],
+  "edge": null,
+  "panel_color": "",
+  "defects": [],
+  "notes": "local: 1 boxes, 0 defects",
+  "model": "local",
+  "refined": true
+ },
+ "ae6345214f9ea1e4cec047e77663da827090305c:local": {
+  "file": "Bad Samples\\IMG_4850.jpg",
+  "size": [
+   2214,
+   2951
+  ],
+  "kind": "defect",
+  "front_face": [
+   [
+    273,
+    177
+   ],
+   [
+    2180,
+    155
+   ],
+   [
+    2184,
+    2619
+   ],
+   [
+    33,
+    2755
+   ]
+  ],
+  "edge": null,
+  "panel_color": "",
+  "defects": [
+   {
+    "type": "Blemishes",
+    "box": [
+     404,
+     272,
+     618,
+     417
+    ],
+    "on": "front_face",
+    "description": "blemishes",
+    "confidence": 0.375
+   },
+   {
+    "type": "Surface Bumps",
+    "box": [
+     337,
+     2589,
+     749,
+     2772
+    ],
+    "on": "front_face",
+    "description": "surface bumps",
+    "confidence": 0.62
+   }
+  ],
+  "notes": "local: 3 boxes, 2 defects",
+  "model": "local",
+  "refined": true
+ },
+ "2c96ab280d94e9edc704060539bc2f2ad97a602b:local": {
+  "file": "Bad Samples\\IMG_4852.jpg",
+  "size": [
+   2214,
+   2951
+  ],
+  "kind": "defect",
+  "front_face": [
+   [
+    4,
+    1435
+   ],
+   [
+    1557,
+    1391
+   ],
+   [
+    1608,
+    2542
+   ],
+   [
+    4,
+    2663
+   ]
+  ],
+  "edge": null,
+  "panel_color": "",
+  "defects": [
+   {
+    "type": "Burns",
+    "box": [
+     1265,
+     1438,
+     1637,
+     1863
+    ],
+    "on": "front_face",
+    "description": "burns",
+    "confidence": 0.51
+   }
+  ],
+  "notes": "local: 2 boxes, 1 defects",
+  "model": "local",
+  "refined": true
+ },
+ "057e1f7f675ea51f5e79873e24909ca9c53d6b8a:local": {
+  "file": "Bad Samples\\IMG_4854.jpg",
+  "size": [
+   2214,
+   2951
+  ],
+  "kind": "defect",
+  "front_face": [
+   [
+    15,
+    7
+   ],
+   [
+    2198,
+    7
+   ],
+   [
+    2198,
+    2829
+   ],
+   [
+    15,
+    2829
+   ]
+  ],
+  "edge": null,
+  "panel_color": "",
+  "defects": [
+   {
+    "type": "Discoloration",
+    "box": [
+     937,
+     1308,
+     1214,
+     1580
+    ],
+    "on": "front_face",
+    "description": "discoloration",
+    "confidence": 0.577
+   }
+  ],
+  "notes": "local: 2 boxes, 1 defects",
+  "model": "local",
+  "refined": true
+ },
+ "7397b1abb19c3f84c09eb283caf44d360f896c5c:local": {
+  "file": "Bad Samples\\IMG_4857.jpg",
+  "size": [
+   2214,
+   2951
+  ],
+  "kind": "defect",
+  "front_face": [
+   [
+    100,
+    520
+   ],
+   [
+    2069,
+    513
+   ],
+   [
+    2198,
+    2685
+   ],
+   [
+    199,
+    2623
+   ]
+  ],
+  "edge": null,
+  "panel_color": "",
+  "defects": [],
+  "notes": "local: 1 boxes, 0 defects",
+  "model": "local",
+  "refined": true
+ },
+ "6794a8429d82c1ef735560f9fc77098bac6cd8ab:local": {
+  "file": "Bad Samples\\IMG_4858.jpg",
+  "size": [
+   2214,
+   2951
+  ],
+  "kind": "defect",
+  "front_face": [
+   [
+    11,
+    66
+   ],
+   [
+    2198,
+    66
+   ],
+   [
+    2198,
+    2910
+   ],
+   [
+    11,
+    2910
+   ]
+  ],
+  "edge": null,
+  "panel_color": "",
+  "defects": [],
+  "notes": "local: 1 boxes, 0 defects",
+  "model": "local",
+  "refined": true
+ },
+ "22078187f0dacc94e22ba290d727ff1231c90fb9:local": {
+  "file": "Bad Samples\\IMG_4862.jpg",
+  "size": [
+   2214,
+   2951
+  ],
+  "kind": "defect",
+  "front_face": null,
+  "edge": null,
+  "panel_color": "",
+  "defects": [
+   {
+    "type": "Deep Cut into Phenolic",
+    "box": [
+     1225,
+     697,
+     1721,
+     1105
+    ],
+    "on": "front_face",
+    "description": "deep cut into phenolic",
+    "confidence": 0.8
+   },
+   {
+    "type": "Deep Cut into Phenolic",
+    "box": [
+     1190,
+     2120,
+     1743,
+     2559
+    ],
+    "on": "front_face",
+    "description": "deep cut into phenolic",
+    "confidence": 0.841
+   }
+  ],
+  "notes": "local: 2 boxes, 2 defects",
+  "model": "local",
+  "refined": true
+ },
+ "2dd09b81d794f2c7d8a83d33c551fd5dc87f3403:local": {
+  "file": "Bad Samples\\IMG_4863.jpg",
+  "size": [
+   2214,
+   2951
+  ],
+  "kind": "defect",
+  "front_face": [
+   [
+    7,
+    1107
+   ],
+   [
+    1730,
+    1077
+   ],
+   [
+    2014,
+    2151
+   ],
+   [
+    15,
+    2202
+   ]
+  ],
+  "edge": null,
+  "panel_color": "",
+  "defects": [
+   {
+    "type": "Deep Cut into Phenolic",
+    "box": [
+     169,
+     742,
+     1429,
+     1105
+    ],
+    "on": "front_face",
+    "description": "deep cut into phenolic",
+    "confidence": 0.589
+   }
+  ],
+  "notes": "local: 2 boxes, 1 defects",
+  "model": "local",
+  "refined": true
+ },
+ "bb91a271b7153570827eb2b9862049e1de11176a:local": {
+  "file": "Bad Samples\\IMG_4864.jpg",
+  "size": [
+   2214,
+   2951
+  ],
+  "kind": "defect",
+  "front_face": [
+   [
+    15,
+    509
+   ],
+   [
+    2162,
+    439
+   ],
+   [
+    2195,
+    2442
+   ],
+   [
+    107,
+    2398
+   ]
+  ],
+  "edge": null,
+  "panel_color": "",
+  "defects": [],
+  "notes": "local: 1 boxes, 0 defects",
+  "model": "local",
+  "refined": true
+ },
+ "4658a241c25ce320ff3989e203598210a3ed3ab7:local": {
+  "file": "Bad Samples\\IMG_4865.jpg",
+  "size": [
+   2214,
+   2951
+  ],
+  "kind": "defect",
+  "front_face": [
+   [
+    170,
+    830
+   ],
+   [
+    2151,
+    756
+   ],
+   [
+    2092,
+    2741
+   ],
+   [
+    114,
+    2848
+   ]
+  ],
+  "edge": null,
+  "panel_color": "",
+  "defects": [
+   {
+    "type": "Discoloration",
+    "box": [
+     877,
+     1128,
+     1205,
+     1444
+    ],
+    "on": "front_face",
+    "description": "discoloration",
+    "confidence": 0.307
+   }
+  ],
+  "notes": "local: 3 boxes, 1 defects",
+  "model": "local",
+  "refined": true
+ },
+ "1b3cef4c5107947ccc1490e3da0287113732c021:local": {
+  "file": "More Defect Images\\6.jpg",
+  "size": [
+   2448,
+   3264
+  ],
+  "kind": "defect",
+  "front_face": [
+   [
+    37,
+    4
+   ],
+   [
+    1481,
+    12
+   ],
+   [
+    1652,
+    1420
+   ],
+   [
+    4,
+    1391
+   ]
+  ],
+  "edge": null,
+  "panel_color": "",
+  "defects": [],
+  "notes": "local: 2 boxes, 0 defects",
+  "model": "local",
+  "refined": true
+ },
+ "3f9707c0360558ecaf19a7c1fe80c249d19e766f:local": {
+  "file": "More Defect Images\\Image (1) 23.jpg",
+  "size": [
+   2448,
+   3264
+  ],
+  "kind": "defect",
+  "front_face": [
+   [
+    4,
+    4
+   ],
+   [
+    2436,
+    4
+   ],
+   [
+    2436,
+    2929
+   ],
+   [
+    4,
+    2929
+   ]
+  ],
+  "edge": null,
+  "panel_color": "",
+  "defects": [],
+  "notes": "local: 2 boxes, 0 defects",
+  "model": "local",
+  "refined": true
+ },
+ "82c964f727d1a2cce2a2431467c9c8bc2581d537:local": {
+  "file": "More Defect Images\\Image (1).jpg",
+  "size": [
+   2448,
+   3264
+  ],
+  "kind": "defect",
+  "front_face": [
+   [
+    1,
+    1
+   ],
+   [
+    2446,
+    1
+   ],
+   [
+    2446,
+    3259
+   ],
+   [
+    1,
+    3259
+   ]
+  ],
+  "edge": null,
+  "panel_color": "",
+  "defects": [
+   {
+    "type": "Deep Cut into Phenolic",
+    "box": [
+     1041,
+     1770,
+     1332,
+     2051
+    ],
+    "on": "front_face",
+    "description": "deep cut into phenolic",
+    "confidence": 0.738
+   }
+  ],
+  "notes": "local: 2 boxes, 1 defects",
+  "model": "local",
+  "refined": true
+ },
+ "499722146aa4cc563f2ea5ad4e3bedc54aee6d1d:local": {
+  "file": "More Defect Images\\Image (10).jpg",
+  "size": [
+   2448,
+   3264
+  ],
+  "kind": "defect",
+  "front_face": [
+   [
+    771,
+    1028
+   ],
+   [
+    2158,
+    1028
+   ],
+   [
+    2158,
+    2334
+   ],
+   [
+    771,
+    2334
+   ]
+  ],
+  "edge": null,
+  "panel_color": "",
+  "defects": [
+   {
+    "type": "Chips",
+    "box": [
+     1665,
+     788,
+     1744,
+     892
+    ],
+    "on": "front_face",
+    "description": "chips",
+    "confidence": 0.712
+   }
+  ],
+  "notes": "local: 2 boxes, 1 defects",
+  "model": "local",
+  "refined": true
+ },
+ "8722e3f39a0c29ea27bfe89579022464bf7ba2d3:local": {
+  "file": "More Defect Images\\Image (10)9.jpg",
+  "size": [
+   2082,
+   2776
+  ],
+  "kind": "defect",
+  "front_face": [
+   [
+    1,
+    1
+   ],
+   [
+    2080,
+    1
+   ],
+   [
+    2080,
+    2771
+   ],
+   [
+    1,
+    2771
+   ]
+  ],
+  "edge": null,
+  "panel_color": "",
+  "defects": [
+   {
+    "type": "Cracks",
+    "box": [
+     1148,
+     4,
+     1627,
+     589
+    ],
+    "on": "front_face",
+    "description": "cracks",
+    "confidence": 0.39
+   },
+   {
+    "type": "Cracks",
+    "box": [
+     1591,
+     653,
+     2076,
+     1356
+    ],
+    "on": "front_face",
+    "description": "cracks",
+    "confidence": 0.356
+   }
+  ],
+  "notes": "local: 3 boxes, 2 defects",
+  "model": "local",
+  "refined": true
+ },
+ "18120b1f94b357f0974e3bb9d691e9e49a188ec1:local": {
+  "file": "More Defect Images\\Image (11).jpg",
+  "size": [
+   3264,
+   2448
+  ],
+  "kind": "defect",
+  "front_face": null,
+  "edge": null,
+  "panel_color": "",
+  "defects": [
+   {
+    "type": "Surface Bumps",
+    "box": [
+     1881,
+     1017,
+     2201,
+     1315
+    ],
+    "on": "front_face",
+    "description": "surface bumps",
+    "confidence": 0.345
+   }
+  ],
+  "notes": "local: 1 boxes, 1 defects",
+  "model": "local",
+  "refined": true
+ },
+ "f90b5d9c31022247fc1a7cf7e097282ead4498b4:local": {
+  "file": "More Defect Images\\Image (11)10.jpg",
+  "size": [
+   2082,
+   2776
+  ],
+  "kind": "defect",
+  "front_face": [
+   [
+    0,
+    1323
+   ],
+   [
+    1538,
+    314
+   ],
+   [
+    2081,
+    1964
+   ],
+   [
+    394,
+    2775
+   ]
+  ],
+  "edge": null,
+  "panel_color": "",
+  "defects": [
+   {
+    "type": "Surface Bumps",
+    "box": [
+     881,
+     959,
+     1004,
+     1084
+    ],
+    "on": "front_face",
+    "description": "surface bumps",
+    "confidence": 0.696
+   },
+   {
+    "type": "Surface Bumps",
+    "box": [
+     708,
+     903,
+     833,
+     1028
+    ],
+    "on": "front_face",
+    "description": "surface bumps",
+    "confidence": 0.669
+   }
+  ],
+  "notes": "local: 3 boxes, 2 defects",
+  "model": "local",
+  "refined": true
+ },
+ "7f4a774e716268fa4e789a3d3ce0292ca42d5f8e:local": {
+  "file": "More Defect Images\\Image (12).jpg",
+  "size": [
+   2448,
+   3264
+  ],
+  "kind": "defect",
+  "front_face": [
+   [
+    4,
+    261
+   ],
+   [
+    2436,
+    261
+   ],
+   [
+    2436,
+    3252
+   ],
+   [
+    4,
+    3252
+   ]
+  ],
+  "edge": null,
+  "panel_color": "",
+  "defects": [
+   {
+    "type": "Deep Cut into Phenolic",
+    "box": [
+     877,
+     791,
+     1205,
+     1108
+    ],
+    "on": "front_face",
+    "description": "deep cut into phenolic",
+    "confidence": 0.316
+   },
+   {
+    "type": "Dents",
+    "box": [
+     1264,
+     1614,
+     1612,
+     1979
+    ],
+    "on": "front_face",
+    "description": "dents",
+    "confidence": 0.358
+   }
+  ],
+  "notes": "local: 3 boxes, 2 defects",
+  "model": "local",
+  "refined": true
+ },
+ "2e0c33e787a10b4c765513d3615d4f36b277e1ed:local": {
+  "file": "More Defect Images\\Image (12)11.jpg",
+  "size": [
+   2082,
+   2776
+  ],
+  "kind": "defect",
+  "front_face": [
+   [
+    317,
+    0
+   ],
+   [
+    317,
+    0
+   ],
+   [
+    2081,
+    2424
+   ],
+   [
+    1163,
+    2775
+   ]
+  ],
+  "edge": null,
+  "panel_color": "",
+  "defects": [
+   {
+    "type": "Surface Bumps",
+    "box": [
+     727,
+     781,
+     823,
+     873
+    ],
+    "on": "front_face",
+    "description": "surface bumps",
+    "confidence": 0.828
+   }
+  ],
+  "notes": "local: 2 boxes, 1 defects",
+  "model": "local",
+  "refined": true
+ },
+ "19086dd76b4898d608db5fc262c1e297881326cf:local": {
+  "file": "More Defect Images\\Image (13).jpg",
+  "size": [
+   3264,
+   2448
+  ],
+  "kind": "defect",
+  "front_face": [
+   [
+    73,
+    95
+   ],
+   [
+    1992,
+    0
+   ],
+   [
+    2067,
+    1074
+   ],
+   [
+    147,
+    1203
+   ]
+  ],
+  "edge": null,
+  "panel_color": "",
+  "defects": [
+   {
+    "type": "Surface Bumps",
+    "box": [
+     869,
+     1036,
+     1676,
+     1159
+    ],
+    "on": "front_face",
+    "description": "surface bumps",
+    "confidence": 0.343
+   }
+  ],
+  "notes": "local: 2 boxes, 1 defects",
+  "model": "local",
+  "refined": true
+ },
+ "21839b79d9ab032597911f84ade925b0c80bedd6:local": {
+  "file": "More Defect Images\\Image (14).jpg",
+  "size": [
+   2448,
+   3264
+  ],
+  "kind": "defect",
+  "front_face": [
+   [
+    1,
+    1
+   ],
+   [
+    2446,
+    1
+   ],
+   [
+    2446,
+    3262
+   ],
+   [
+    1,
+    3262
+   ]
+  ],
+  "edge": null,
+  "panel_color": "",
+  "defects": [
+   {
+    "type": "Blemishes",
+    "box": [
+     1308,
+     1503,
+     1452,
+     2299
+    ],
+    "on": "front_face",
+    "description": "blemishes",
+    "confidence": 0.393
+   }
+  ],
+  "notes": "local: 2 boxes, 1 defects",
+  "model": "local",
+  "refined": true
+ },
+ "99544a0d75bad5faeac1b8e5bb5b4528a49bbccc:local": {
+  "file": "More Defect Images\\Image (15).jpg",
+  "size": [
+   2448,
+   3264
+  ],
+  "kind": "defect",
+  "front_face": [
+   [
+    1,
+    938
+   ],
+   [
+    2446,
+    938
+   ],
+   [
+    2446,
+    3073
+   ],
+   [
+    1,
+    3073
+   ]
+  ],
+  "edge": null,
+  "panel_color": "",
+  "defects": [],
+  "notes": "local: 1 boxes, 0 defects",
+  "model": "local",
+  "refined": true
+ },
+ "81efb2c25dced497c3c4b0a483a8e0646b58c618:local": {
+  "file": "More Defect Images\\Image (16).jpg",
+  "size": [
+   2448,
+   3264
+  ],
+  "kind": "defect",
+  "front_face": null,
+  "edge": null,
+  "panel_color": "",
+  "defects": [
+   {
+    "type": "Deep Cut into Phenolic",
+    "box": [
+     980,
+     1300,
+     1244,
+     1538
+    ],
+    "on": "front_face",
+    "description": "deep cut into phenolic",
+    "confidence": 0.33
+   },
+   {
+    "type": "Deep Cut into Phenolic",
+    "box": [
+     1239,
+     1950,
+     1536,
+     2253
+    ],
+    "on": "front_face",
+    "description": "deep cut into phenolic",
+    "confidence": 0.214
+   }
+  ],
+  "notes": "local: 2 boxes, 2 defects",
+  "model": "local",
+  "refined": true
+ },
+ "5afbf29c24ac9c3180bc6b30e96b49b629e91516:local": {
+  "file": "More Defect Images\\Image (17).jpg",
+  "size": [
+   2184,
+   2184
+  ],
+  "kind": "defect",
+  "front_face": [
+   [
+    9,
+    9
+   ],
+   [
+    2174,
+    9
+   ],
+   [
+    2174,
+    2171
+   ],
+   [
+    9,
+    2171
+   ]
+  ],
+  "edge": null,
+  "panel_color": "",
+  "defects": [
+   {
+    "type": "Blemishes",
+    "box": [
+     748,
+     656,
+     1230,
+     1090
+    ],
+    "on": "front_face",
+    "description": "blemishes",
+    "confidence": 0.287
+   }
+  ],
+  "notes": "local: 2 boxes, 1 defects",
+  "model": "local",
+  "refined": true
+ },
+ "10a16be747cc019c9dc5d3aebb58af12df7da62b:local": {
+  "file": "More Defect Images\\Image (18).jpg",
+  "size": [
+   3024,
+   4032
+  ],
+  "kind": "defect",
+  "front_face": [
+   [
+    0,
+    331
+   ],
+   [
+    2912,
+    145
+   ],
+   [
+    3023,
+    3880
+   ],
+   [
+    95,
+    4031
+   ]
+  ],
+  "edge": null,
+  "panel_color": "",
+  "defects": [
+   {
+    "type": "Surface Bumps",
+    "box": [
+     1410,
+     1796,
+     1573,
+     1997
+    ],
+    "on": "front_face",
+    "description": "surface bumps",
+    "confidence": 0.351
+   }
+  ],
+  "notes": "local: 2 boxes, 1 defects",
+  "model": "local",
+  "refined": true
+ },
+ "6b9e532a229f7e0974d4152a3e974371c9e4452a:local": {
+  "file": "More Defect Images\\Image (19).jpg",
+  "size": [
+   2448,
+   3264
+  ],
+  "kind": "defect",
+  "front_face": null,
+  "edge": null,
+  "panel_color": "",
+  "defects": [
+   {
+    "type": "Deep Cut into Phenolic",
+    "box": [
+     1029,
+     1336,
+     1440,
+     1656
+    ],
+    "on": "front_face",
+    "description": "deep cut into phenolic",
+    "confidence": 0.284
+   }
+  ],
+  "notes": "local: 1 boxes, 1 defects",
+  "model": "local",
+  "refined": true
+ },
+ "1cb5d7724ac4ada8048d911ff585b0ae278bc7f3:local": {
+  "file": "More Defect Images\\Image (2).jpg",
+  "size": [
+   3264,
+   2448
+  ],
+  "kind": "defect",
+  "front_face": [
+   [
+    4,
+    228
+   ],
+   [
+    3048,
+    620
+   ],
+   [
+    3215,
+    2326
+   ],
+   [
+    53,
+    2436
+   ]
+  ],
+  "edge": null,
+  "panel_color": "",
+  "defects": [
+   {
+    "type": "Surface Bumps",
+    "box": [
+     1525,
+     1031,
+     1862,
+     1298
+    ],
+    "on": "front_face",
+    "description": "surface bumps",
+    "confidence": 0.377
+   }
+  ],
+  "notes": "local: 2 boxes, 1 defects",
+  "model": "local",
+  "refined": true
+ },
+ "5ba0d569033d59da217e4dd9d1ddbd42b9fadeba:local": {
+  "file": "More Defect Images\\Image (2)1.jpg",
+  "size": [
+   2448,
+   3264
+  ],
+  "kind": "defect",
+  "front_face": null,
+  "edge": null,
+  "panel_color": "",
+  "defects": [
+   {
+    "type": "Blemishes",
+    "box": [
+     226,
+     2733,
+     943,
+     3262
+    ],
+    "on": "front_face",
+    "description": "blemishes",
+    "confidence": 0.295
+   }
+  ],
+  "notes": "local: 1 boxes, 1 defects",
+  "model": "local",
+  "refined": true
+ },
+ "bcf38caa1301cf0caeeadc8c55898267236bafb4:local": {
+  "file": "More Defect Images\\Image (20).jpg",
+  "size": [
+   3024,
+   4032
+  ],
+  "kind": "defect",
+  "front_face": [
+   [
+    10,
+    1063
+   ],
+   [
+    3009,
+    539
+   ],
+   [
+    2979,
+    3795
+   ],
+   [
+    5,
+    3382
+   ]
+  ],
+  "edge": null,
+  "panel_color": "",
+  "defects": [
+   {
+    "type": "Surface Bumps",
+    "box": [
+     2106,
+     1409,
+     2429,
+     1659
+    ],
+    "on": "front_face",
+    "description": "surface bumps",
+    "confidence": 0.207
+   },
+   {
+    "type": "Surface Bumps",
+    "box": [
+     1141,
+     1659,
+     1498,
+     1905
+    ],
+    "on": "front_face",
+    "description": "surface bumps",
+    "confidence": 0.264
+   }
+  ],
+  "notes": "local: 3 boxes, 2 defects",
+  "model": "local",
+  "refined": true
+ },
+ "27513d5975f86ab6929e1835b8b15281ea235415:local": {
+  "file": "More Defect Images\\Image (21).jpg",
+  "size": [
+   3024,
+   4032
+  ],
+  "kind": "defect",
+  "front_face": [
+   [
+    1,
+    2
+   ],
+   [
+    3022,
+    2
+   ],
+   [
+    3022,
+    4029
+   ],
+   [
+    1,
+    4029
+   ]
+  ],
+  "edge": null,
+  "panel_color": "",
+  "defects": [
+   {
+    "type": "Surface Bumps",
+    "box": [
+     1350,
+     1582,
+     1776,
+     1747
+    ],
+    "on": "front_face",
+    "description": "surface bumps",
+    "confidence": 0.496
+   },
+   {
+    "type": "Blemishes",
+    "box": [
+     1,
+     2,
+     1138,
+     1042
+    ],
+    "on": "front_face",
+    "description": "blemishes",
+    "confidence": 0.473
+   }
+  ],
+  "notes": "local: 4 boxes, 2 defects",
+  "model": "local",
+  "refined": true
+ },
+ "7e0529fe9b2606b81ec9f2cf7fd1411cbb001244:local": {
+  "file": "More Defect Images\\Image (22).jpg",
+  "size": [
+   3024,
+   4032
+  ],
+  "kind": "defect",
+  "front_face": null,
+  "edge": null,
+  "panel_color": "",
+  "defects": [
+   {
+    "type": "Deep Cut into Phenolic",
+    "box": [
+     1480,
+     1530,
+     1964,
+     1985
+    ],
+    "on": "front_face",
+    "description": "deep cut into phenolic",
+    "confidence": 0.352
+   },
+   {
+    "type": "Deep Cut into Phenolic",
+    "box": [
+     978,
+     1413,
+     2242,
+     2219
+    ],
+    "on": "front_face",
+    "description": "deep cut into phenolic",
+    "confidence": 0.274
+   }
+  ],
+  "notes": "local: 2 boxes, 2 defects",
+  "model": "local",
+  "refined": true
+ },
+ "1f2f24a9d54ddcb2aefbf45e770c172e90c453de:local": {
+  "file": "More Defect Images\\Image (23).jpg",
+  "size": [
+   3024,
+   4032
+  ],
+  "kind": "defect",
+  "front_face": [
+   [
+    30,
+    186
+   ],
+   [
+    3011,
+    202
+   ],
+   [
+    2991,
+    4012
+   ],
+   [
+    9,
+    3996
+   ]
+  ],
+  "edge": null,
+  "panel_color": "",
+  "defects": [],
+  "notes": "local: 2 boxes, 0 defects",
+  "model": "local",
+  "refined": true
+ },
+ "3a2564867ed85bba9ce8e71531d4c27c4c61d606:local": {
+  "file": "More Defect Images\\Image (24).jpg",
+  "size": [
+   600,
+   800
+  ],
+  "kind": "defect",
+  "front_face": [
+   [
+    80,
+    549
+   ],
+   [
+    497,
+    549
+   ],
+   [
+    497,
+    797
+   ],
+   [
+    80,
+    797
+   ]
+  ],
+  "edge": null,
+  "panel_color": "",
+  "defects": [
+   {
+    "type": "Discoloration",
+    "box": [
+     269,
+     436,
+     320,
+     500
+    ],
+    "on": "front_face",
+    "description": "discoloration",
+    "confidence": 0.501
+   },
+   {
+    "type": "Dents",
+    "box": [
+     313,
+     626,
+     352,
+     716
+    ],
+    "on": "front_face",
+    "description": "dents",
+    "confidence": 0.325
+   },
+   {
+    "type": "Blemishes",
+    "box": [
+     207,
+     550,
+     283,
+     625
+    ],
+    "on": "front_face",
+    "description": "blemishes",
+    "confidence": 0.26
+   }
+  ],
+  "notes": "local: 4 boxes, 3 defects",
+  "model": "local",
+  "refined": true
+ },
+ "da140d21dc0b7f015b9217744568b594c6b75a26:local": {
+  "file": "More Defect Images\\Image (25).jpg",
+  "size": [
+   2448,
+   3264
+  ],
+  "kind": "defect",
+  "front_face": [
+   [
+    4,
+    4
+   ],
+   [
+    2436,
+    4
+   ],
+   [
+    2436,
+    3023
+   ],
+   [
+    4,
+    3023
+   ]
+  ],
+  "edge": null,
+  "panel_color": "",
+  "defects": [],
+  "notes": "local: 1 boxes, 0 defects",
+  "model": "local",
+  "refined": true
+ },
+ "3239fa92221584a9ed642674d438a2114bd0d9ef:local": {
+  "file": "More Defect Images\\Image (26).jpg",
+  "size": [
+   2448,
+   3264
+  ],
+  "kind": "defect",
+  "front_face": [
+   [
+    13,
+    14
+   ],
+   [
+    2434,
+    14
+   ],
+   [
+    2434,
+    3242
+   ],
+   [
+    13,
+    3242
+   ]
+  ],
+  "edge": null,
+  "panel_color": "",
+  "defects": [
+   {
+    "type": "Discoloration",
+    "box": [
+     1288,
+     1405,
+     1528,
+     1669
+    ],
+    "on": "front_face",
+    "description": "discoloration",
+    "confidence": 0.557
+   }
+  ],
+  "notes": "local: 2 boxes, 1 defects",
+  "model": "local",
+  "refined": true
+ },
+ "e28127ee374bfdab97b673969d74b9968e5d08f6:local": {
+  "file": "More Defect Images\\Image (27).jpg",
+  "size": [
+   2082,
+   2776
+  ],
+  "kind": "defect",
+  "front_face": null,
+  "edge": null,
+  "panel_color": "",
+  "defects": [
+   {
+    "type": "Deep Cut into Phenolic",
+    "box": [
+     1500,
+     1819,
+     1718,
+     2050
+    ],
+    "on": "front_face",
+    "description": "deep cut into phenolic",
+    "confidence": 0.698
+   }
+  ],
+  "notes": "local: 1 boxes, 1 defects",
+  "model": "local",
+  "refined": true
+ },
+ "8855b59d229a4d54e7ae04054eff7a9b418b8afe:local": {
+  "file": "More Defect Images\\Image (28).jpg",
+  "size": [
+   2448,
+   3264
+  ],
+  "kind": "defect",
+  "front_face": [
+   [
+    4,
+    922
+   ],
+   [
+    2436,
+    922
+   ],
+   [
+    2436,
+    3252
+   ],
+   [
+    4,
+    3252
+   ]
+  ],
+  "edge": null,
+  "panel_color": "",
+  "defects": [
+   {
+    "type": "Surface Bumps",
+    "box": [
+     1073,
+     1398,
+     1357,
+     1558
+    ],
+    "on": "front_face",
+    "description": "surface bumps",
+    "confidence": 0.557
+   },
+   {
+    "type": "Blemishes",
+    "box": [
+     324,
+     1,
+     1132,
+     925
+    ],
+    "on": "front_face",
+    "description": "blemishes",
+    "confidence": 0.321
+   }
+  ],
+  "notes": "local: 3 boxes, 2 defects",
+  "model": "local",
+  "refined": true
+ },
+ "9794a23fa2c416019979f41e16f357a9d4caefe7:local": {
+  "file": "More Defect Images\\Image (29).jpg",
+  "size": [
+   2448,
+   3264
+  ],
+  "kind": "defect",
+  "front_face": null,
+  "edge": null,
+  "panel_color": "",
+  "defects": [
+   {
+    "type": "Dents",
+    "box": [
+     1778,
+     2240,
+     2414,
+     2661
+    ],
+    "on": "front_face",
+    "description": "dents",
+    "confidence": 0.506
+   },
+   {
+    "type": "Chips",
+    "box": [
+     1866,
+     1653,
+     2446,
+     2165
+    ],
+    "on": "front_face",
+    "description": "chips",
+    "confidence": 0.381
+   }
+  ],
+  "notes": "local: 2 boxes, 2 defects",
+  "model": "local",
+  "refined": true
+ },
+ "94b7685cd96170df9559f6ea3e28cbebd862660f:local": {
+  "file": "More Defect Images\\Image (3).jpg",
+  "size": [
+   2448,
+   3264
+  ],
+  "kind": "defect",
+  "front_face": [
+   [
+    738,
+    8
+   ],
+   [
+    2432,
+    8
+   ],
+   [
+    2432,
+    2656
+   ],
+   [
+    738,
+    2656
+   ]
+  ],
+  "edge": null,
+  "panel_color": "",
+  "defects": [],
+  "notes": "local: 1 boxes, 0 defects",
+  "model": "local",
+  "refined": true
+ },
+ "8d49138b2e2ab04b12b00c12bbfdeee0592973a5:local": {
+  "file": "More Defect Images\\Image (3)2.jpg",
+  "size": [
+   2448,
+   3264
+  ],
+  "kind": "defect",
+  "front_face": null,
+  "edge": null,
+  "panel_color": "",
+  "defects": [
+   {
+    "type": "Surface Bumps",
+    "box": [
+     1188,
+     1849,
+     1594,
+     2328
+    ],
+    "on": "front_face",
+    "description": "surface bumps",
+    "confidence": 0.257
+   },
+   {
+    "type": "Blemishes",
+    "box": [
+     662,
+     2292,
+     1254,
+     2913
+    ],
+    "on": "front_face",
+    "description": "blemishes",
+    "confidence": 0.321
+   }
+  ],
+  "notes": "local: 2 boxes, 2 defects",
+  "model": "local",
+  "refined": true
+ },
+ "293703fe4c0583b46053f076556b4a027bc34b45:local": {
+  "file": "More Defect Images\\Image (30).jpg",
+  "size": [
+   2448,
+   3264
+  ],
+  "kind": "defect",
+  "front_face": null,
+  "edge": null,
+  "panel_color": "",
+  "defects": [
+   {
+    "type": "Surface Bumps",
+    "box": [
+     1,
+     1780,
+     547,
+     2361
+    ],
+    "on": "front_face",
+    "description": "surface bumps",
+    "confidence": 0.426
+   },
+   {
+    "type": "Cracks",
+    "box": [
+     510,
+     948,
+     2439,
+     1421
+    ],
+    "on": "front_face",
+    "description": "cracks",
+    "confidence": 0.312
+   }
+  ],
+  "notes": "local: 2 boxes, 2 defects",
+  "model": "local",
+  "refined": true
+ },
+ "8ebf1d814cce0e86d1580c0d827b72537101f6e2:local": {
+  "file": "More Defect Images\\Image (31).jpg",
+  "size": [
+   2448,
+   3264
+  ],
+  "kind": "defect",
+  "front_face": [
+   [
+    13,
+    11
+   ],
+   [
+    2436,
+    11
+   ],
+   [
+    2436,
+    3249
+   ],
+   [
+    13,
+    3249
+   ]
+  ],
+  "edge": null,
+  "panel_color": "",
+  "defects": [],
+  "notes": "local: 1 boxes, 0 defects",
+  "model": "local",
+  "refined": true
+ },
+ "99292a3a146c4a30b9b1eab89df7e66a6ce212af:local": {
+  "file": "More Defect Images\\Image (32).jpg",
+  "size": [
+   3264,
+   2448
+  ],
+  "kind": "defect",
+  "front_face": [
+   [
+    518,
+    441
+   ],
+   [
+    3252,
+    922
+   ],
+   [
+    2419,
+    2407
+   ],
+   [
+    486,
+    2436
+   ]
+  ],
+  "edge": null,
+  "panel_color": "",
+  "defects": [
+   {
+    "type": "Chips",
+    "box": [
+     860,
+     3,
+     1372,
+     495
+    ],
+    "on": "front_face",
+    "description": "chips",
+    "confidence": 0.368
+   }
+  ],
+  "notes": "local: 2 boxes, 1 defects",
+  "model": "local",
+  "refined": true
+ },
+ "b14d98d03e6b271285a78d011426a958eca69a0b:local": {
+  "file": "More Defect Images\\Image (33).jpg",
+  "size": [
+   2448,
+   3264
+  ],
+  "kind": "defect",
+  "front_face": [
+   [
+    728,
+    42
+   ],
+   [
+    728,
+    42
+   ],
+   [
+    1797,
+    3263
+   ],
+   [
+    0,
+    1616
+   ]
+  ],
+  "edge": null,
+  "panel_color": "",
+  "defects": [
+   {
+    "type": "Scratches",
+    "box": [
+     6,
+     4,
+     740,
+     1303
+    ],
+    "on": "front_face",
+    "description": "scratches",
+    "confidence": 0.326
+   }
+  ],
+  "notes": "local: 2 boxes, 1 defects",
+  "model": "local",
+  "refined": true
+ },
+ "396ce895bf3fe8dff55ed0c625902d6dca044180:local": {
+  "file": "More Defect Images\\Image (34).jpg",
+  "size": [
+   2448,
+   3264
+  ],
+  "kind": "defect",
+  "front_face": [
+   [
+    8,
+    698
+   ],
+   [
+    2436,
+    698
+   ],
+   [
+    2436,
+    3252
+   ],
+   [
+    8,
+    3252
+   ]
+  ],
+  "edge": null,
+  "panel_color": "",
+  "defects": [
+   {
+    "type": "Deep Cut into Phenolic",
+    "box": [
+     128,
+     8,
+     1279,
+     474
+    ],
+    "on": "front_face",
+    "description": "deep cut into phenolic",
+    "confidence": 0.451
+   }
+  ],
+  "notes": "local: 3 boxes, 1 defects",
+  "model": "local",
+  "refined": true
+ },
+ "647701b0957b0e7f81d17d2a2fb133a71ea36cc5:local": {
+  "file": "More Defect Images\\Image (35).jpg",
+  "size": [
+   3264,
+   2448
+  ],
+  "kind": "defect",
+  "front_face": [
+   [
+    388,
+    645
+   ],
+   [
+    3231,
+    971
+   ],
+   [
+    3227,
+    1620
+   ],
+   [
+    469,
+    1616
+   ]
+  ],
+  "edge": null,
+  "panel_color": "",
+  "defects": [],
+  "notes": "local: 2 boxes, 0 defects",
+  "model": "local",
+  "refined": true
+ },
+ "6b5886d3b2e4eafdf58eebf7a9f9e95ef5ae900c:local": {
+  "file": "More Defect Images\\Image (36).jpg",
+  "size": [
+   2448,
+   3264
+  ],
+  "kind": "defect",
+  "front_face": [
+   [
+    57,
+    192
+   ],
+   [
+    2436,
+    673
+   ],
+   [
+    2330,
+    3252
+   ],
+   [
+    4,
+    2942
+   ]
+  ],
+  "edge": null,
+  "panel_color": "",
+  "defects": [
+   {
+    "type": "Deep Cut into Phenolic",
+    "box": [
+     1465,
+     647,
+     1690,
+     811
+    ],
+    "on": "front_face",
+    "description": "deep cut into phenolic",
+    "confidence": 0.609
+   },
+   {
+    "type": "Deep Cut into Phenolic",
+    "box": [
+     870,
+     2172,
+     1193,
+     2524
+    ],
+    "on": "front_face",
+    "description": "deep cut into phenolic",
+    "confidence": 0.615
+   }
+  ],
+  "notes": "local: 3 boxes, 2 defects",
+  "model": "local",
+  "refined": true
+ },
+ "0ddb0a73ecc5c72d89ecbcf747512bf5466cb49a:local": {
+  "file": "More Defect Images\\Image (4).jpg",
+  "size": [
+   2448,
+   3264
+  ],
+  "kind": "defect",
+  "front_face": [
+   [
+    918,
+    4
+   ],
+   [
+    2432,
+    4
+   ],
+   [
+    2432,
+    2387
+   ],
+   [
+    918,
+    2387
+   ]
+  ],
+  "edge": null,
+  "panel_color": "",
+  "defects": [],
+  "notes": "local: 1 boxes, 0 defects",
+  "model": "local",
+  "refined": true
+ },
+ "20b6b67397a486516dca0f424a1ab73ad092ae8f:local": {
+  "file": "More Defect Images\\Image (4)3.jpg",
+  "size": [
+   2448,
+   3264
+  ],
+  "kind": "defect",
+  "front_face": [
+   [
+    19,
+    524
+   ],
+   [
+    2438,
+    535
+   ],
+   [
+    2425,
+    3261
+   ],
+   [
+    7,
+    3250
+   ]
+  ],
+  "edge": null,
+  "panel_color": "",
+  "defects": [
+   {
+    "type": "Surface Bumps",
+    "box": [
+     799,
+     762,
+     914,
+     873
+    ],
+    "on": "front_face",
+    "description": "surface bumps",
+    "confidence": 0.794
+   },
+   {
+    "type": "Burns",
+    "box": [
+     916,
+     869,
+     1031,
+     980
+    ],
+    "on": "front_face",
+    "description": "burns",
+    "confidence": 0.685
+   }
+  ],
+  "notes": "local: 3 boxes, 2 defects",
+  "model": "local",
+  "refined": true
+ },
+ "84e7d3d1e7266788a42d01f5b5521d662a1a4d6b:local": {
+  "file": "More Defect Images\\Image (5).jpg",
+  "size": [
+   3024,
+   4032
+  ],
+  "kind": "defect",
+  "front_face": [
+   [
+    378,
+    2349
+   ],
+   [
+    2989,
+    1139
+   ],
+   [
+    2989,
+    3916
+   ],
+   [
+    867,
+    4002
+   ]
+  ],
+  "edge": null,
+  "panel_color": "",
+  "defects": [
+   {
+    "type": "Cracks",
+    "box": [
+     2360,
+     1203,
+     3022,
+     3904
+    ],
+    "on": "front_face",
+    "description": "cracks",
+    "confidence": 0.626
+   }
+  ],
+  "notes": "local: 2 boxes, 1 defects",
+  "model": "local",
+  "refined": true
+ },
+ "12424b731d5e2bfa0ddd893e58a2b823a80b6c6a:local": {
+  "file": "More Defect Images\\Image (5)4.jpg",
+  "size": [
+   2082,
+   2776
+  ],
+  "kind": "defect",
+  "front_face": null,
+  "edge": null,
+  "panel_color": "",
+  "defects": [
+   {
+    "type": "Surface Bumps",
+    "box": [
+     540,
+     1153,
+     648,
+     1258
+    ],
+    "on": "front_face",
+    "description": "surface bumps",
+    "confidence": 0.76
+   },
+   {
+    "type": "Surface Bumps",
+    "box": [
+     1171,
+     1267,
+     1291,
+     1383
+    ],
+    "on": "front_face",
+    "description": "surface bumps",
+    "confidence": 0.345
+   }
+  ],
+  "notes": "local: 2 boxes, 2 defects",
+  "model": "local",
+  "refined": true
+ },
+ "24810a856df42d827e90186d022cb71cc175cc68:local": {
+  "file": "More Defect Images\\Image (6)5.jpg",
+  "size": [
+   2448,
+   3264
+  ],
+  "kind": "defect",
+  "front_face": [
+   [
+    8,
+    502
+   ],
+   [
+    2432,
+    845
+   ],
+   [
+    2419,
+    2921
+   ],
+   [
+    20,
+    2485
+   ]
+  ],
+  "edge": null,
+  "panel_color": "",
+  "defects": [],
+  "notes": "local: 1 boxes, 0 defects",
+  "model": "local",
+  "refined": true
+ },
+ "693014ee9b43196699b736d7133d6c2c522868ed:local": {
+  "file": "More Defect Images\\Image (7).jpg",
+  "size": [
+   3024,
+   4032
+  ],
+  "kind": "defect",
+  "front_face": [
+   [
+    580,
+    746
+   ],
+   [
+    2893,
+    741
+   ],
+   [
+    2974,
+    3160
+   ],
+   [
+    741,
+    3140
+   ]
+  ],
+  "edge": null,
+  "panel_color": "",
+  "defects": [
+   {
+    "type": "Surface Bumps",
+    "box": [
+     2175,
+     368,
+     2296,
+     554
+    ],
+    "on": "front_face",
+    "description": "surface bumps",
+    "confidence": 0.842
+   }
+  ],
+  "notes": "local: 2 boxes, 1 defects",
+  "model": "local",
+  "refined": true
+ },
+ "22ee035d2800706fde0a7a6c33a7be3bef78f496:local": {
+  "file": "More Defect Images\\Image (8).jpg",
+  "size": [
+   2448,
+   3264
+  ],
+  "kind": "defect",
+  "front_face": [
+   [
+    671,
+    333
+   ],
+   [
+    2431,
+    321
+   ],
+   [
+    2445,
+    2371
+   ],
+   [
+    685,
+    2384
+   ]
+  ],
+  "edge": null,
+  "panel_color": "",
+  "defects": [
+   {
+    "type": "Surface Bumps",
+    "box": [
+     2116,
+     76,
+     2221,
+     243
+    ],
+    "on": "front_face",
+    "description": "surface bumps",
+    "confidence": 0.495
+   }
+  ],
+  "notes": "local: 2 boxes, 1 defects",
+  "model": "local",
+  "refined": true
+ },
+ "9fcc0b063f0d372a2731dd7032780cde3b81730a:local": {
+  "file": "More Defect Images\\Image (8)7.jpg",
+  "size": [
+   2448,
+   3264
+  ],
+  "kind": "defect",
+  "front_face": null,
+  "edge": null,
+  "panel_color": "",
+  "defects": [
+   {
+    "type": "Scratches",
+    "box": [
+     527,
+     1600,
+     718,
+     1682
+    ],
+    "on": "front_face",
+    "description": "scratches",
+    "confidence": 0.895
+   }
+  ],
+  "notes": "local: 1 boxes, 1 defects",
+  "model": "local",
+  "refined": true
+ },
+ "b297999e05ad979ff3dc1e1e30424ffbdbec15a7:local": {
+  "file": "More Defect Images\\Image (9).jpg",
+  "size": [
+   2448,
+   3264
+  ],
+  "kind": "defect",
+  "front_face": [
+   [
+    755,
+    1028
+   ],
+   [
+    2122,
+    1028
+   ],
+   [
+    2122,
+    2313
+   ],
+   [
+    755,
+    2313
+   ]
+  ],
+  "edge": null,
+  "panel_color": "",
+  "defects": [
+   {
+    "type": "Chips",
+    "box": [
+     1638,
+     781,
+     1717,
+     889
+    ],
+    "on": "front_face",
+    "description": "chips",
+    "confidence": 0.497
+   }
+  ],
+  "notes": "local: 2 boxes, 1 defects",
+  "model": "local",
+  "refined": true
+ },
+ "d12c25e6367822021d3fb59161f47536205134ef:local": {
+  "file": "More Defect Images\\Image 12.jpg",
+  "size": [
+   2448,
+   3264
+  ],
+  "kind": "defect",
+  "front_face": [
+   [
+    1,
+    1
+   ],
+   [
+    2446,
+    1
+   ],
+   [
+    2446,
+    3262
+   ],
+   [
+    1,
+    3262
+   ]
+  ],
+  "edge": null,
+  "panel_color": "",
+  "defects": [
+   {
+    "type": "Scratches",
+    "box": [
+     826,
+     1790,
+     982,
+     1871
+    ],
+    "on": "front_face",
+    "description": "scratches",
+    "confidence": 0.963
+   }
+  ],
+  "notes": "local: 2 boxes, 1 defects",
+  "model": "local",
+  "refined": true
+ },
+ "b32036ee169a4e726619a522f27b3a79726aaaca:local": {
+  "file": "More Defect Images\\Image.jpg",
+  "size": [
+   2448,
+   3264
+  ],
+  "kind": "defect",
+  "front_face": null,
+  "edge": null,
+  "panel_color": "",
+  "defects": [
+   {
+    "type": "Deep Cut into Phenolic",
+    "box": [
+     889,
+     2501,
+     1342,
+     3043
+    ],
+    "on": "front_face",
+    "description": "deep cut into phenolic",
+    "confidence": 0.597
+   }
+  ],
+  "notes": "local: 1 boxes, 1 defects",
+  "model": "local",
+  "refined": true
+ },
+ "c5751d5964469f9a0d32609c137b15ee6bbe4df7:local": {
+  "file": "More Defect Images\\Image.png",
+  "size": [
+   2082,
+   2776
+  ],
+  "kind": "defect",
+  "front_face": [
+   [
+    3,
+    763
+   ],
+   [
+    2009,
+    750
+   ],
+   [
+    2072,
+    2623
+   ],
+   [
+    80,
+    2766
+   ]
+  ],
+  "edge": null,
+  "panel_color": "",
+  "defects": [
+   {
+    "type": "Blemishes",
+    "box": [
+     415,
+     770,
+     1423,
+     920
+    ],
+    "on": "front_face",
+    "description": "blemishes",
+    "confidence": 0.486
+   },
+   {
+    "type": "Blemishes",
+    "box": [
+     1,
+     437,
+     1008,
+     745
+    ],
+    "on": "front_face",
+    "description": "blemishes",
+    "confidence": 0.343
+   },
+   {
+    "type": "Blemishes",
+    "box": [
+     1,
+     439,
+     2080,
+     739
+    ],
+    "on": "front_face",
+    "description": "blemishes",
+    "confidence": 0.462
+   }
+  ],
+  "notes": "local: 4 boxes, 3 defects",
+  "model": "local",
+  "refined": true
+ },
+ "851b461f449b15fdae8fe73dc427681e50211b79:local": {
+  "file": "Uploads\\Defect\\1-D14-IBUS501793 Line 37.jpg",
+  "size": [
+   3264,
+   2448
+  ],
+  "kind": "defect",
+  "front_face": [
+   [
+    17,
+    23
+   ],
+   [
+    3246,
+    23
+   ],
+   [
+    3246,
+    2429
+   ],
+   [
+    17,
+    2429
+   ]
+  ],
+  "edge": null,
+  "panel_color": "",
+  "defects": [
+   {
+    "type": "Cracks",
+    "box": [
+     1336,
+     1585,
+     1548,
+     1641
+    ],
+    "on": "front_face",
+    "description": "cracks",
+    "confidence": 0.184
+   }
+  ],
+  "notes": "local: 2 boxes, 1 defects",
+  "model": "local",
+  "refined": true
+ },
+ "0be258b8c2a9e94fa86cc55f10d846234c602a76:local": {
+  "file": "Uploads\\Defect\\1-D2-IBUS501793 Line 36.jpg",
+  "size": [
+   3264,
+   2448
+  ],
+  "kind": "defect",
+  "front_face": [
+   [
+    408,
+    583
+   ],
+   [
+    3252,
+    441
+   ],
+   [
+    3223,
+    2436
+   ],
+   [
+    367,
+    2436
+   ]
+  ],
+  "edge": null,
+  "panel_color": "",
+  "defects": [
+   {
+    "type": "Burns",
+    "box": [
+     1741,
+     6,
+     2100,
+     510
+    ],
+    "on": "front_face",
+    "description": "burns",
+    "confidence": 0.294
+   }
+  ],
+  "notes": "local: 2 boxes, 1 defects",
+  "model": "local",
+  "refined": true
+ },
+ "55fc3d2316a2ef8c44b314f31162e00e07daa401:local": {
+  "file": "Uploads\\Defect\\1-D3-IBUS501088 Line 33.jpg",
+  "size": [
+   2448,
+   3264
+  ],
+  "kind": "defect",
+  "front_face": [
+   [
+    1,
+    1
+   ],
+   [
+    2446,
+    1
+   ],
+   [
+    2446,
+    3259
+   ],
+   [
+    1,
+    3259
+   ]
+  ],
+  "edge": null,
+  "panel_color": "",
+  "defects": [
+   {
+    "type": "Discoloration",
+    "box": [
+     992,
+     318,
+     1301,
+     631
+    ],
+    "on": "front_face",
+    "description": "discoloration",
+    "confidence": 0.851
+   },
+   {
+    "type": "Discoloration",
+    "box": [
+     916,
+     2005,
+     1614,
+     2250
+    ],
+    "on": "front_face",
+    "description": "discoloration",
+    "confidence": 0.701
+   }
+  ],
+  "notes": "local: 3 boxes, 2 defects",
+  "model": "local",
+  "refined": true
+ },
+ "cf4db80c2d560571cc2bad177f6c4f0f7945c76b:local": {
+  "file": "Uploads\\Defect\\1-D3-IBUS501904 Line 31.jpg",
+  "size": [
+   3264,
+   2448
+  ],
+  "kind": "defect",
+  "front_face": null,
+  "edge": null,
+  "panel_color": "",
+  "defects": [
+   {
+    "type": "Blemishes",
+    "box": [
+     2315,
+     2157,
+     2857,
+     2446
+    ],
+    "on": "front_face",
+    "description": "blemishes",
+    "confidence": 0.245
+   },
+   {
+    "type": "Discoloration",
+    "box": [
+     1274,
+     735,
+     1884,
+     1036
+    ],
+    "on": "front_face",
+    "description": "discoloration",
+    "confidence": 0.315
+   }
+  ],
+  "notes": "local: 2 boxes, 2 defects",
+  "model": "local",
+  "refined": true
+ },
+ "79dd8dc12916c7d202213fa2e74a9e9083083425:local": {
+  "file": "Uploads\\Defect\\1-D5-IBUS503684 LINE 39.jpg",
+  "size": [
+   3264,
+   2448
+  ],
+  "kind": "defect",
+  "front_face": [
+   [
+    951,
+    449
+   ],
+   [
+    3252,
+    449
+   ],
+   [
+    3252,
+    2436
+   ],
+   [
+    951,
+    2436
+   ]
+  ],
+  "edge": null,
+  "panel_color": "",
+  "defects": [
+   {
+    "type": "Surface Bumps",
+    "box": [
+     2292,
+     1641,
+     2603,
+     1952
+    ],
+    "on": "front_face",
+    "description": "surface bumps",
+    "confidence": 0.273
+   }
+  ],
+  "notes": "local: 3 boxes, 1 defects",
+  "model": "local",
+  "refined": true
+ },
+ "a12ebeec888580b01656a7dd9ea35e0fbd69f339:local": {
+  "file": "Uploads\\Defect\\4-S21-IBUS502708 LINE 38.jpg",
+  "size": [
+   3264,
+   2448
+  ],
+  "kind": "defect",
+  "front_face": null,
+  "edge": null,
+  "panel_color": "",
+  "defects": [
+   {
+    "type": "Blemishes",
+    "box": [
+     1672,
+     1139,
+     2119,
+     1753
+    ],
+    "on": "front_face",
+    "description": "blemishes",
+    "confidence": 0.359
+   },
+   {
+    "type": "Scratches",
+    "box": [
+     2338,
+     559,
+     3262,
+     1631
+    ],
+    "on": "front_face",
+    "description": "scratches",
+    "confidence": 0.73
+   }
+  ],
+  "notes": "local: 2 boxes, 2 defects",
+  "model": "local",
+  "refined": true
+ },
+ "77c00e2dd09ea60ef329123b9cbb4c99a52564a3:local": {
+  "file": "Uploads\\Defect\\2-D1-IBUS501561 Line 32.jpg",
+  "size": [
+   3264,
+   2448
+  ],
+  "kind": "defect",
+  "front_face": null,
+  "edge": null,
+  "panel_color": "",
+  "defects": [
+   {
+    "type": "Surface Bumps",
+    "box": [
+     347,
+     1445,
+     595,
+     1683
+    ],
+    "on": "front_face",
+    "description": "surface bumps",
+    "confidence": 0.698
+   },
+   {
+    "type": "Blemishes",
+    "box": [
+     455,
+     1,
+     941,
+     1139
+    ],
+    "on": "front_face",
+    "description": "blemishes",
+    "confidence": 0.431
+   }
+  ],
+  "notes": "local: 2 boxes, 2 defects",
+  "model": "local",
+  "refined": true
+ }
+}

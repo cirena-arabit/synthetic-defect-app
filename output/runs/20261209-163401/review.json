@@ -1,0 +1,18 @@
+{
+ "images\\MAT-001-C01\\MAT-001-C01_002_classical.jpg": "approved",
+ "rejected\\MAT-001-C02\\MAT-001-C02_002_classical.jpg": "rejected",
+ "images\\MAT-001-C02\\MAT-001-C02_001_classical.jpg": "rejected",
+ "images\\MAT-001-C03\\MAT-001-C03_002_classical.jpg": "rejected",
+ "images\\MAT-001-C04\\MAT-001-C04_001_classical.jpg": "approved",
+ "rejected\\MAT-001-C04\\MAT-001-C04_002_classical.jpg": "rejected",
+ "images\\MAT-001-C07\\MAT-001-C07_001_classical.jpg": "approved",
+ "images\\MAT-002-C07\\MAT-002-C07_002_classical.jpg": "approved",
+ "images\\MAT-002-C06\\MAT-002-C06_002_classical.jpg": "approved",
+ "images\\MAT-002-C08\\MAT-002-C08_001_classical.jpg": "rejected",
+ "images\\MAT-002-C09\\MAT-002-C09_001_classical.jpg": "approved",
+ "images\\MAT-002-C09\\MAT-002-C09_002_classical.jpg": "approved",
+ "images\\MAT-002-C10\\MAT-002-C10_001_classical.jpg": "rejected",
+ "rejected\\MAT-002-C10\\MAT-002-C10_002_classical.jpg": "rejected",
+ "images\\MAT-002-C12\\MAT-002-C12_002_classical.jpg": "approved",
+ "images\\MAT-002-C17\\MAT-002-C17_002_classical.jpg": "approved"
+}

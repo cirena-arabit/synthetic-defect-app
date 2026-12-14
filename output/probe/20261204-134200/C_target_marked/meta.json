@@ -1,0 +1,44 @@
+{
+  "variant": "C_target_marked",
+  "model": "gpt-image-2.6-sunburst",
+  "size": "1024x1536",
+  "quality": "low",
+  "prompt": "Image 1 is a defect-free toilet partition panel. Image 2 shows a real manufacturing defect (scratches). Recreate that defect on image 1. Place it inside the area circled in red on image 1. Defect: curved / irregular scratch, medium / deep, visible at 18 inches. Adapt the defect to image 1's surface color, texture and lighting so it looks physically real, as if photographed in the same shot. Keep image 1's framing, camera angle, panel, background and colors exactly the same; change nothing outside the defect area. Do not draw any red marks, circles or outlines.",
+  "target_box": [
+    502,
+    938,
+    821,
+    1116
+  ],
+  "scenario": {
+    "scenario_id": "MAT-005 (probe)",
+    "defect_type": "Scratches",
+    "appearance": "Curved / irregular scratch",
+    "face": "Front Face",
+    "zone": "Middle",
+    "size": "Medium / deep",
+    "visibility": "Visible at 18 inches"
+  },
+  "seconds": 10.3,
+  "usage": {
+    "input_tokens": 2330,
+    "input_tokens_details": {
+      "image_tokens": 2033,
+      "text_tokens": 297
+    },
+    "output_tokens": 664,
+    "total_tokens": 2994,
+    "output_tokens_details": {
+      "image_tokens": 664,
+      "text_tokens": 0
+    }
+  },
+  "output_size": [
+    1024,
+    1536
+  ],
+  "paste_back": {
+    "mean_change_inside_box": 19.8,
+    "mean_change_outside_box": 11.02
+  }
+}

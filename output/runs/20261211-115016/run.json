@@ -1,0 +1,27 @@
+{
+  "scenarios": [
+    "MAT-001-C01"
+  ],
+  "types": null,
+  "faces": null,
+  "max_scenarios": null,
+  "count": null,
+  "method": [
+    "classical"
+  ],
+  "analyzer": "local",
+  "allow_paid": false,
+  "strength": 0.5,
+  "quality": "low",
+  "allow_text_only": false,
+  "clean": null,
+  "defect": null,
+  "min_change": 4.0,
+  "workers": 4,
+  "seed": 1,
+  "placement": "both",
+  "plan_color": "prefer",
+  "confirmed_only": true,
+  "no_analyze": true,
+  "dry_run": false
+}

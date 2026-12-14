@@ -1,0 +1,2978 @@
+{
+ "Bad Samples\\IMG_4856.jpg": {
+  "defects": {
+   "1": {
+    "type": "Blemishes",
+    "mask": true,
+    "mask_auto": true,
+    "outline_review": {
+     "verdict": "ok",
+     "note": "",
+     "by": "Claude"
+    }
+   },
+   "0": {
+    "type": "Blemishes",
+    "mask": true,
+    "mask_auto": true,
+    "outline_review": {
+     "verdict": "ok",
+     "note": "",
+     "by": "Claude"
+    }
+   }
+  }
+ },
+ "Bad Samples\\IMG_4789.JPG": {
+  "defects": {
+   "0": {
+    "type": "Blemishes",
+    "mask": true,
+    "mask_auto": true,
+    "outline_review": {
+     "verdict": "ok",
+     "note": "",
+     "by": "Claude"
+    }
+   }
+  }
+ },
+ "Bad Samples\\IMG_4781.jpg": {
+  "defects": {
+   "0": {
+    "type": "Cracks",
+    "mask": true
+   }
+  },
+  "front_face": [
+   [
+    0,
+    0
+   ],
+   [
+    2213,
+    0
+   ],
+   [
+    2198,
+    1582
+   ],
+   [
+    7,
+    1678
+   ]
+  ],
+  "material": "Cello"
+ },
+ "Bad Samples\\IMG_4779.jpg": {
+  "defects": {
+   "0": {
+    "type": "Chips",
+    "mask": true
+   }
+  },
+  "front_face": [
+   [
+    0,
+    0
+   ],
+   [
+    2213,
+    10
+   ],
+   [
+    2213,
+    2950
+   ],
+   [
+    0,
+    2950
+   ]
+  ],
+  "material": "Cello"
+ },
+ "Bad Samples\\IMG_4778.jpg": {
+  "defects": {
+   "0": {
+    "type": "Chips",
+    "mask": true
+   }
+  },
+  "front_face": [
+   [
+    0,
+    0
+   ],
+   [
+    2213,
+    0
+   ],
+   [
+    2213,
+    2950
+   ],
+   [
+    0,
+    2950
+   ]
+  ],
+  "material": "Cello"
+ },
+ "Bad Samples\\IMG_4787.JPG": {
+  "defects": {
+   "0": {
+    "type": "Dents",
+    "mask": true,
+    "mask_auto": true,
+    "outline_review": {
+     "verdict": "ok",
+     "note": "",
+     "by": "Claude"
+    }
+   }
+  }
+ },
+ "Bad Samples\\IMG_4791.JPG": {
+  "defects": {
+   "0": {
+    "type": "Deep Cut into Phenolic",
+    "removed": true
+   }
+  },
+  "added": [
+   {
+    "box": [
+     1836,
+     1365,
+     2152,
+     2637
+    ],
+    "type": "Chips"
+   }
+  ],
+  "kind": "unusable"
+ },
+ "Bad Samples\\IMG_4786.JPG": {
+  "defects": {
+   "1": {
+    "type": "Dents",
+    "mask": true,
+    "mask_auto": true,
+    "outline_review": {
+     "verdict": "ok",
+     "note": "",
+     "by": "Claude"
+    }
+   },
+   "0": {
+    "type": "Dents",
+    "removed": true
+   },
+   "3": {
+    "removed": true
+   },
+   "2": {
+    "removed": true
+   },
+   "4": {
+    "type": "Dents",
+    "removed": true
+   },
+   "5": {
+    "type": "Dents",
+    "mask": true,
+    "mask_auto": true,
+    "outline_review": {
+     "verdict": "ok",
+     "note": "",
+     "by": "Claude"
+    }
+   },
+   "6": {
+    "type": "Dents",
+    "mask": true
+   }
+  },
+  "added": [
+   {
+    "box": [
+     797,
+     2681,
+     1365,
+     3147
+    ],
+    "type": "Chips"
+   },
+   {
+    "box": [
+     762,
+     2676,
+     872,
+     2747
+    ],
+    "type": "Chips"
+   },
+   {
+    "box": [
+     867,
+     2681,
+     1321,
+     3178
+    ],
+    "type": "Chips"
+   },
+   {
+    "box": [
+     1668,
+     2923,
+     2003,
+     3363
+    ],
+    "type": "Chips"
+   },
+   {
+    "box": [
+     854,
+     2601,
+     1571,
+     3143
+    ],
+    "type": "Chips"
+   }
+  ],
+  "front_face": [
+   [
+    0,
+    0
+   ],
+   [
+    3023,
+    0
+   ],
+   [
+    3023,
+    4031
+   ],
+   [
+    0,
+    4031
+   ]
+  ],
+  "material": "Pearl Grey"
+ },
+ "Good Samples\\IMG_4813.jpg": {
+  "front_face": [
+   [
+    0,
+    506
+   ],
+   [
+    2213,
+    490
+   ],
+   [
+    2213,
+    2590
+   ],
+   [
+    0,
+    2564
+   ]
+  ]
+ },
+ "Good Samples\\IMG_4814.jpg": {
+  "front_face": [
+   [
+    0,
+    301
+   ],
+   [
+    2062,
+    245
+   ],
+   [
+    2213,
+    2825
+   ],
+   [
+    0,
+    2887
+   ]
+  ],
+  "material": "Cello"
+ },
+ "Good Samples\\IMG_4815.jpg": {
+  "front_face": [
+   [
+    0,
+    253
+   ],
+   [
+    2146,
+    219
+   ],
+   [
+    2213,
+    2606
+   ],
+   [
+    14,
+    2656
+   ]
+  ],
+  "material": "Cello"
+ },
+ "Good Samples\\IMG_4820.jpg": {
+  "front_face": [
+   [
+    0,
+    197
+   ],
+   [
+    2213,
+    216
+   ],
+   [
+    2213,
+    2709
+   ],
+   [
+    0,
+    2664
+   ]
+  ],
+  "material": "Pressed Linen"
+ },
+ "Good Samples\\IMG_4821.jpg": {
+  "front_face": [
+   [
+    0,
+    197
+   ],
+   [
+    2203,
+    199
+   ],
+   [
+    2213,
+    2851
+   ],
+   [
+    0,
+    2829
+   ]
+  ],
+  "material": "Pressed Linen"
+ },
+ "Good Samples\\IMG_4825.jpg": {
+  "front_face": [
+   [
+    66,
+    111
+   ],
+   [
+    2770,
+    111
+   ],
+   [
+    2777,
+    2213
+   ],
+   [
+    63,
+    2213
+   ]
+  ],
+  "material": "Pressed Linen"
+ },
+ "Good Samples\\IMG_4826.jpg": {
+  "front_face": [
+   [
+    0,
+    0
+   ],
+   [
+    2796,
+    0
+   ],
+   [
+    2874,
+    2213
+   ],
+   [
+    0,
+    2213
+   ]
+  ],
+  "material": "Pressed Linen"
+ },
+ "Good Samples\\IMG_4829.jpg": {
+  "front_face": [
+   [
+    0,
+    976
+   ],
+   [
+    1891,
+    976
+   ],
+   [
+    1875,
+    1620
+   ],
+   [
+    0,
+    1633
+   ]
+  ],
+  "material": "Satin Stainless with Black Core"
+ },
+ "Good Samples\\IMG_4835.jpg": {
+  "front_face": [
+   [
+    0,
+    1169
+   ],
+   [
+    1951,
+    1002
+   ],
+   [
+    2024,
+    1701
+   ],
+   [
+    0,
+    1859
+   ]
+  ],
+  "material": "Cello"
+ },
+ "Good Samples\\IMG_4841.jpg": {
+  "front_face": [
+   [
+    0,
+    854
+   ],
+   [
+    2213,
+    829
+   ],
+   [
+    2213,
+    2548
+   ],
+   [
+    0,
+    2542
+   ]
+  ],
+  "material": "Phantom Ecru"
+ },
+ "Good Samples\\IMG_4845.jpg": {
+  "front_face": [
+   [
+    231,
+    118
+   ],
+   [
+    2213,
+    139
+   ],
+   [
+    2213,
+    2950
+   ],
+   [
+    255,
+    2950
+   ]
+  ],
+  "material": "Ice White"
+ },
+ "Good Samples\\IMG_4846.jpg": {
+  "front_face": [
+   [
+    36,
+    434
+   ],
+   [
+    2213,
+    396
+   ],
+   [
+    2213,
+    2848
+   ],
+   [
+    77,
+    2894
+   ]
+  ],
+  "material": "Ice White"
+ },
+ "Good Samples\\IMG_4849.jpg": {
+  "front_face": [
+   [
+    0,
+    1086
+   ],
+   [
+    1627,
+    1018
+   ],
+   [
+    1682,
+    1730
+   ],
+   [
+    0,
+    1830
+   ]
+  ],
+  "material": "Cello"
+ },
+ "Good Samples\\IMG_4853.jpg": {
+  "front_face": [
+   [
+    165,
+    393
+   ],
+   [
+    2213,
+    454
+   ],
+   [
+    2213,
+    2950
+   ],
+   [
+    83,
+    2950
+   ]
+  ],
+  "kind": "defect",
+  "added": [
+   {
+    "box": [
+     606,
+     606,
+     980,
+     1369
+    ],
+    "type": "Blemishes"
+   },
+   {
+    "box": [
+     219,
+     1859,
+     1031,
+     2706
+    ],
+    "type": "Blemishes"
+   }
+  ],
+  "material": "Pressed Linen",
+  "defects": {
+   "0": {
+    "mask": true
+   },
+   "1": {
+    "mask": true
+   }
+  }
+ },
+ "Good Samples\\IMG_4868.jpg": {
+  "front_face": [
+   [
+    240,
+    819
+   ],
+   [
+    2213,
+    786
+   ],
+   [
+    2213,
+    2142
+   ],
+   [
+    245,
+    2187
+   ]
+  ],
+  "material": "High Line"
+ },
+ "Good Samples\\IMG_4869.jpg": {
+  "front_face": [
+   [
+    0,
+    715
+   ],
+   [
+    2213,
+    742
+   ],
+   [
+    2213,
+    2542
+   ],
+   [
+    0,
+    2506
+   ]
+  ],
+  "material": "Cello"
+ },
+ "Good Samples\\IMG_4870.jpg": {
+  "front_face": [
+   [
+    922,
+    454
+   ],
+   [
+    2213,
+    464
+   ],
+   [
+    2213,
+    2477
+   ],
+   [
+    937,
+    2497
+   ]
+  ],
+  "material": "Pressed Linen"
+ },
+ "Good Samples\\IMG_4871.jpg": {
+  "front_face": [
+   [
+    7,
+    491
+   ],
+   [
+    2213,
+    474
+   ],
+   [
+    2213,
+    2693
+   ],
+   [
+    0,
+    2706
+   ]
+  ],
+  "material": "Pressed Linen"
+ },
+ "Good Samples\\IMG_4872.jpg": {
+  "front_face": [
+   [
+    116,
+    541
+   ],
+   [
+    2213,
+    554
+   ],
+   [
+    2213,
+    2355
+   ],
+   [
+    142,
+    2432
+   ]
+  ],
+  "material": "Ice White"
+ },
+ "Good Samples\\IMG_4873.jpg": {
+  "front_face": [
+   [
+    173,
+    535
+   ],
+   [
+    2213,
+    512
+   ],
+   [
+    2213,
+    2387
+   ],
+   [
+    158,
+    2403
+   ]
+  ],
+  "material": "Ice White"
+ },
+ "Bad Samples\\IMG_4780.jpg": {
+  "added": [
+   {
+    "box": [
+     902,
+     1305,
+     1154,
+     1453
+    ],
+    "type": "Chips"
+   }
+  ],
+  "front_face": [
+   [
+    0,
+    0
+   ],
+   [
+    2213,
+    0
+   ],
+   [
+    2213,
+    2950
+   ],
+   [
+    0,
+    2950
+   ]
+  ],
+  "material": "Cello",
+  "defects": {
+   "0": {
+    "mask": true
+   }
+  }
+ },
+ "Bad Samples\\IMG_4788.JPG": {
+  "defects": {
+   "0": {
+    "type": "Dents",
+    "mask": true,
+    "mask_auto": true,
+    "outline_review": {
+     "verdict": "ok",
+     "note": "",
+     "by": "Claude"
+    }
+   }
+  }
+ },
+ "Bad Samples\\IMG_4811.JPG": {
+  "added": [
+   {
+    "box": [
+     762,
+     2056,
+     1519,
+     2685
+    ],
+    "type": "Scratches"
+   },
+   {
+    "box": [
+     396,
+     902,
+     2711,
+     2012
+    ],
+    "type": "Scratches"
+   },
+   {
+    "box": [
+     436,
+     946,
+     2619,
+     2007
+    ],
+    "type": "Scratches"
+   }
+  ],
+  "defects": {
+   "1": {
+    "removed": true
+   },
+   "0": {
+    "mask": true
+   },
+   "2": {
+    "mask": true
+   }
+  },
+  "material": "Cello",
+  "front_face": [
+   [
+    75,
+    929
+   ],
+   [
+    3023,
+    383
+   ],
+   [
+    3023,
+    2615
+   ],
+   [
+    801,
+    3741
+   ]
+  ]
+ },
+ "Bad Samples\\IMG_4812.JPG": {
+  "added": [
+   {
+    "box": [
+     1294,
+     1435,
+     2073,
+     1963
+    ],
+    "type": "Scratches"
+   },
+   {
+    "box": [
+     1360,
+     1549,
+     1990,
+     1919
+    ],
+    "type": "Scratches"
+   },
+   {
+    "box": [
+     1290,
+     1629,
+     1730,
+     1928
+    ],
+    "type": "Scratches"
+   },
+   {
+    "box": [
+     1541,
+     1475,
+     2100,
+     1827
+    ],
+    "type": "Scratches"
+   }
+  ],
+  "defects": {
+   "0": {
+    "removed": true
+   },
+   "1": {
+    "type": "Deep Cut into Phenolic",
+    "mask": true
+   },
+   "2": {
+    "mask": true
+   },
+   "3": {
+    "removed": true
+   }
+  },
+  "front_face": [
+   [
+    0,
+    683
+   ],
+   [
+    3021,
+    683
+   ],
+   [
+    3021,
+    4029
+   ],
+   [
+    0,
+    4029
+   ]
+  ],
+  "front_face_from_mask": true,
+  "panel_mask": true,
+  "material": "Pressed Linen"
+ },
+ "Bad Samples\\IMG_4816.jpg": {
+  "added": [
+   {
+    "box": [
+     558,
+     1260,
+     931,
+     1511
+    ],
+    "type": "Scratches"
+   }
+  ],
+  "defects": {
+   "0": {
+    "type": "Dents",
+    "mask": true
+   }
+  },
+  "material": "Cello"
+ },
+ "Bad Samples\\IMG_4817.jpg": {
+  "added": [
+   {
+    "box": [
+     1373,
+     957,
+     1614,
+     1472
+    ],
+    "type": "Scratches"
+   }
+  ],
+  "defects": {
+   "0": {
+    "type": "Dents",
+    "mask": true
+   }
+  },
+  "material": "Pressed Linen"
+ },
+ "Bad Samples\\IMG_4818.jpg": {
+  "added": [
+   {
+    "box": [
+     890,
+     1247,
+     1341,
+     1608
+    ],
+    "type": "Scratches"
+   }
+  ],
+  "defects": {
+   "0": {
+    "type": "Dents",
+    "mask": true
+   }
+  },
+  "material": "Pressed Linen"
+ },
+ "Bad Samples\\IMG_4819.jpg": {
+  "added": [
+   {
+    "box": [
+     989,
+     1118,
+     1357,
+     1308
+    ],
+    "type": "Scratches"
+   }
+  ],
+  "defects": {
+   "0": {
+    "type": "Chips",
+    "mask": true,
+    "mask_auto": true,
+    "outline_review": {
+     "verdict": "ok",
+     "note": "",
+     "by": "Claude"
+    }
+   }
+  },
+  "material": "Pressed Linen"
+ },
+ "Bad Samples\\IMG_4822.jpg": {
+  "defects": {
+   "1": {
+    "removed": true
+   },
+   "0": {
+    "type": "Chips",
+    "mask": true,
+    "mask_auto": true,
+    "outline_review": {
+     "verdict": "ok",
+     "note": "",
+     "by": "Claude"
+    }
+   }
+  }
+ },
+ "Bad Samples\\IMG_4823.jpg": {
+  "defects": {
+   "0": {
+    "type": "Chips",
+    "mask": true,
+    "mask_auto": true,
+    "outline_review": {
+     "verdict": "ok",
+     "note": "",
+     "by": "Claude"
+    }
+   }
+  }
+ },
+ "Bad Samples\\IMG_4824.jpg": {
+  "added": [
+   {
+    "box": [
+     983,
+     1434,
+     1167,
+     1598
+    ],
+    "type": "Scratches"
+   },
+   {
+    "box": [
+     1067,
+     1495,
+     1144,
+     1566
+    ],
+    "type": "Scratches"
+   },
+   {
+    "box": [
+     1051,
+     1501,
+     1147,
+     1566
+    ],
+    "type": "Scratches"
+   },
+   {
+    "box": [
+     1044,
+     1488,
+     1157,
+     1572
+    ],
+    "type": "Scratches"
+   }
+  ],
+  "defects": {
+   "0": {
+    "removed": true
+   },
+   "1": {
+    "removed": true
+   },
+   "2": {
+    "removed": true
+   },
+   "3": {
+    "type": "Deep Cut into Phenolic",
+    "mask": true,
+    "mask_auto": true,
+    "outline_review": {
+     "verdict": "ok",
+     "note": "",
+     "by": "Claude"
+    }
+   }
+  }
+ },
+ "Bad Samples\\IMG_4827.jpg": {
+  "added": [
+   {
+    "box": [
+     873,
+     1024,
+     1544,
+     1131
+    ],
+    "type": "Deep Cut into Phenolic"
+   }
+  ],
+  "defects": {
+   "0": {
+    "mask": true,
+    "mask_auto": true,
+    "outline_review": {
+     "verdict": "ok",
+     "note": "",
+     "by": "Claude"
+    }
+   }
+  }
+ },
+ "Bad Samples\\IMG_4828.jpg": {
+  "defects": {
+   "0": {
+    "type": "Chips",
+    "mask": true,
+    "mask_auto": true,
+    "outline_review": {
+     "verdict": "ok",
+     "note": "",
+     "by": "Claude"
+    }
+   },
+   "1": {
+    "type": "Chips",
+    "mask": true,
+    "mask_auto": true,
+    "outline_review": {
+     "verdict": "ok",
+     "note": "",
+     "by": "Claude"
+    }
+   }
+  }
+ },
+ "Bad Samples\\IMG_4830.jpg": {
+  "kind": "unusable"
+ },
+ "Bad Samples\\IMG_4831.jpg": {
+  "kind": "unusable"
+ },
+ "Bad Samples\\IMG_4832.jpg": {
+  "kind": "unusable"
+ },
+ "Bad Samples\\IMG_4834.jpg": {
+  "kind": "unusable"
+ },
+ "Bad Samples\\IMG_4836.jpg": {
+  "kind": "unusable"
+ },
+ "Bad Samples\\IMG_4837.jpg": {
+  "kind": "unusable"
+ },
+ "Bad Samples\\IMG_4838.jpg": {
+  "kind": "unusable"
+ },
+ "Bad Samples\\IMG_4843.jpg": {
+  "defects": {
+   "0": {
+    "type": "Chips",
+    "mask": true,
+    "mask_auto": true,
+    "outline_review": {
+     "verdict": "ok",
+     "note": "",
+     "by": "Claude"
+    }
+   },
+   "1": {
+    "type": "Chips",
+    "mask": true,
+    "mask_auto": true,
+    "outline_review": {
+     "verdict": "ok",
+     "note": "",
+     "by": "Claude"
+    }
+   }
+  }
+ },
+ "Bad Samples\\IMG_4847.jpg": {
+  "kind": "unusable"
+ },
+ "Good Samples\\IMG_4844.jpg": {
+  "kind": "defect",
+  "added": [
+   {
+    "box": [
+     530,
+     725,
+     939,
+     1063
+    ],
+    "type": "Chips"
+   },
+   {
+    "box": [
+     530,
+     1956,
+     943,
+     2313
+    ],
+    "type": "Chips"
+   },
+   {
+    "box": [
+     527,
+     1978,
+     936,
+     2320
+    ],
+    "type": "Chips"
+   }
+  ],
+  "defects": {
+   "1": {
+    "removed": true
+   },
+   "0": {
+    "mask": true,
+    "mask_auto": true,
+    "outline_review": {
+     "verdict": "ok",
+     "note": "",
+     "by": "Claude"
+    }
+   },
+   "2": {
+    "mask": true,
+    "mask_auto": true,
+    "outline_review": {
+     "verdict": "ok",
+     "note": "",
+     "by": "Claude"
+    }
+   }
+  },
+  "material": "Phantom Ecru"
+ },
+ "Bad Samples\\IMG_4850.jpg": {
+  "defects": {
+   "0": {
+    "removed": true
+   },
+   "1": {
+    "type": "Chips",
+    "mask": true,
+    "mask_auto": true,
+    "outline_review": {
+     "verdict": "ok",
+     "note": "",
+     "by": "Claude"
+    }
+   }
+  }
+ },
+ "Bad Samples\\IMG_4852.jpg": {
+  "defects": {
+   "0": {
+    "type": "Chips",
+    "mask": true,
+    "mask_auto": true,
+    "outline_review": {
+     "verdict": "ok",
+     "note": "",
+     "by": "Claude"
+    }
+   }
+  }
+ },
+ "Bad Samples\\IMG_4854.jpg": {
+  "defects": {
+   "0": {
+    "type": "Chips",
+    "mask": true,
+    "mask_auto": true,
+    "outline_review": {
+     "verdict": "ok",
+     "note": "",
+     "by": "Claude"
+    }
+   },
+   "1": {
+    "mask": true,
+    "mask_auto": true,
+    "outline_review": {
+     "verdict": "ok",
+     "note": "",
+     "by": "Claude"
+    }
+   }
+  },
+  "added": [
+   {
+    "box": [
+     227,
+     548,
+     685,
+     776
+    ],
+    "type": "Scratches"
+   }
+  ]
+ },
+ "Bad Samples\\IMG_4857.jpg": {
+  "added": [
+   {
+    "box": [
+     411,
+     2136,
+     1806,
+     2262
+    ],
+    "type": "Blemishes"
+   },
+   {
+    "box": [
+     421,
+     2078,
+     1700,
+     2384
+    ],
+    "type": "Blemishes"
+   },
+   {
+    "box": [
+     2067,
+     2049,
+     2209,
+     2152
+    ],
+    "type": "Blemishes"
+   },
+   {
+    "box": [
+     1912,
+     2171,
+     2083,
+     2336
+    ],
+    "type": "Blemishes"
+   },
+   {
+    "box": [
+     1448,
+     2552,
+     2183,
+     2700
+    ],
+    "type": "Blemishes"
+   }
+  ],
+  "defects": {
+   "0": {
+    "removed": true
+   },
+   "1": {
+    "mask": true,
+    "mask_auto": true,
+    "outline_review": {
+     "verdict": "ok",
+     "note": "",
+     "by": "Claude"
+    }
+   },
+   "2": {
+    "mask": true,
+    "mask_auto": true,
+    "outline_review": {
+     "verdict": "ok",
+     "note": "",
+     "by": "Claude"
+    }
+   },
+   "3": {
+    "mask": true,
+    "mask_auto": true,
+    "outline_review": {
+     "verdict": "ok",
+     "note": "",
+     "by": "Claude"
+    }
+   },
+   "4": {
+    "mask": true
+   }
+  },
+  "front_face": [
+   [
+    100,
+    520
+   ],
+   [
+    2213,
+    535
+   ],
+   [
+    2198,
+    2685
+   ],
+   [
+    199,
+    2623
+   ]
+  ],
+  "material": "Pressed Linen"
+ },
+ "Bad Samples\\IMG_4858.jpg": {
+  "added": [
+   {
+    "box": [
+     227,
+     1089,
+     1429,
+     2864
+    ],
+    "type": "Blemishes"
+   },
+   {
+    "box": [
+     179,
+     1137,
+     1455,
+     2916
+    ],
+    "type": "Blemishes"
+   }
+  ],
+  "defects": {
+   "0": {
+    "removed": true
+   },
+   "1": {
+    "mask": true
+   }
+  },
+  "material": "Cello"
+ },
+ "Bad Samples\\IMG_4862.jpg": {
+  "defects": {
+   "0": {
+    "type": "Chips",
+    "mask": true,
+    "mask_auto": true,
+    "outline_review": {
+     "verdict": "ok",
+     "note": "",
+     "by": "Claude"
+    }
+   },
+   "1": {
+    "type": "Chips",
+    "mask": true,
+    "mask_auto": true,
+    "outline_review": {
+     "verdict": "ok",
+     "note": "",
+     "by": "Claude"
+    }
+   }
+  }
+ },
+ "Bad Samples\\IMG_4863.jpg": {
+  "defects": {
+   "0": {
+    "removed": true
+   },
+   "1": {
+    "type": "Dents",
+    "mask": true,
+    "mask_auto": true,
+    "outline_review": {
+     "verdict": "ok",
+     "note": "",
+     "by": "Claude"
+    }
+   },
+   "2": {
+    "type": "Dents",
+    "mask": true
+   },
+   "3": {
+    "removed": true
+   },
+   "4": {
+    "type": "Scratches",
+    "mask": true,
+    "mask_auto": true,
+    "outline_review": {
+     "verdict": "ok",
+     "note": "",
+     "by": "Claude"
+    }
+   }
+  },
+  "added": [
+   {
+    "box": [
+     553,
+     1608,
+     769,
+     1769
+    ],
+    "type": "Blemishes"
+   },
+   {
+    "box": [
+     508,
+     2010,
+     724,
+     2168
+    ],
+    "type": "Blemishes"
+   },
+   {
+    "box": [
+     875,
+     1695,
+     965,
+     1930
+    ],
+    "type": "Blemishes"
+   },
+   {
+    "box": [
+     859,
+     1701,
+     988,
+     1943
+    ],
+    "type": "Blemishes"
+   }
+  ],
+  "material": "Pressed Linen"
+ },
+ "Bad Samples\\IMG_4864.jpg": {
+  "added": [
+   {
+    "box": [
+     1039,
+     2133,
+     1300,
+     2477
+    ],
+    "type": "Blemishes"
+   }
+  ],
+  "defects": {
+   "0": {
+    "type": "Chips",
+    "mask": true,
+    "mask_auto": true,
+    "outline_review": {
+     "verdict": "ok",
+     "note": "",
+     "by": "Claude"
+    }
+   }
+  }
+ },
+ "Bad Samples\\IMG_4865.jpg": {
+  "defects": {
+   "0": {
+    "type": "Discoloration",
+    "mask": true
+   }
+  }
+ },
+ "More Defect Images\\6.jpg": {
+  "kind": "unusable"
+ },
+ "More Defect Images\\Image (1) 23.jpg": {
+  "kind": "unusable"
+ },
+ "More Defect Images\\Image (1).jpg": {
+  "kind": "unusable"
+ },
+ "More Defect Images\\Image (10).jpg": {
+  "defects": {
+   "0": {
+    "removed": true
+   },
+   "1": {
+    "mask": true,
+    "mask_auto": true,
+    "outline_review": {
+     "verdict": "ok",
+     "note": "",
+     "by": "Claude"
+    }
+   }
+  },
+  "added": [
+   {
+    "box": [
+     937,
+     1600,
+     1354,
+     2434
+    ],
+    "type": "Scratches"
+   }
+  ],
+  "material": "Black Stone"
+ },
+ "More Defect Images\\Image (10)9.jpg": {
+  "defects": {
+   "0": {
+    "removed": true
+   },
+   "1": {
+    "removed": true
+   },
+   "2": {
+    "removed": true
+   },
+   "4": {
+    "removed": true
+   },
+   "3": {
+    "type": "Chips",
+    "mask": true
+   },
+   "5": {
+    "type": "Chips",
+    "mask": true,
+    "mask_auto": true,
+    "outline_review": {
+     "verdict": "ok",
+     "note": "",
+     "by": "Claude"
+    }
+   },
+   "6": {
+    "type": "Chips",
+    "mask": true,
+    "mask_auto": true,
+    "outline_review": {
+     "verdict": "ok",
+     "note": "",
+     "by": "Claude"
+    }
+   }
+  },
+  "added": [
+   {
+    "box": [
+     1073,
+     646,
+     1252,
+     815
+    ],
+    "type": "Scratches"
+   },
+   {
+    "box": [
+     1092,
+     682,
+     1242,
+     812
+    ],
+    "type": "Scratches"
+   },
+   {
+    "box": [
+     1258,
+     888,
+     1333,
+     958
+    ],
+    "type": "Scratches"
+   },
+   {
+    "box": [
+     1226,
+     886,
+     1370,
+     1005
+    ],
+    "type": "Scratches"
+   },
+   {
+    "box": [
+     1855,
+     2252,
+     2009,
+     2409
+    ],
+    "type": "Scratches"
+   }
+  ]
+ },
+ "More Defect Images\\Image (11).jpg": {
+  "kind": "unusable"
+ },
+ "More Defect Images\\Image (11)10.jpg": {
+  "kind": "unusable"
+ },
+ "More Defect Images\\Image (12).jpg": {
+  "kind": "unusable"
+ },
+ "More Defect Images\\Image (12)11.jpg": {
+  "kind": "unusable"
+ },
+ "More Defect Images\\Image (13).jpg": {
+  "defects": {
+   "0": {
+    "type": "Chips",
+    "mask": true,
+    "mask_auto": true,
+    "outline_review": {
+     "verdict": "ok",
+     "note": "",
+     "by": "Claude"
+    }
+   }
+  },
+  "material": "Graphite Grafix"
+ },
+ "More Defect Images\\Image (14).jpg": {
+  "defects": {
+   "0": {
+    "type": "Chips",
+    "mask": true,
+    "mask_auto": true,
+    "outline_review": {
+     "verdict": "ok",
+     "note": "",
+     "by": "Claude"
+    }
+   }
+  },
+  "material": "Graphite Grafix",
+  "front_face": [
+   [
+    1062,
+    0
+   ],
+   [
+    2446,
+    1
+   ],
+   [
+    2446,
+    3262
+   ],
+   [
+    1204,
+    3263
+   ]
+  ]
+ },
+ "More Defect Images\\Image (6).jpg": {
+  "defects": {
+   "0": {
+    "type": "Chips",
+    "mask": true,
+    "mask_auto": true,
+    "outline_review": {
+     "verdict": "ok",
+     "note": "",
+     "by": "Claude"
+    }
+   }
+  }
+ },
+ "More Defect Images\\Image (9)8.jpg": {
+  "defects": {
+   "0": {
+    "removed": true
+   },
+   "1": {
+    "removed": true
+   },
+   "2": {
+    "mask": true,
+    "mask_auto": true,
+    "outline_review": {
+     "verdict": "ok",
+     "note": "",
+     "by": "Claude"
+    }
+   },
+   "3": {
+    "mask": true,
+    "mask_auto": true,
+    "outline_review": {
+     "verdict": "ok",
+     "note": "",
+     "by": "Claude"
+    }
+   },
+   "4": {
+    "mask": true,
+    "mask_auto": true,
+    "outline_review": {
+     "verdict": "ok",
+     "note": "",
+     "by": "Claude"
+    }
+   }
+  },
+  "added": [
+   {
+    "box": [
+     1080,
+     680,
+     1241,
+     814
+    ],
+    "type": "Chips"
+   },
+   {
+    "box": [
+     1238,
+     882,
+     1372,
+     1007
+    ],
+    "type": "Chips"
+   },
+   {
+    "box": [
+     1859,
+     2243,
+     2015,
+     2406
+    ],
+    "type": "Chips"
+   }
+  ]
+ },
+ "More Defect Images\\Image (15).jpg": {
+  "kind": "unusable"
+ },
+ "More Defect Images\\Image (16).jpg": {
+  "kind": "unusable"
+ },
+ "More Defect Images\\Image (17).jpg": {
+  "kind": "unusable"
+ },
+ "More Defect Images\\Image (18).jpg": {
+  "defects": {
+   "0": {
+    "type": "Surface Bumps",
+    "removed": true
+   },
+   "1": {
+    "mask": true
+   },
+   "2": {
+    "mask": true,
+    "mask_auto": true,
+    "outline_review": {
+     "verdict": "fix",
+     "note": "includes the metal insert and is ragged",
+     "by": "Claude"
+    },
+    "removed": true
+   }
+  },
+  "added": [
+   {
+    "box": [
+     1263,
+     1615,
+     1699,
+     2135
+    ],
+    "type": "Surface Bumps"
+   },
+   {
+    "box": [
+     1990,
+     304,
+     2174,
+     643
+    ],
+    "type": "Surface Bumps"
+   }
+  ],
+  "material": "Pewter Mesh"
+ },
+ "More Defect Images\\Image (19).jpg": {
+  "defects": {
+   "0": {
+    "removed": true
+   },
+   "1": {
+    "type": "Cracks",
+    "mask": true
+   }
+  },
+  "added": [
+   {
+    "box": [
+     798,
+     1190,
+     1746,
+     2024
+    ],
+    "type": "Surface Bumps"
+   }
+  ],
+  "material": "Phantom Ecru"
+ },
+ "More Defect Images\\Image (2).jpg": {
+  "kind": "unusable"
+ },
+ "More Defect Images\\Image (2)1.jpg": {
+  "defects": {
+   "0": {
+    "removed": true
+   },
+   "1": {
+    "type": "Scratches",
+    "mask": true
+   }
+  },
+  "added": [
+   {
+    "box": [
+     980,
+     1678,
+     1115,
+     1767
+    ],
+    "type": "Surface Bumps"
+   }
+  ],
+  "material": "Sand"
+ },
+ "More Defect Images\\Image (20).jpg": {
+  "kind": "unusable"
+ },
+ "More Defect Images\\Image (21).jpg": {
+  "defects": {
+   "0": {
+    "removed": true
+   },
+   "1": {
+    "removed": true
+   },
+   "2": {
+    "removed": true
+   },
+   "3": {
+    "removed": true
+   },
+   "4": {
+    "removed": true
+   }
+  },
+  "added": [
+   {
+    "box": [
+     579,
+     1598,
+     2775,
+     2157
+    ],
+    "type": "Cracks"
+   },
+   {
+    "box": [
+     592,
+     1880,
+     2260,
+     2403
+    ],
+    "type": "Cracks"
+   },
+   {
+    "box": [
+     293,
+     1611,
+     3023,
+     2007
+    ],
+    "type": "Cracks"
+   }
+  ],
+  "kind": "unusable"
+ },
+ "More Defect Images\\Image (22).jpg": {
+  "defects": {
+   "1": {
+    "type": "Chips",
+    "mask": true
+   },
+   "0": {
+    "removed": true
+   }
+  },
+  "material": "Phantom Ecru"
+ },
+ "More Defect Images\\Image (23).jpg": {
+  "added": [
+   {
+    "box": [
+     341,
+     1690,
+     2159,
+     2443
+    ],
+    "type": "Blemishes"
+   }
+  ],
+  "defects": {
+   "0": {
+    "mask": true
+   }
+  },
+  "material": "Black Stone"
+ },
+ "More Defect Images\\Image (24).jpg": {
+  "defects": {
+   "2": {
+    "removed": true
+   },
+   "1": {
+    "removed": true
+   },
+   "0": {
+    "type": "Blemishes",
+    "mask": true,
+    "mask_auto": true,
+    "outline_review": {
+     "verdict": "ok",
+     "note": "",
+     "by": "Claude"
+    }
+   }
+  }
+ },
+ "More Defect Images\\Image (25).jpg": {
+  "kind": "unusable"
+ },
+ "More Defect Images\\Image (26).jpg": {
+  "defects": {
+   "0": {
+    "type": "Chips",
+    "mask": true,
+    "mask_auto": true,
+    "outline_review": {
+     "verdict": "ok",
+     "note": "",
+     "by": "Claude"
+    }
+   },
+   "1": {
+    "type": "Chips",
+    "mask": true,
+    "mask_auto": true,
+    "outline_review": {
+     "verdict": "ok",
+     "note": "",
+     "by": "Claude"
+    }
+   }
+  },
+  "added": [
+   {
+    "box": [
+     878,
+     1824,
+     1174,
+     2049
+    ],
+    "type": "Blemishes"
+   }
+  ]
+ },
+ "More Defect Images\\Image (27).jpg": {
+  "defects": {
+   "0": {
+    "removed": true
+   },
+   "1": {
+    "type": "Chips",
+    "mask": true
+   },
+   "2": {
+    "type": "Scratches",
+    "mask": true,
+    "mask_auto": true,
+    "outline_review": {
+     "verdict": "ok",
+     "note": "",
+     "by": "Claude"
+    }
+   },
+   "7": {
+    "type": "Cracks",
+    "mask": true,
+    "mask_auto": true,
+    "outline_review": {
+     "verdict": "ok",
+     "note": "",
+     "by": "Claude"
+    }
+   },
+   "3": {
+    "type": "Scratches",
+    "mask": true,
+    "mask_auto": true,
+    "outline_review": {
+     "verdict": "ok",
+     "note": "",
+     "by": "Claude"
+    }
+   },
+   "4": {
+    "type": "Scratches",
+    "mask": true,
+    "mask_auto": true,
+    "outline_review": {
+     "verdict": "ok",
+     "note": "",
+     "by": "Claude"
+    }
+   },
+   "5": {
+    "type": "Scratches",
+    "mask": true,
+    "mask_auto": true,
+    "outline_review": {
+     "verdict": "ok",
+     "note": "",
+     "by": "Claude"
+    }
+   },
+   "6": {
+    "type": "Scratches",
+    "mask": true,
+    "mask_auto": true,
+    "outline_review": {
+     "verdict": "ok",
+     "note": "",
+     "by": "Claude"
+    }
+   }
+  },
+  "added": [
+   {
+    "box": [
+     620,
+     148,
+     989,
+     436
+    ],
+    "type": "Blemishes"
+   },
+   {
+    "box": [
+     735,
+     806,
+     1290,
+     921
+    ],
+    "type": "Blemishes"
+   },
+   {
+    "box": [
+     1123,
+     1373,
+     1371,
+     1609
+    ],
+    "type": "Blemishes"
+   },
+   {
+    "box": [
+     893,
+     1673,
+     1053,
+     1806
+    ],
+    "type": "Blemishes"
+   },
+   {
+    "box": [
+     538,
+     1991,
+     708,
+     2137
+    ],
+    "type": "Blemishes"
+   },
+   {
+    "box": [
+     274,
+     2297,
+     368,
+     2364
+    ],
+    "type": "Blemishes"
+   },
+   {
+    "box": [
+     1435,
+     115,
+     1541,
+     215
+    ],
+    "type": "Blemishes"
+   }
+  ],
+  "material": "Sand"
+ },
+ "More Defect Images\\Image (29).jpg": {
+  "defects": {
+   "0": {
+    "removed": true
+   },
+   "1": {
+    "removed": true
+   },
+   "2": {
+    "removed": true
+   }
+  },
+  "added": [
+   {
+    "box": [
+     533,
+     1992,
+     1074,
+     2281
+    ],
+    "type": "Scratches"
+   }
+  ],
+  "kind": "unusable"
+ },
+ "More Defect Images\\Image (3).jpg": {
+  "kind": "unusable"
+ },
+ "More Defect Images\\Image (3)2.jpg": {
+  "kind": "unusable"
+ },
+ "More Defect Images\\Image (28).jpg": {
+  "kind": "unusable"
+ },
+ "More Defect Images\\Image (30).jpg": {
+  "defects": {
+   "1": {
+    "removed": true
+   },
+   "0": {
+    "removed": true
+   },
+   "2": {
+    "mask": true
+   }
+  },
+  "added": [
+   {
+    "box": [
+     298,
+     1251,
+     2447,
+     1767
+    ],
+    "type": "Scratches"
+   }
+  ],
+  "material": "Ice White"
+ },
+ "More Defect Images\\Image (31).jpg": {
+  "kind": "unusable"
+ },
+ "More Defect Images\\Image (32).jpg": {
+  "defects": {
+   "0": {
+    "removed": true
+   },
+   "1": {
+    "mask": true
+   }
+  },
+  "added": [
+   {
+    "box": [
+     1100,
+     946,
+     1894,
+     1475
+    ],
+    "type": "Scratches"
+   }
+  ],
+  "front_face": [
+   [
+    1079,
+    877
+   ],
+   [
+    2146,
+    1621
+   ],
+   [
+    3263,
+    2447
+   ],
+   [
+    557,
+    2447
+   ]
+  ],
+  "material": "Light Grey"
+ },
+ "More Defect Images\\Image (33).jpg": {
+  "defects": {
+   "0": {
+    "removed": true
+   },
+   "1": {
+    "removed": true
+   },
+   "2": {
+    "mask": true,
+    "mask_auto": true,
+    "outline_review": {
+     "verdict": "ok",
+     "note": "",
+     "by": "Claude"
+    }
+   }
+  },
+  "added": [
+   {
+    "box": [
+     925,
+     2020,
+     1359,
+     2181
+    ],
+    "type": "Blemishes"
+   },
+   {
+    "box": [
+     978,
+     1999,
+     1324,
+     2181
+    ],
+    "type": "Blemishes"
+   }
+  ]
+ },
+ "More Defect Images\\Image (34).jpg": {
+  "defects": {
+   "0": {
+    "removed": true
+   },
+   "1": {
+    "mask": true,
+    "removed": true
+   },
+   "2": {
+    "removed": true
+   },
+   "4": {
+    "removed": true
+   },
+   "5": {
+    "removed": true
+   },
+   "7": {
+    "removed": true
+   },
+   "8": {
+    "mask": true
+   },
+   "6": {
+    "mask": true
+   },
+   "3": {
+    "mask": true
+   }
+  },
+  "added": [
+   {
+    "box": [
+     1064,
+     1033,
+     2447,
+     1522
+    ],
+    "type": "Scratches"
+   },
+   {
+    "box": [
+     593,
+     1126,
+     993,
+     2559
+    ],
+    "type": "Scratches"
+   },
+   {
+    "box": [
+     1437,
+     1162,
+     2445,
+     1533
+    ],
+    "type": "Scratches"
+   },
+   {
+    "box": [
+     980,
+     1013,
+     1353,
+     1180
+    ],
+    "type": "Scratches"
+   },
+   {
+    "box": [
+     1068,
+     1053,
+     1331,
+     2386
+    ],
+    "type": "Scratches"
+   },
+   {
+    "box": [
+     1043,
+     1040,
+     1311,
+     2895
+    ],
+    "type": "Scratches"
+   },
+   {
+    "box": [
+     899,
+     1119,
+     1020,
+     2379
+    ],
+    "type": "Scratches"
+   },
+   {
+    "box": [
+     662,
+     1101,
+     1342,
+     3005
+    ],
+    "type": "Scratches"
+   }
+  ],
+  "front_face": [
+   [
+    1239,
+    673
+   ],
+   [
+    2447,
+    968
+   ],
+   [
+    2436,
+    3252
+   ],
+   [
+    8,
+    3252
+   ]
+  ],
+  "material": "Black"
+ },
+ "More Defect Images\\Image (35).jpg": {
+  "added": [
+   {
+    "box": [
+     1253,
+     959,
+     2308,
+     1293
+    ],
+    "type": "Scratches"
+   },
+   {
+    "box": [
+     817,
+     1130,
+     1640,
+     1440
+    ],
+    "type": "Scratches"
+   }
+  ],
+  "defects": {
+   "0": {
+    "mask": true,
+    "mask_auto": true,
+    "outline_review": {
+     "verdict": "fix",
+     "note": "broken into fragments - brush along the scratch",
+     "by": "Claude"
+    }
+   },
+   "1": {
+    "mask": true,
+    "mask_auto": true,
+    "outline_review": {
+     "verdict": "fix",
+     "note": "only part of the scratch - brush the rest",
+     "by": "Claude"
+    }
+   }
+  }
+ },
+ "More Defect Images\\Image (36).jpg": {
+  "defects": {
+   "0": {
+    "type": "Chips",
+    "mask": true,
+    "mask_auto": true,
+    "outline_review": {
+     "verdict": "ok",
+     "note": "",
+     "by": "Claude"
+    }
+   },
+   "1": {
+    "type": "Chips",
+    "mask": true,
+    "mask_auto": true,
+    "outline_review": {
+     "verdict": "ok",
+     "note": "",
+     "by": "Claude"
+    }
+   }
+  }
+ },
+ "More Defect Images\\Image (4).jpg": {
+  "kind": "unusable"
+ },
+ "More Defect Images\\Image (4)3.jpg": {
+  "kind": "unusable"
+ },
+ "More Defect Images\\Image (5).jpg": {
+  "defects": {
+   "0": {
+    "removed": true
+   },
+   "1": {
+    "mask": true,
+    "mask_auto": true,
+    "outline_review": {
+     "verdict": "check",
+     "note": "thin line plus a loop at the start, near plastic film - check",
+     "by": "Claude"
+    }
+   }
+  },
+  "added": [
+   {
+    "box": [
+     1382,
+     2271,
+     2562,
+     3469
+    ],
+    "type": "Scratches"
+   }
+  ],
+  "front_face": [
+   [
+    378,
+    2349
+   ],
+   [
+    3023,
+    1105
+   ],
+   [
+    3023,
+    4031
+   ],
+   [
+    867,
+    4002
+   ]
+  ]
+ },
+ "More Defect Images\\Image (5)4.jpg": {
+  "kind": "unusable"
+ },
+ "More Defect Images\\Image (6)5.jpg": {
+  "kind": "unusable"
+ },
+ "More Defect Images\\Image (7).jpg": {
+  "kind": "defect",
+  "added": [
+   {
+    "box": [
+     896,
+     2126,
+     1670,
+     3315
+    ],
+    "type": "Scratches"
+   }
+  ],
+  "defects": {
+   "0": {
+    "removed": true
+   },
+   "1": {
+    "mask": true,
+    "mask_auto": true,
+    "outline_review": {
+     "verdict": "fix",
+     "note": "broken into dots - brush along the scratch",
+     "by": "Claude"
+    }
+   }
+  }
+ },
+ "More Defect Images\\Image (8).jpg": {
+  "added": [
+   {
+    "box": [
+     914,
+     1283,
+     1509,
+     2558
+    ],
+    "type": "Scratches"
+   }
+  ],
+  "defects": {
+   "0": {
+    "removed": true
+   },
+   "1": {
+    "mask": true,
+    "mask_auto": true,
+    "outline_review": {
+     "verdict": "fix",
+     "note": "broken into dots - brush along the scratch",
+     "by": "Claude"
+    }
+   }
+  }
+ },
+ "More Defect Images\\Image (8)7.jpg": {
+  "defects": {
+   "0": {
+    "type": "Scratches",
+    "mask": true,
+    "mask_auto": true,
+    "outline_review": {
+     "verdict": "ok",
+     "note": "",
+     "by": "Claude"
+    }
+   }
+  }
+ },
+ "More Defect Images\\Image (9).jpg": {
+  "defects": {
+   "0": {
+    "removed": true
+   },
+   "1": {
+    "mask": true,
+    "mask_auto": true,
+    "outline_review": {
+     "verdict": "fix",
+     "note": "broken into dots - brush along the scratch",
+     "by": "Claude"
+    }
+   }
+  },
+  "added": [
+   {
+    "box": [
+     921,
+     1600,
+     1349,
+     2459
+    ],
+    "type": "Scratches"
+   }
+  ]
+ },
+ "More Defect Images\\Image 12.jpg": {
+  "defects": {
+   "0": {
+    "type": "Scratches",
+    "mask": true,
+    "mask_auto": true,
+    "outline_review": {
+     "verdict": "ok",
+     "note": "",
+     "by": "Claude"
+    }
+   }
+  }
+ },
+ "More Defect Images\\Image.jpg": {
+  "kind": "unusable"
+ },
+ "More Defect Images\\Image.png": {
+  "defects": {
+   "0": {
+    "removed": true
+   },
+   "1": {
+    "removed": true
+   },
+   "2": {
+    "removed": true
+   },
+   "3": {
+    "removed": true
+   },
+   "4": {
+    "mask": true,
+    "mask_auto": true,
+    "outline_review": {
+     "verdict": "check",
+     "note": "flat ellipse around the insert - check the bump's extent",
+     "by": "Claude"
+    }
+   }
+  },
+  "added": [
+   {
+    "box": [
+     653,
+     1046,
+     1238,
+     1221
+    ],
+    "type": "Surface Bumps"
+   },
+   {
+    "box": [
+     605,
+     1024,
+     1283,
+     1218
+    ],
+    "type": "Surface Bumps"
+   }
+  ]
+ },
+ "Uploads\\Defect\\1-D14-IBUS501793 Line 37.jpg": {
+  "defects": {
+   "0": {
+    "mask": true,
+    "mask_auto": true,
+    "type": "Scratches",
+    "outline_review": {
+     "verdict": "fix",
+     "note": "wide area around a thin scratch - erase down to the scratch",
+     "by": "Claude"
+    }
+   }
+  }
+ },
+ "Uploads\\Defect\\1-D2-IBUS501793 Line 36.jpg": {
+  "defects": {
+   "0": {
+    "mask": true,
+    "mask_auto": true,
+    "removed": true
+   },
+   "1": {
+    "mask": true
+   }
+  },
+  "added": [
+   {
+    "box": [
+     1979,
+     986,
+     2140,
+     1034
+    ],
+    "type": "Scratches"
+   }
+  ],
+  "material": "Cello",
+  "front_face": [
+   [
+    408,
+    583
+   ],
+   [
+    3252,
+    441
+   ],
+   [
+    3263,
+    2447
+   ],
+   [
+    367,
+    2436
+   ]
+  ]
+ },
+ "Uploads\\Defect\\1-D3-IBUS501088 Line 33.jpg": {
+  "defects": {
+   "0": {
+    "mask": true,
+    "mask_auto": true,
+    "removed": true
+   },
+   "1": {
+    "mask": true,
+    "mask_auto": true,
+    "type": "Discoloration",
+    "outline_review": {
+     "verdict": "ok",
+     "note": "",
+     "by": "Claude"
+    }
+   }
+  },
+  "material": "Dove Grey with Dove Grey Core"
+ },
+ "Uploads\\Defect\\1-D3-IBUS501904 Line 31.jpg": {
+  "defects": {
+   "0": {
+    "mask": true,
+    "mask_auto": true,
+    "removed": true
+   },
+   "1": {
+    "mask": true,
+    "mask_auto": true,
+    "type": "Chips",
+    "outline_review": {
+     "verdict": "ok",
+     "note": "",
+     "by": "Claude"
+    }
+   }
+  },
+  "material": "Field Elm"
+ },
+ "Uploads\\Defect\\1-D5-IBUS503684 LINE 39.jpg": {
+  "defects": {
+   "0": {
+    "mask": true,
+    "mask_auto": true,
+    "removed": true
+   },
+   "1": {
+    "removed": true
+   },
+   "2": {
+    "removed": true
+   },
+   "3": {
+    "mask": true
+   }
+  },
+  "added": [
+   {
+    "box": [
+     1763,
+     1211,
+     2327,
+     1638
+    ],
+    "type": "Cracks"
+   },
+   {
+    "box": [
+     1771,
+     1098,
+     2370,
+     1606
+    ],
+    "type": "Cracks"
+   },
+   {
+    "box": [
+     1843,
+     1176,
+     2316,
+     1633
+    ],
+    "type": "Cracks"
+   }
+  ],
+  "panel_ok": true,
+  "material": "Black"
+ },
+ "Uploads\\Defect\\4-S21-IBUS502708 LINE 38.jpg": {
+  "defects": {
+   "0": {
+    "mask": true,
+    "type": "Blemishes"
+   },
+   "1": {
+    "mask": true,
+    "mask_auto": true,
+    "type": "Blemishes",
+    "removed": true
+   },
+   "2": {
+    "type": "Blemishes",
+    "mask": true
+   }
+  },
+  "added": [
+   {
+    "box": [
+     1493,
+     1844,
+     1790,
+     1946
+    ],
+    "type": "Cracks"
+   }
+  ],
+  "material": "Brushed Aluminum",
+  "front_face": [
+   [
+    0,
+    69
+   ],
+   [
+    3262,
+    69
+   ],
+   [
+    3262,
+    2438
+   ],
+   [
+    0,
+    2438
+   ]
+  ],
+  "front_face_from_mask": true,
+  "panel_mask": true
+ },
+ "Uploads\\Defect\\2-D1-IBUS501561 Line 32.jpg": {
+  "defects": {
+   "0": {
+    "removed": true
+   },
+   "1": {
+    "removed": true
+   },
+   "2": {
+    "removed": true
+   },
+   "3": {
+    "mask": true
+   }
+  },
+  "added": [
+   {
+    "box": [
+     0,
+     1620,
+     3237,
+     1668
+    ],
+    "type": "Scratches"
+   },
+   {
+    "box": [
+     0,
+     1612,
+     1575,
+     1764
+    ],
+    "type": "Scratches"
+   }
+  ]
+ }
+}

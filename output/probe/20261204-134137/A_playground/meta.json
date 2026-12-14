@@ -1,0 +1,17 @@
+{
+  "variant": "A_playground",
+  "model": "gpt-image-2.6-sunburst",
+  "size": "1024x1024",
+  "quality": "low",
+  "prompt": "With the selected area place those defects onto the other image and do not modify anything else except for taking the selected defects and placing it onto the other image",
+  "target_box": null,
+  "scenario": {
+    "scenario_id": "MAT-005 (probe)",
+    "defect_type": "Scratches",
+    "appearance": "Curved / irregular scratch",
+    "face": "Front Face",
+    "zone": "Middle",
+    "size": "Medium / deep",
+    "visibility": "Visible at 18 inches"
+  }
+}

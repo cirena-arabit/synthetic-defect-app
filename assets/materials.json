@@ -1,0 +1,1781 @@
+{
+ "36f3bac9dc0324e6a228c76b0273051a132ae48c": {
+  "v": 4,
+  "features": {
+   "L": 194.0,
+   "a": 128.0,
+   "b": 119.0,
+   "texture": 15.165362358093262,
+   "grain": 0.0710720772674291,
+   "pattern": 0.6277619004249573
+  },
+  "candidates": [
+   "Pressed Linen",
+   "Pewter Mesh",
+   "Citadel Warp"
+  ]
+ },
+ "fa04b001dd03e0cc7783e16933470760f1fca995": {
+  "v": 4,
+  "features": {
+   "L": 162.0,
+   "a": 128.0,
+   "b": 128.0,
+   "texture": 23.202680587768555,
+   "grain": 0.6492088409539354,
+   "pattern": 0.41050469875335693
+  },
+  "candidates": [
+   "Brushed Aluminum",
+   "Satin Stainless with Dove Grey Core",
+   "Satin Stainless with Black Core"
+  ]
+ },
+ "17d9c5c3dc66dd5a2208961a3180ddfff50d4c32": {
+  "v": 4,
+  "features": {
+   "L": 162.0,
+   "a": 128.0,
+   "b": 128.0,
+   "texture": 27.47345733642578,
+   "grain": 0.6759062690560623,
+   "pattern": 0.38962608575820923
+  },
+  "candidates": [
+   "Brushed Aluminum",
+   "Satin Stainless with Dove Grey Core",
+   "Satin Stainless with Black Core"
+  ]
+ },
+ "911f7a0fe704536df04499401a13f50bd13c2a3a": {
+  "v": 4,
+  "features": {
+   "L": 168.0,
+   "a": 128.0,
+   "b": 127.0,
+   "texture": 10.516300201416016,
+   "grain": 0.0741194124857143,
+   "pattern": 0.47573572397232056
+  },
+  "candidates": [
+   "Pressed Linen",
+   "Pewter Mesh",
+   "Citadel Warp"
+  ]
+ },
+ "56ff5e74aeab01872492512fad5c0a50fb1e0ead": {
+  "v": 4,
+  "features": {
+   "L": 177.0,
+   "a": 128.0,
+   "b": 126.0,
+   "texture": 11.6452054977417,
+   "grain": 0.10421358843069126,
+   "pattern": 0.517656147480011
+  },
+  "candidates": [
+   "Pressed Linen",
+   "Pewter Mesh",
+   "Citadel Warp"
+  ]
+ },
+ "f06a17b8d703aa9be3edff11f6db3994b9580fbc": {
+  "v": 4,
+  "features": {
+   "L": 161.0,
+   "a": 127.0,
+   "b": 126.0,
+   "texture": 15.502677917480469,
+   "grain": 0.15392232474248846,
+   "pattern": 0.611221194267273
+  },
+  "candidates": [
+   "Pressed Linen",
+   "Pewter Mesh",
+   "Citadel Warp"
+  ]
+ },
+ "7e5bd7209022eb1588e424d5376316b4ece92015": {
+  "v": 4,
+  "features": {
+   "L": 155.0,
+   "a": 128.0,
+   "b": 126.0,
+   "texture": 21.993589401245117,
+   "grain": 0.1608009128656956,
+   "pattern": 0.4624040126800537
+  },
+  "candidates": [
+   "Pressed Linen",
+   "Pewter Mesh",
+   "Citadel Warp"
+  ]
+ },
+ "74ca3840691c7aa25e61621f88aa717b9a865cf8": {
+  "v": 4,
+  "features": {
+   "L": 3.0,
+   "a": 128.0,
+   "b": 127.0,
+   "texture": 0.7019807696342468,
+   "grain": 0.9747352074649065,
+   "pattern": 0.8449051976203918
+  },
+  "candidates": [
+   "Black",
+   "Cello",
+   "Graphite Grafix"
+  ]
+ },
+ "e0f4c3e0a70e3c12aafbbd85e04448e63a4b0237": {
+  "v": 4,
+  "features": {
+   "L": 155.0,
+   "a": 127.0,
+   "b": 123.0,
+   "texture": 21.150074005126953,
+   "grain": 0.6703738325948635,
+   "pattern": 0.3770853877067566
+  },
+  "candidates": [
+   "Satin Stainless with Dove Grey Core",
+   "Satin Stainless with Black Core",
+   "Brushed Aluminum"
+  ]
+ },
+ "44c4f97b07debb49ae7a171468f2d8dfc5737d41": {
+  "v": 4,
+  "features": {
+   "L": 176.0,
+   "a": 129.0,
+   "b": 130.0,
+   "texture": 5.542004108428955,
+   "grain": 0.18687011266107895,
+   "pattern": 0.10438527911901474
+  },
+  "candidates": [
+   "Grey Grit",
+   "Brushed Aluminum",
+   "Dove Grey with Dove Grey Core"
+  ]
+ },
+ "ac67f742fb39b0e261ef0ecbea81d46e1908c93a": {
+  "v": 4,
+  "features": {
+   "L": 170.0,
+   "a": 128.0,
+   "b": 127.0,
+   "texture": 6.718099117279053,
+   "grain": 0.24658909497033416,
+   "pattern": 0.042780060321092606
+  },
+  "candidates": [
+   "Dove Grey with Dove Grey Core",
+   "Brushed Aluminum",
+   "Satin Stainless with Dove Grey Core"
+  ]
+ },
+ "7810de6ee818eeb112d9cc5c43408288fc46d27c": {
+  "v": 4,
+  "features": {
+   "L": 190.0,
+   "a": 128.0,
+   "b": 119.0,
+   "texture": 3.06038498878479,
+   "grain": 0.16323790051995213,
+   "pattern": 0.045169975608587265
+  },
+  "candidates": [
+   "Satin Stainless with Dove Grey Core",
+   "Satin Stainless with Black Core",
+   "Dove Grey with Dove Grey Core"
+  ]
+ },
+ "e445d6f31ab7a01336f44215a6cfc9fd21df3f3a": {
+  "v": 4,
+  "features": {
+   "L": 202.0,
+   "a": 128.0,
+   "b": 120.0,
+   "texture": 5.9198689460754395,
+   "grain": 0.10939099070680047,
+   "pattern": 0.023400725796818733
+  },
+  "candidates": [
+   "Satin Stainless with Dove Grey Core",
+   "Satin Stainless with Black Core",
+   "Dove Grey with Dove Grey Core"
+  ]
+ },
+ "a9efdf6489470d53b061f1bcc22b697943698ce9": {
+  "v": 4,
+  "features": {
+   "L": 154.0,
+   "a": 129.0,
+   "b": 130.0,
+   "texture": 20.63154411315918,
+   "grain": 0.6111551500479717,
+   "pattern": 0.36513495445251465
+  },
+  "candidates": [
+   "Brushed Aluminum",
+   "Satin Stainless with Dove Grey Core",
+   "Satin Stainless with Black Core"
+  ]
+ },
+ "4c45117df1b9a3b63961958c80bc3c8c19824df5": {
+  "v": 4,
+  "features": {
+   "L": 176.0,
+   "a": 128.0,
+   "b": 126.0,
+   "texture": 12.061610221862793,
+   "grain": 0.16406379638703036,
+   "pattern": 0.4677005708217621
+  },
+  "candidates": [
+   "Pressed Linen",
+   "Pewter Mesh",
+   "Citadel Warp"
+  ]
+ },
+ "a75f5177bebb87efa146ad3a80310ea38d4fc6b8": {
+  "v": 4,
+  "features": {
+   "L": 191.0,
+   "a": 129.0,
+   "b": 128.0,
+   "texture": 37.66666030883789,
+   "grain": 0.7097888709526282,
+   "pattern": 0.418775349855423
+  },
+  "candidates": [
+   "Brushed Aluminum",
+   "Satin Stainless with Dove Grey Core",
+   "Satin Stainless with Black Core"
+  ]
+ },
+ "6702542adfcf39001b7ab0a66f85c19e39254be7": {
+  "v": 4,
+  "features": {
+   "L": 194.0,
+   "a": 128.0,
+   "b": 128.0,
+   "texture": 33.59150314331055,
+   "grain": 0.7155112194508821,
+   "pattern": 0.4080945551395416
+  },
+  "candidates": [
+   "Satin Stainless with Dove Grey Core",
+   "Satin Stainless with Black Core",
+   "Brushed Aluminum"
+  ]
+ },
+ "04c8bbfcef91a652e2304f3daa7a846b6926ff7c": {
+  "v": 4,
+  "features": {
+   "L": 212.0,
+   "a": 128.0,
+   "b": 127.0,
+   "texture": 14.868327140808105,
+   "grain": 0.11543472082582662,
+   "pattern": 0.46439623832702637
+  },
+  "candidates": [
+   "Pressed Linen",
+   "Pewter Mesh",
+   "Pearl Grey"
+  ]
+ },
+ "2276a53fc5b53fe9650ef8f3984283273eba5049": {
+  "v": 4,
+  "features": {
+   "L": 203.0,
+   "a": 128.0,
+   "b": 127.0,
+   "texture": 15.74767017364502,
+   "grain": 0.12097117808638273,
+   "pattern": 0.42450201511383057
+  },
+  "candidates": [
+   "Pressed Linen",
+   "Pewter Mesh",
+   "Pearl Grey"
+  ]
+ },
+ "1673048d763e4d156115be8f0ff2f56aeb7a6c75": {
+  "v": 4,
+  "features": {
+   "L": 218.0,
+   "a": 128.0,
+   "b": 127.0,
+   "texture": 5.927153587341309,
+   "grain": 0.4461203974881103,
+   "pattern": 0.0896189734339714
+  },
+  "candidates": [
+   "Pearl Grey",
+   "Light Grey",
+   "White"
+  ]
+ },
+ "5c4e587ed30da23fc4f2e11d2ac27e5f3e72dcd7": {
+  "v": 4,
+  "features": {
+   "L": 218.0,
+   "a": 128.0,
+   "b": 127.0,
+   "texture": 3.485623359680176,
+   "grain": 0.34127668804852074,
+   "pattern": 0.0441359244287014
+  },
+  "candidates": [
+   "Pearl Grey",
+   "Light Grey",
+   "White"
+  ]
+ },
+ "4969b250d252fca6bba3c6fba78a509c0f40a1eb": {
+  "v": 4,
+  "features": {
+   "L": 77.0,
+   "a": 129.0,
+   "b": 134.0,
+   "texture": 29.809307098388672,
+   "grain": 0.1547360388525969,
+   "pattern": 0.1722048670053482
+  },
+  "candidates": [
+   "Charcoal",
+   "Black Stone",
+   "Graphite Grafix"
+  ]
+ },
+ "c80240a2a78d8e259d6f7990229383f801bd2e44": {
+  "v": 4,
+  "features": {
+   "L": 106.0,
+   "a": 130.0,
+   "b": 136.0,
+   "texture": 41.122230529785156,
+   "grain": 0.14734742588661756,
+   "pattern": 0.12851369380950928
+  },
+  "candidates": [
+   "Charcoal",
+   "Black Stone",
+   "Graphite Grafix"
+  ]
+ },
+ "bc9db6006837e83acac53868f3d39acdcfddf463": {
+  "v": 4,
+  "features": {
+   "L": 115.0,
+   "a": 130.0,
+   "b": 134.0,
+   "texture": 22.8121395111084,
+   "grain": 0.034560782689229456,
+   "pattern": 0.29023095965385437
+  },
+  "candidates": [
+   "Charcoal",
+   "Black Stone",
+   "Grey Grit"
+  ]
+ },
+ "b5e7756ad8ec5c17d8968b12cacccbc27c59ceaa": {
+  "v": 4,
+  "features": null,
+  "candidates": []
+ },
+ "c313beafa7e4b83d5568d070fa55438f643deddd": {
+  "v": 4,
+  "features": {
+   "L": 132.0,
+   "a": 128.0,
+   "b": 128.0,
+   "texture": 6.114661693572998,
+   "grain": 0.42146469540275305,
+   "pattern": 0.2792646586894989
+  },
+  "candidates": [
+   "Grey Grit",
+   "Charcoal",
+   "Dove Grey with Dove Grey Core"
+  ]
+ },
+ "76aecf47914dc261835c0bc43a023994221be193": {
+  "v": 4,
+  "features": {
+   "L": 146.0,
+   "a": 128.0,
+   "b": 128.0,
+   "texture": 5.941043853759766,
+   "grain": 0.2347241489572828,
+   "pattern": 0.21118351817131042
+  },
+  "candidates": [
+   "Grey Grit",
+   "Dove Grey with Dove Grey Core",
+   "Brushed Aluminum"
+  ]
+ },
+ "b7e140903c9518870fece02167b609cdc22a2cfb": {
+  "v": 4,
+  "features": null,
+  "candidates": []
+ },
+ "dc5db56a35417acbcedbe1a3d834b4979bb7f86a": {
+  "v": 4,
+  "features": {
+   "L": 121.0,
+   "a": 129.0,
+   "b": 128.0,
+   "texture": 12.529486656188965,
+   "grain": 0.3576307624570121,
+   "pattern": 0.2531994581222534
+  },
+  "candidates": [
+   "Charcoal",
+   "Black Stone",
+   "Graphite Grafix"
+  ]
+ },
+ "0fdf5286d2ca10edf6bffa2123c2b84dd2a7ac53": {
+  "v": 4,
+  "features": null,
+  "candidates": []
+ },
+ "72c9f511089643e09f8b8d01dc7a1109ade6e9b7": {
+  "v": 4,
+  "features": {
+   "L": 120.0,
+   "a": 130.0,
+   "b": 135.0,
+   "texture": 12.791519165039062,
+   "grain": 0.6849219598422773,
+   "pattern": 0.45956143736839294
+  },
+  "candidates": [
+   "Cello",
+   "Brushed Aluminum",
+   "High Line"
+  ]
+ },
+ "0a0917df12c51d1c38d9f4a8392a573dcd8d7762": {
+  "v": 4,
+  "features": null,
+  "candidates": []
+ },
+ "03c8b7bae3d637aeac277144fcd5cfb2b8ba10fe": {
+  "v": 4,
+  "features": {
+   "L": 125.0,
+   "a": 132.0,
+   "b": 149.0,
+   "texture": 13.19105339050293,
+   "grain": 0.6700879852050105,
+   "pattern": 0.41400450468063354
+  },
+  "candidates": [
+   "Cello",
+   "Silvretta",
+   "High Line"
+  ]
+ },
+ "e6388787371174775a8970326ceae3ba6b6fe438": {
+  "v": 4,
+  "features": {
+   "L": 190.0,
+   "a": 128.0,
+   "b": 133.0,
+   "texture": 7.180370807647705,
+   "grain": 0.18643146036424577,
+   "pattern": 0.40291932225227356
+  },
+  "candidates": [
+   "Pewter Mesh",
+   "Pressed Linen",
+   "Citadel Warp"
+  ]
+ },
+ "a189d2e5226293ed09e4e88e53e85664cce2800c": {
+  "v": 4,
+  "features": {
+   "L": 195.0,
+   "a": 128.0,
+   "b": 130.0,
+   "texture": 11.219367980957031,
+   "grain": 0.3300928880165536,
+   "pattern": 0.5312929153442383
+  },
+  "candidates": [
+   "Pressed Linen",
+   "Pewter Mesh",
+   "Pearl Grey"
+  ]
+ },
+ "5ee8beca6f85ef8e43e1b7407faa80118b9427bc": {
+  "v": 4,
+  "features": {
+   "L": 185.0,
+   "a": 128.0,
+   "b": 127.0,
+   "texture": 10.746915817260742,
+   "grain": 0.13839943943691393,
+   "pattern": 0.45237997174263
+  },
+  "candidates": [
+   "Pressed Linen",
+   "Pewter Mesh",
+   "Dove Grey with Dove Grey Core"
+  ]
+ },
+ "a461df90917efbfd0ac15c6879abcbc726b0d470": {
+  "v": 4,
+  "features": {
+   "L": 173.0,
+   "a": 128.0,
+   "b": 129.0,
+   "texture": 21.382741928100586,
+   "grain": 0.1862066914672046,
+   "pattern": 0.32989776134490967
+  },
+  "candidates": [
+   "Pressed Linen",
+   "Pewter Mesh",
+   "Citadel Warp"
+  ]
+ },
+ "d5bc3a5ec5ceb5d39306d4d9862a9457f8ec3ee7": {
+  "v": 4,
+  "features": {
+   "L": 170.0,
+   "a": 128.0,
+   "b": 129.0,
+   "texture": 19.80685806274414,
+   "grain": 0.12226552137027674,
+   "pattern": 0.17531128227710724
+  },
+  "candidates": [
+   "Pressed Linen",
+   "Pewter Mesh",
+   "Citadel Warp"
+  ]
+ },
+ "ffb46f9f4c0ec3657c10f408a9d87beac522756b": {
+  "v": 4,
+  "features": {
+   "L": 163.0,
+   "a": 128.0,
+   "b": 128.0,
+   "texture": 20.56151580810547,
+   "grain": 0.12080886725115322,
+   "pattern": 0.242915078997612
+  },
+  "candidates": [
+   "Pressed Linen",
+   "Pewter Mesh",
+   "Citadel Warp"
+  ]
+ },
+ "afa6cc2ef469812f515fbb171fdc8002b8739bca": {
+  "v": 4,
+  "features": {
+   "L": 177.0,
+   "a": 128.0,
+   "b": 127.0,
+   "texture": 21.796567916870117,
+   "grain": 0.2804809148289981,
+   "pattern": 0.5263968110084534
+  },
+  "candidates": [
+   "Pressed Linen",
+   "Pewter Mesh",
+   "Citadel Warp"
+  ]
+ },
+ "043ed21543f52120d6ec4f9ee338494930afb682": {
+  "v": 4,
+  "features": {
+   "L": 180.0,
+   "a": 128.0,
+   "b": 126.0,
+   "texture": 10.230915069580078,
+   "grain": 0.09458916322509987,
+   "pattern": 0.39408186078071594
+  },
+  "candidates": [
+   "Pressed Linen",
+   "Pewter Mesh",
+   "Citadel Warp"
+  ]
+ },
+ "b46a1f31b8e62c5cd16930a13c1be0decedb5881": {
+  "v": 4,
+  "features": {
+   "L": 220.0,
+   "a": 124.0,
+   "b": 111.0,
+   "texture": 1.790619134902954,
+   "grain": 0.43330355406203985,
+   "pattern": 0.2929421365261078
+  },
+  "candidates": [
+   "Satin Stainless with Dove Grey Core",
+   "Satin Stainless with Black Core",
+   "Designer White with White Core"
+  ]
+ },
+ "187b031c733595584f09ae143e7be8739f6bafe9": {
+  "v": 4,
+  "features": {
+   "L": 40.0,
+   "a": 129.0,
+   "b": 121.0,
+   "texture": 11.231331825256348,
+   "grain": 0.3862339663880028,
+   "pattern": 0.3974200189113617
+  },
+  "candidates": [
+   "Citadel Warp",
+   "Graphite Grafix",
+   "Pressed Linen"
+  ]
+ },
+ "dae225408bef85561197af988480d4b056cf070b": {
+  "v": 4,
+  "features": {
+   "L": 35.0,
+   "a": 128.0,
+   "b": 121.0,
+   "texture": 9.448092460632324,
+   "grain": 0.2231730247882815,
+   "pattern": 0.22547586262226105
+  },
+  "candidates": [
+   "Graphite Grafix",
+   "Black Stone",
+   "Black"
+  ]
+ },
+ "a9bd0a542558b832e787b58a8982f66a9184ccf0": {
+  "v": 4,
+  "features": {
+   "L": 154.0,
+   "a": 129.0,
+   "b": 131.0,
+   "texture": 14.712337493896484,
+   "grain": 0.4029587212259399,
+   "pattern": 0.20223425328731537
+  },
+  "candidates": [
+   "Grey Grit",
+   "Brushed Aluminum",
+   "Dove Grey with Dove Grey Core"
+  ]
+ },
+ "2d17010f6459dfb0ec4e9897680ffde0431b3984": {
+  "v": 4,
+  "features": {
+   "L": 45.0,
+   "a": 127.0,
+   "b": 122.0,
+   "texture": 5.108054161071777,
+   "grain": 0.4381123504915732,
+   "pattern": 0.12218385189771652
+  },
+  "candidates": [
+   "Graphite Grafix",
+   "Black Stone",
+   "Navy Grafix"
+  ]
+ },
+ "42d995aedd2674c4342fc725121cd0d36420900c": {
+  "v": 4,
+  "features": {
+   "L": 57.0,
+   "a": 127.0,
+   "b": 114.0,
+   "texture": 4.54746675491333,
+   "grain": 0.600557377560391,
+   "pattern": 0.46207481622695923
+  },
+  "candidates": [
+   "Navy Grafix",
+   "Graphite Grafix",
+   "Cello"
+  ]
+ },
+ "7875b98a3afb248f3bcc0600301abde0b5e3e87b": {
+  "v": 4,
+  "features": null,
+  "candidates": []
+ },
+ "8e747e77dfc6896bc1649f9e9d47d70c2b10aff6": {
+  "v": 4,
+  "features": {
+   "L": 168.0,
+   "a": 128.0,
+   "b": 128.0,
+   "texture": 7.232855319976807,
+   "grain": 0.18737041777721908,
+   "pattern": 0.07810089737176895
+  },
+  "candidates": [
+   "Dove Grey with Dove Grey Core",
+   "Brushed Aluminum",
+   "Grey Grit"
+  ]
+ },
+ "51ce3033fc8878ea7144f2c51a23095c20696142": {
+  "v": 4,
+  "features": {
+   "L": 115.0,
+   "a": 133.0,
+   "b": 134.0,
+   "texture": 20.634944915771484,
+   "grain": 0.5240239497444391,
+   "pattern": 0.2633205056190491
+  },
+  "candidates": [
+   "Cello",
+   "Brushed Aluminum",
+   "High Line"
+  ]
+ },
+ "ae6345214f9ea1e4cec047e77663da827090305c": {
+  "v": 4,
+  "features": {
+   "L": 190.0,
+   "a": 128.0,
+   "b": 128.0,
+   "texture": 10.261523246765137,
+   "grain": 0.09728703533352796,
+   "pattern": 0.4852461814880371
+  },
+  "candidates": [
+   "Pressed Linen",
+   "Pewter Mesh",
+   "Dove Grey with Dove Grey Core"
+  ]
+ },
+ "2c96ab280d94e9edc704060539bc2f2ad97a602b": {
+  "v": 4,
+  "features": {
+   "L": 40.0,
+   "a": 129.0,
+   "b": 121.0,
+   "texture": 8.40894603729248,
+   "grain": 0.35047314904136173,
+   "pattern": 0.3063597083091736
+  },
+  "candidates": [
+   "Citadel Warp",
+   "Graphite Grafix",
+   "Pressed Linen"
+  ]
+ },
+ "057e1f7f675ea51f5e79873e24909ca9c53d6b8a": {
+  "v": 4,
+  "features": {
+   "L": 175.0,
+   "a": 128.0,
+   "b": 129.0,
+   "texture": 15.924715042114258,
+   "grain": 0.24396347446189945,
+   "pattern": 0.30245935916900635
+  },
+  "candidates": [
+   "Pressed Linen",
+   "Pewter Mesh",
+   "Citadel Warp"
+  ]
+ },
+ "6416b695bb13f9cd6198cbd9b98dc46fbc994b34": {
+  "v": 4,
+  "features": {
+   "L": 160.0,
+   "a": 129.0,
+   "b": 133.0,
+   "texture": 10.478949546813965,
+   "grain": 0.11828191031050965,
+   "pattern": 0.40667685866355896
+  },
+  "candidates": [
+   "Pewter Mesh",
+   "Pressed Linen",
+   "Citadel Warp"
+  ]
+ },
+ "7397b1abb19c3f84c09eb283caf44d360f896c5c": {
+  "v": 4,
+  "features": {
+   "L": 184.0,
+   "a": 128.0,
+   "b": 126.0,
+   "texture": 11.995325088500977,
+   "grain": 0.19180219486479705,
+   "pattern": 0.5411329865455627
+  },
+  "candidates": [
+   "Pressed Linen",
+   "Pewter Mesh",
+   "Dove Grey with Dove Grey Core"
+  ]
+ },
+ "6794a8429d82c1ef735560f9fc77098bac6cd8ab": {
+  "v": 4,
+  "features": {
+   "L": 155.0,
+   "a": 128.0,
+   "b": 130.0,
+   "texture": 15.800482749938965,
+   "grain": 0.5512677087583839,
+   "pattern": 0.33333584666252136
+  },
+  "candidates": [
+   "Brushed Aluminum",
+   "Satin Stainless with Dove Grey Core",
+   "Satin Stainless with Black Core"
+  ]
+ },
+ "22078187f0dacc94e22ba290d727ff1231c90fb9": {
+  "v": 4,
+  "features": {
+   "L": 148.0,
+   "a": 127.0,
+   "b": 128.0,
+   "texture": 7.764861583709717,
+   "grain": 0.21427539755906594,
+   "pattern": 0.3434752821922302
+  },
+  "candidates": [
+   "Pressed Linen",
+   "Pewter Mesh",
+   "Citadel Warp"
+  ]
+ },
+ "2dd09b81d794f2c7d8a83d33c551fd5dc87f3403": {
+  "v": 4,
+  "features": {
+   "L": 238.0,
+   "a": 128.0,
+   "b": 127.0,
+   "texture": 15.747444152832031,
+   "grain": 0.16189645080922524,
+   "pattern": 0.464855819940567
+  },
+  "candidates": [
+   "White",
+   "Pressed Linen",
+   "Designer White with White Core"
+  ]
+ },
+ "bb91a271b7153570827eb2b9862049e1de11176a": {
+  "v": 4,
+  "features": {
+   "L": 185.0,
+   "a": 128.0,
+   "b": 128.0,
+   "texture": 38.544193267822266,
+   "grain": 0.6596125924720685,
+   "pattern": 0.3495742380619049
+  },
+  "candidates": [
+   "Brushed Aluminum",
+   "Satin Stainless with Dove Grey Core",
+   "Satin Stainless with Black Core"
+  ]
+ },
+ "4658a241c25ce320ff3989e203598210a3ed3ab7": {
+  "v": 4,
+  "features": {
+   "L": 156.0,
+   "a": 128.0,
+   "b": 127.0,
+   "texture": 36.53415298461914,
+   "grain": 0.6604711629215748,
+   "pattern": 0.33430927991867065
+  },
+  "candidates": [
+   "Brushed Aluminum",
+   "Satin Stainless with Dove Grey Core",
+   "Satin Stainless with Black Core"
+  ]
+ },
+ "1b3cef4c5107947ccc1490e3da0287113732c021": {
+  "v": 4,
+  "features": {
+   "L": 111.0,
+   "a": 129.0,
+   "b": 140.0,
+   "texture": 4.8586106300354,
+   "grain": 0.11025811916163859,
+   "pattern": 0.01808413304388523
+  },
+  "candidates": [
+   "Charcoal",
+   "Black Stone",
+   "Grey Grit"
+  ]
+ },
+ "3f9707c0360558ecaf19a7c1fe80c249d19e766f": {
+  "v": 4,
+  "features": {
+   "L": 172.0,
+   "a": 126.0,
+   "b": 135.0,
+   "texture": 2.3669545650482178,
+   "grain": 0.0733423076067195,
+   "pattern": 0.051219694316387177
+  },
+  "candidates": [
+   "Grey Grit",
+   "Brushed Aluminum",
+   "Dove Grey with Dove Grey Core"
+  ]
+ },
+ "82c964f727d1a2cce2a2431467c9c8bc2581d537": {
+  "v": 4,
+  "features": {
+   "L": 146.0,
+   "a": 127.0,
+   "b": 140.0,
+   "texture": 9.261430740356445,
+   "grain": 0.2707034158664572,
+   "pattern": 0.06775940209627151
+  },
+  "candidates": [
+   "Grey Grit",
+   "Brushed Aluminum",
+   "Dove Grey with Dove Grey Core"
+  ]
+ },
+ "499722146aa4cc563f2ea5ad4e3bedc54aee6d1d": {
+  "v": 4,
+  "features": {
+   "L": 73.0,
+   "a": 127.0,
+   "b": 130.0,
+   "texture": 10.537094116210938,
+   "grain": 0.285001033123125,
+   "pattern": 0.183920755982399
+  },
+  "candidates": [
+   "Charcoal",
+   "Black Stone",
+   "Graphite Grafix"
+  ]
+ },
+ "8722e3f39a0c29ea27bfe89579022464bf7ba2d3": {
+  "v": 4,
+  "features": {
+   "L": 129.0,
+   "a": 128.0,
+   "b": 135.0,
+   "texture": 8.650217056274414,
+   "grain": 0.15206286019611334,
+   "pattern": 0.10083319991827011
+  },
+  "candidates": [
+   "Grey Grit",
+   "Charcoal",
+   "Brushed Aluminum"
+  ]
+ },
+ "18120b1f94b357f0974e3bb9d691e9e49a188ec1": {
+  "v": 4,
+  "features": {
+   "L": 115.0,
+   "a": 126.0,
+   "b": 131.0,
+   "texture": 11.543889999389648,
+   "grain": 0.2526810730201883,
+   "pattern": 0.2543348968029022
+  },
+  "candidates": [
+   "Charcoal",
+   "Black Stone",
+   "Graphite Grafix"
+  ]
+ },
+ "f90b5d9c31022247fc1a7cf7e097282ead4498b4": {
+  "v": 4,
+  "features": {
+   "L": 121.0,
+   "a": 128.0,
+   "b": 135.0,
+   "texture": 10.079049110412598,
+   "grain": 0.1668874726992288,
+   "pattern": 0.0481354221701622
+  },
+  "candidates": [
+   "Charcoal",
+   "Grey Grit",
+   "Black Stone"
+  ]
+ },
+ "7f4a774e716268fa4e789a3d3ce0292ca42d5f8e": {
+  "v": 4,
+  "features": {
+   "L": 176.0,
+   "a": 125.0,
+   "b": 135.0,
+   "texture": 4.637604236602783,
+   "grain": 0.02987512696563836,
+   "pattern": 0.0375354140996933
+  },
+  "candidates": [
+   "Grey Grit",
+   "Brushed Aluminum",
+   "Dove Grey with Dove Grey Core"
+  ]
+ },
+ "2e0c33e787a10b4c765513d3615d4f36b277e1ed": {
+  "v": 4,
+  "features": {
+   "L": 164.0,
+   "a": 126.0,
+   "b": 132.0,
+   "texture": 4.638497829437256,
+   "grain": 0.47720223385674193,
+   "pattern": 0.15161438286304474
+  },
+  "candidates": [
+   "Grey Grit",
+   "Brushed Aluminum",
+   "Dove Grey with Dove Grey Core"
+  ]
+ },
+ "19086dd76b4898d608db5fc262c1e297881326cf": {
+  "v": 4,
+  "features": {
+   "L": 48.0,
+   "a": 127.0,
+   "b": 129.0,
+   "texture": 3.88948917388916,
+   "grain": 0.2934818830832933,
+   "pattern": 0.2949361801147461
+  },
+  "candidates": [
+   "Black Stone",
+   "Graphite Grafix",
+   "Charcoal"
+  ]
+ },
+ "21839b79d9ab032597911f84ade925b0c80bedd6": {
+  "v": 4,
+  "features": null,
+  "candidates": []
+ },
+ "99544a0d75bad5faeac1b8e5bb5b4528a49bbccc": {
+  "v": 4,
+  "features": {
+   "L": 115.0,
+   "a": 125.0,
+   "b": 131.0,
+   "texture": 4.248940944671631,
+   "grain": 0.6048962324275712,
+   "pattern": 0.2689473628997803
+  },
+  "candidates": [
+   "Cello",
+   "Brushed Aluminum",
+   "Satin Stainless with Dove Grey Core"
+  ]
+ },
+ "81efb2c25dced497c3c4b0a483a8e0646b58c618": {
+  "v": 4,
+  "features": {
+   "L": 114.0,
+   "a": 125.0,
+   "b": 131.0,
+   "texture": 10.393633842468262,
+   "grain": 0.4325146145683654,
+   "pattern": 0.4020811915397644
+  },
+  "candidates": [
+   "Citadel Warp",
+   "Pewter Mesh",
+   "Pressed Linen"
+  ]
+ },
+ "5afbf29c24ac9c3180bc6b30e96b49b629e91516": {
+  "v": 4,
+  "features": {
+   "L": 85.0,
+   "a": 128.0,
+   "b": 132.0,
+   "texture": 21.523597717285156,
+   "grain": 0.02715112405796858,
+   "pattern": 0.06056603044271469
+  },
+  "candidates": [
+   "Charcoal",
+   "Black Stone",
+   "Graphite Grafix"
+  ]
+ },
+ "10a16be747cc019c9dc5d3aebb58af12df7da62b": {
+  "v": 4,
+  "features": {
+   "L": 156.0,
+   "a": 130.0,
+   "b": 134.0,
+   "texture": 19.906917572021484,
+   "grain": 0.324941585569203,
+   "pattern": 0.25933435559272766
+  },
+  "candidates": [
+   "Pewter Mesh",
+   "Pressed Linen",
+   "Citadel Warp"
+  ]
+ },
+ "6b9e532a229f7e0974d4152a3e974371c9e4452a": {
+  "v": 4,
+  "features": {
+   "L": 152.0,
+   "a": 127.0,
+   "b": 138.0,
+   "texture": 9.446846961975098,
+   "grain": 0.10762081412094379,
+   "pattern": 0.08901216834783554
+  },
+  "candidates": [
+   "Grey Grit",
+   "Brushed Aluminum",
+   "Dove Grey with Dove Grey Core"
+  ]
+ },
+ "1cb5d7724ac4ada8048d911ff585b0ae278bc7f3": {
+  "v": 4,
+  "features": {
+   "L": 201.0,
+   "a": 126.0,
+   "b": 138.0,
+   "texture": 7.298760890960693,
+   "grain": 0.28349381304850657,
+   "pattern": 0.08646268397569656
+  },
+  "candidates": [
+   "Sand",
+   "Light Grey",
+   "Grey Grit"
+  ]
+ },
+ "5ba0d569033d59da217e4dd9d1ddbd42b9fadeba": {
+  "v": 4,
+  "features": {
+   "L": 171.0,
+   "a": 128.0,
+   "b": 143.0,
+   "texture": 4.837684631347656,
+   "grain": 0.31977888221647094,
+   "pattern": 0.16925010085105896
+  },
+  "candidates": [
+   "Grey Grit",
+   "Sand",
+   "Brushed Aluminum"
+  ]
+ },
+ "bcf38caa1301cf0caeeadc8c55898267236bafb4": {
+  "v": 4,
+  "features": {
+   "L": 150.0,
+   "a": 127.0,
+   "b": 139.0,
+   "texture": 3.494638442993164,
+   "grain": 0.09265792300669061,
+   "pattern": 0.04873034730553627
+  },
+  "candidates": [
+   "Grey Grit",
+   "Brushed Aluminum",
+   "Dove Grey with Dove Grey Core"
+  ]
+ },
+ "27513d5975f86ab6929e1835b8b15281ea235415": {
+  "v": 4,
+  "features": {
+   "L": 138.0,
+   "a": 125.0,
+   "b": 118.0,
+   "texture": 3.159837007522583,
+   "grain": 0.7298357791340695,
+   "pattern": 0.44886514544487
+  },
+  "candidates": [
+   "Satin Stainless with Dove Grey Core",
+   "Satin Stainless with Black Core",
+   "Brushed Aluminum"
+  ]
+ },
+ "7e0529fe9b2606b81ec9f2cf7fd1411cbb001244": {
+  "v": 4,
+  "features": {
+   "L": 151.0,
+   "a": 127.0,
+   "b": 131.0,
+   "texture": 9.700231552124023,
+   "grain": 0.1297499698370664,
+   "pattern": 0.13499826192855835
+  },
+  "candidates": [
+   "Grey Grit",
+   "Brushed Aluminum",
+   "Dove Grey with Dove Grey Core"
+  ]
+ },
+ "1f2f24a9d54ddcb2aefbf45e770c172e90c453de": {
+  "v": 4,
+  "features": {
+   "L": 97.0,
+   "a": 127.0,
+   "b": 135.0,
+   "texture": 16.918025970458984,
+   "grain": 0.07542234526251103,
+   "pattern": 0.12292511016130447
+  },
+  "candidates": [
+   "Charcoal",
+   "Black Stone",
+   "Graphite Grafix"
+  ]
+ },
+ "3a2564867ed85bba9ce8e71531d4c27c4c61d606": {
+  "v": 4,
+  "features": null,
+  "candidates": []
+ },
+ "da140d21dc0b7f015b9217744568b594c6b75a26": {
+  "v": 4,
+  "features": {
+   "L": 200.0,
+   "a": 126.0,
+   "b": 137.0,
+   "texture": 17.69368553161621,
+   "grain": 0.4454685502311711,
+   "pattern": 0.4309914708137512
+  },
+  "candidates": [
+   "Pewter Mesh",
+   "Pressed Linen",
+   "Phantom Ecru"
+  ]
+ },
+ "3239fa92221584a9ed642674d438a2114bd0d9ef": {
+  "v": 4,
+  "features": {
+   "L": 166.0,
+   "a": 125.0,
+   "b": 136.0,
+   "texture": 9.423477172851562,
+   "grain": 0.6865993705900855,
+   "pattern": 0.4222514033317566
+  },
+  "candidates": [
+   "Brushed Aluminum",
+   "High Line",
+   "Phantom Ecru"
+  ]
+ },
+ "e28127ee374bfdab97b673969d74b9968e5d08f6": {
+  "v": 4,
+  "features": {
+   "L": 174.0,
+   "a": 126.0,
+   "b": 137.0,
+   "texture": 8.134980201721191,
+   "grain": 0.08375856416935905,
+   "pattern": 0.04016697406768799
+  },
+  "candidates": [
+   "Grey Grit",
+   "Brushed Aluminum",
+   "Dove Grey with Dove Grey Core"
+  ]
+ },
+ "8855b59d229a4d54e7ae04054eff7a9b418b8afe": {
+  "v": 4,
+  "features": {
+   "L": 162.0,
+   "a": 126.0,
+   "b": 141.0,
+   "texture": 2.406136989593506,
+   "grain": 0.0456249755920158,
+   "pattern": 0.022579427808523178
+  },
+  "candidates": [
+   "Grey Grit",
+   "Brushed Aluminum",
+   "Dove Grey with Dove Grey Core"
+  ]
+ },
+ "9794a23fa2c416019979f41e16f357a9d4caefe7": {
+  "v": 4,
+  "features": {
+   "L": 217.0,
+   "a": 125.0,
+   "b": 134.0,
+   "texture": 5.4905924797058105,
+   "grain": 0.5271978172758255,
+   "pattern": 0.12921714782714844
+  },
+  "candidates": [
+   "Field Elm",
+   "Phantom Ecru",
+   "Brushed Aluminum"
+  ]
+ },
+ "94b7685cd96170df9559f6ea3e28cbebd862660f": {
+  "v": 4,
+  "features": {
+   "L": 122.0,
+   "a": 126.0,
+   "b": 131.0,
+   "texture": 8.052684783935547,
+   "grain": 0.16031160147410886,
+   "pattern": 0.12205881625413895
+  },
+  "candidates": [
+   "Charcoal",
+   "Black Stone",
+   "Grey Grit"
+  ]
+ },
+ "8d49138b2e2ab04b12b00c12bbfdeee0592973a5": {
+  "v": 4,
+  "features": {
+   "L": 150.0,
+   "a": 127.0,
+   "b": 141.0,
+   "texture": 3.4959166049957275,
+   "grain": 0.5040086963893973,
+   "pattern": 0.222919762134552
+  },
+  "candidates": [
+   "High Line",
+   "Phantom Ecru",
+   "Silvretta"
+  ]
+ },
+ "293703fe4c0583b46053f076556b4a027bc34b45": {
+  "v": 4,
+  "features": {
+   "L": 134.0,
+   "a": 127.0,
+   "b": 139.0,
+   "texture": 0.8656002879142761,
+   "grain": 0.06485550088559677,
+   "pattern": 0.08502240478992462
+  },
+  "candidates": [
+   "Grey Grit",
+   "Brushed Aluminum",
+   "Charcoal"
+  ]
+ },
+ "8ebf1d814cce0e86d1580c0d827b72537101f6e2": {
+  "v": 4,
+  "features": {
+   "L": 207.0,
+   "a": 125.0,
+   "b": 134.0,
+   "texture": 11.22441291809082,
+   "grain": 0.2033659451695635,
+   "pattern": 0.02294553630053997
+  },
+  "candidates": [
+   "Light Grey",
+   "Pearl Grey",
+   "Sand"
+  ]
+ },
+ "99292a3a146c4a30b9b1eab89df7e66a6ce212af": {
+  "v": 4,
+  "features": {
+   "L": 211.0,
+   "a": 125.0,
+   "b": 136.0,
+   "texture": 2.5128142833709717,
+   "grain": 0.5454719569205602,
+   "pattern": 0.11887577176094055
+  },
+  "candidates": [
+   "Field Elm",
+   "Phantom Ecru",
+   "High Line"
+  ]
+ },
+ "b14d98d03e6b271285a78d011426a958eca69a0b": {
+  "v": 4,
+  "features": {
+   "L": 158.0,
+   "a": 126.0,
+   "b": 134.0,
+   "texture": 9.75432300567627,
+   "grain": 0.3204402143743292,
+   "pattern": 0.03889831155538559
+  },
+  "candidates": [
+   "Grey Grit",
+   "Brushed Aluminum",
+   "Dove Grey with Dove Grey Core"
+  ]
+ },
+ "396ce895bf3fe8dff55ed0c625902d6dca044180": {
+  "v": 4,
+  "features": {
+   "L": 150.0,
+   "a": 127.0,
+   "b": 131.0,
+   "texture": 27.09551239013672,
+   "grain": 0.43242870294424074,
+   "pattern": 0.0627683624625206
+  },
+  "candidates": [
+   "Pressed Linen",
+   "Pewter Mesh",
+   "Citadel Warp"
+  ]
+ },
+ "647701b0957b0e7f81d17d2a2fb133a71ea36cc5": {
+  "v": 4,
+  "features": {
+   "L": 74.0,
+   "a": 126.0,
+   "b": 132.0,
+   "texture": 3.213693141937256,
+   "grain": 0.2017507071458454,
+   "pattern": 0.03891308233141899
+  },
+  "candidates": [
+   "Charcoal",
+   "Black Stone",
+   "Graphite Grafix"
+  ]
+ },
+ "6b5886d3b2e4eafdf58eebf7a9f9e95ef5ae900c": {
+  "v": 4,
+  "features": {
+   "L": 181.0,
+   "a": 127.0,
+   "b": 148.0,
+   "texture": 7.206296443939209,
+   "grain": 0.23750848202856725,
+   "pattern": 0.04980290308594704
+  },
+  "candidates": [
+   "Sand",
+   "Grey Grit",
+   "Light Grey"
+  ]
+ },
+ "0ddb0a73ecc5c72d89ecbcf747512bf5466cb49a": {
+  "v": 4,
+  "features": {
+   "L": 120.0,
+   "a": 127.0,
+   "b": 131.0,
+   "texture": 12.495705604553223,
+   "grain": 0.20048277315195792,
+   "pattern": 0.15881535410881042
+  },
+  "candidates": [
+   "Charcoal",
+   "Black Stone",
+   "Grey Grit"
+  ]
+ },
+ "20b6b67397a486516dca0f424a1ab73ad092ae8f": {
+  "v": 4,
+  "features": {
+   "L": 95.0,
+   "a": 128.0,
+   "b": 141.0,
+   "texture": 5.315057277679443,
+   "grain": 0.021842766098057714,
+   "pattern": 0.014388639479875565
+  },
+  "candidates": [
+   "Charcoal",
+   "Black Stone",
+   "Graphite Grafix"
+  ]
+ },
+ "84e7d3d1e7266788a42d01f5b5521d662a1a4d6b": {
+  "v": 4,
+  "features": {
+   "L": 124.0,
+   "a": 127.0,
+   "b": 131.0,
+   "texture": 15.075324058532715,
+   "grain": 0.5437856589513609,
+   "pattern": 0.44938018918037415
+  },
+  "candidates": [
+   "Brushed Aluminum",
+   "Cello",
+   "Satin Stainless with Dove Grey Core"
+  ]
+ },
+ "12424b731d5e2bfa0ddd893e58a2b823a80b6c6a": {
+  "v": 4,
+  "features": {
+   "L": 163.0,
+   "a": 128.0,
+   "b": 140.0,
+   "texture": 6.299511432647705,
+   "grain": 0.63978870531815,
+   "pattern": 0.2916540205478668
+  },
+  "candidates": [
+   "High Line",
+   "Phantom Ecru",
+   "Silvretta"
+  ]
+ },
+ "24810a856df42d827e90186d022cb71cc175cc68": {
+  "v": 4,
+  "features": {
+   "L": 127.0,
+   "a": 128.0,
+   "b": 141.0,
+   "texture": 3.8690383434295654,
+   "grain": 0.03357677752448771,
+   "pattern": 0.012648236937820911
+  },
+  "candidates": [
+   "Grey Grit",
+   "Charcoal",
+   "Brushed Aluminum"
+  ]
+ },
+ "693014ee9b43196699b736d7133d6c2c522868ed": {
+  "v": 4,
+  "features": {
+   "L": 115.0,
+   "a": 127.0,
+   "b": 129.0,
+   "texture": 9.39473819732666,
+   "grain": 0.21508845508425495,
+   "pattern": 0.19672751426696777
+  },
+  "candidates": [
+   "Charcoal",
+   "Black Stone",
+   "Graphite Grafix"
+  ]
+ },
+ "22ee035d2800706fde0a7a6c33a7be3bef78f496": {
+  "v": 4,
+  "features": {
+   "L": 65.0,
+   "a": 127.0,
+   "b": 128.0,
+   "texture": 9.368484497070312,
+   "grain": 0.14783065943649498,
+   "pattern": 0.15748049318790436
+  },
+  "candidates": [
+   "Black Stone",
+   "Graphite Grafix",
+   "Charcoal"
+  ]
+ },
+ "9fcc0b063f0d372a2731dd7032780cde3b81730a": {
+  "v": 4,
+  "features": {
+   "L": 131.0,
+   "a": 127.0,
+   "b": 140.0,
+   "texture": 4.771372318267822,
+   "grain": 0.2003590547060324,
+   "pattern": 0.11900614202022552
+  },
+  "candidates": [
+   "Grey Grit",
+   "Charcoal",
+   "Brushed Aluminum"
+  ]
+ },
+ "b297999e05ad979ff3dc1e1e30424ffbdbec15a7": {
+  "v": 4,
+  "features": {
+   "L": 75.0,
+   "a": 127.0,
+   "b": 130.0,
+   "texture": 7.778735160827637,
+   "grain": 0.44645865112906774,
+   "pattern": 0.32333511114120483
+  },
+  "candidates": [
+   "Citadel Warp",
+   "Pewter Mesh",
+   "Pressed Linen"
+  ]
+ },
+ "d12c25e6367822021d3fb59161f47536205134ef": {
+  "v": 4,
+  "features": {
+   "L": 189.0,
+   "a": 125.0,
+   "b": 133.0,
+   "texture": 3.196505546569824,
+   "grain": 0.32200357480875136,
+   "pattern": 0.02553066983819008
+  },
+  "candidates": [
+   "Brushed Aluminum",
+   "Grey Grit",
+   "Pearl Grey"
+  ]
+ },
+ "b32036ee169a4e726619a522f27b3a79726aaaca": {
+  "v": 4,
+  "features": {
+   "L": 130.0,
+   "a": 126.0,
+   "b": 132.0,
+   "texture": 16.40218162536621,
+   "grain": 0.05913740190541166,
+   "pattern": 0.02795999124646187
+  },
+  "candidates": [
+   "Pewter Mesh",
+   "Pressed Linen",
+   "Citadel Warp"
+  ]
+ },
+ "c5751d5964469f9a0d32609c137b15ee6bbe4df7": {
+  "v": 4,
+  "features": {
+   "L": 165.0,
+   "a": 130.0,
+   "b": 146.0,
+   "texture": 1.585363507270813,
+   "grain": 0.07055709463806477,
+   "pattern": 0.01748308353126049
+  },
+  "candidates": [
+   "Grey Grit",
+   "Sand",
+   "Brushed Aluminum"
+  ]
+ },
+ "851b461f449b15fdae8fe73dc427681e50211b79": {
+  "v": 4,
+  "features": {
+   "L": 156.0,
+   "a": 130.0,
+   "b": 133.0,
+   "texture": 5.250192642211914,
+   "grain": 0.4129942042547752,
+   "pattern": 0.19867601990699768
+  },
+  "candidates": [
+   "Grey Grit",
+   "Brushed Aluminum",
+   "Dove Grey with Dove Grey Core"
+  ]
+ },
+ "0be258b8c2a9e94fa86cc55f10d846234c602a76": {
+  "v": 4,
+  "features": {
+   "L": 132.0,
+   "a": 132.0,
+   "b": 134.0,
+   "texture": 4.31294059753418,
+   "grain": 0.6397795967565528,
+   "pattern": 0.4139680862426758
+  },
+  "candidates": [
+   "Cello",
+   "Brushed Aluminum",
+   "High Line"
+  ]
+ },
+ "55fc3d2316a2ef8c44b314f31162e00e07daa401": {
+  "v": 4,
+  "features": {
+   "L": 175.0,
+   "a": 130.0,
+   "b": 135.0,
+   "texture": 1.7360079288482666,
+   "grain": 0.39927044243087256,
+   "pattern": 0.12970158457756042
+  },
+  "candidates": [
+   "Grey Grit",
+   "Brushed Aluminum",
+   "Dove Grey with Dove Grey Core"
+  ]
+ },
+ "cf4db80c2d560571cc2bad177f6c4f0f7945c76b": {
+  "v": 4,
+  "features": {
+   "L": 96.0,
+   "a": 129.0,
+   "b": 125.0,
+   "texture": 2.0892045497894287,
+   "grain": 0.36965740145449905,
+   "pattern": 0.07752679288387299
+  },
+  "candidates": [
+   "Charcoal",
+   "Black Stone",
+   "Graphite Grafix"
+  ]
+ },
+ "79dd8dc12916c7d202213fa2e74a9e9083083425": {
+  "v": 4,
+  "features": {
+   "L": 66.0,
+   "a": 129.0,
+   "b": 131.0,
+   "texture": 3.155982732772827,
+   "grain": 0.10973640071093828,
+   "pattern": 0.15837614238262177
+  },
+  "candidates": [
+   "Black Stone",
+   "Charcoal",
+   "Graphite Grafix"
+  ]
+ },
+ "a12ebeec888580b01656a7dd9ea35e0fbd69f339": {
+  "v": 4,
+  "features": {
+   "L": 181.0,
+   "a": 129.0,
+   "b": 129.0,
+   "texture": 2.29945969581604,
+   "grain": 0.3927533851006103,
+   "pattern": 0.17774973809719086
+  },
+  "candidates": [
+   "Brushed Aluminum",
+   "Dove Grey with Dove Grey Core",
+   "Grey Grit"
+  ]
+ },
+ "77c00e2dd09ea60ef329123b9cbb4c99a52564a3": {
+  "v": 4,
+  "features": {
+   "L": 158.0,
+   "a": 128.0,
+   "b": 127.0,
+   "texture": 2.0044939517974854,
+   "grain": 0.895133006330151,
+   "pattern": 0.6880547404289246
+  },
+  "candidates": [
+   "Brushed Aluminum",
+   "Satin Stainless with Dove Grey Core",
+   "Satin Stainless with Black Core"
+  ]
+ }
+}

@@ -1,0 +1,28 @@
+{
+  "scenarios": [
+    "MAT-005-C04"
+  ],
+  "types": null,
+  "faces": null,
+  "max_scenarios": null,
+  "count": 2,
+  "method": [
+    "classical",
+    "local"
+  ],
+  "analyzer": "local",
+  "allow_paid": false,
+  "strength": 0.5,
+  "quality": "low",
+  "allow_text_only": false,
+  "clean": [
+    "Good Samples/IMG_4872.jpg"
+  ],
+  "defect": [
+    "Bad Samples/IMG_4856.jpg"
+  ],
+  "min_change": 4.0,
+  "workers": 4,
+  "seed": 1,
+  "dry_run": false
+}
