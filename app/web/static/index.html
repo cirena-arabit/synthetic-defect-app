@@ -79,12 +79,8 @@
         <p class="small muted">Your real defect is cut out of its photo and placed on a real clean panel
           (zone, orientation, size and pattern from the plan). It takes on that panel's lighting; nothing
           else in the photo changes and no AI draws any pixels.</p>
-        <label for="placement">Where defects go</label>
-        <select id="placement">
-          <option value="both">Own panel or a clean panel of the same color (recommended)</option>
-          <option value="same-panel">Only on its own panel (most realistic)</option>
-          <option value="same-material">Only on clean panels of the same color</option>
-        </select>
+        <p class="small"><b>Where defects go:</b> only onto <b>blank</b> panels of the same color, never back onto a
+          photo that already has defects. Chipping around a drill hole moves just the chip, onto a blank panel's own hole.</p>
         <label for="planColor">Plan's panel color</label>
         <select id="planColor">
           <option value="prefer">Use the scenario's color when there is a defect on it (recommended)</option>
@@ -129,17 +125,16 @@
 <div id="viewer" class="viewer hidden">
   <div class="vtop">
     <div class="vinfo"><b id="vPos"></b> <span id="vCap"></span></div>
-    <div class="seg" id="vWhich"><button data-w="after">New image</button><button data-w="before">Original</button></div>
     <label class="vchk"><input type="checkbox" id="vBox" checked> Red box</label>
     <span class="vote"><button id="vYes">✓ Looks real</button><button id="vNo">✕ Reject</button></span>
     <button id="vClose" class="ghost">Close</button>
   </div>
   <div class="vstage">
     <button id="vPrev" class="vnav" title="Previous (←)">‹</button>
-    <div class="vimg"><div class="vwrap"><img id="viewerImg" alt="" title="Click to flip between new image and original"><span id="vTag" class="rtag"></span></div></div>
+    <div class="vimg"><div class="vwrap"><img id="vImgB" alt=""><span class="rtag orig">Original (before)</span></div><div class="vwrap"><img id="vImgA" alt=""><span class="rtag">New image</span></div></div>
     <button id="vNext" class="vnav" title="Next (→)">›</button>
   </div>
-  <div class="vkeys">Keys: <kbd>A</kbd> looks real · <kbd>R</kbd> reject (both jump to the next one) · <kbd>Space</kbd> flip new / original · <kbd>B</kbd> red box · <kbd>←</kbd> <kbd>→</kbd> previous / next · <kbd>Esc</kbd> close</div>
+  <div class="vkeys">Keys: <kbd>A</kbd> looks real · <kbd>R</kbd> reject (both jump to the next one) · <kbd>B</kbd> red box · <kbd>←</kbd> <kbd>→</kbd> previous / next · <kbd>Esc</kbd> close</div>
 </div>
 <script src="shapes.js"></script>
 <script src="app.js"></script>

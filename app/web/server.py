@@ -168,6 +168,7 @@ def cutout(file: str, i: int):
     return Response(encode(im, ".jpg", 88), media_type="image/jpeg",
                     headers={"X-Traced": "1" if getattr(p, "ok", True) else "0",
                              "X-Reason": getattr(p, "reason", ""),
+                             "X-Hole": "1" if getattr(p, "hole", None) else "0",
                              "Cache-Control": "no-store"})
 
 
@@ -175,23 +176,25 @@ def cutout(file: str, i: int):
 def coverage():
     """What can be generated: for each defect type and panel material, how many checked
     source defects there are, how many checked clean panels of that material, and how many
-    of those defects can also be placed on their own panel (checked outline)."""
+    of those chips surround a hole (they also need a blank panel with a hole)."""
     from collections import defaultdict
     analyzed = analyze.apply_corrections(_analyses())
     bases, sources = generate.build_pools(analyzed, confirmed_only=True)
-    panels = defaultdict(int)
+    panels, holed = defaultdict(int), defaultdict(int)
     for b in bases:
         if b.get("front_face") and b.get("material"):
             panels[b["material"]] += 1
-    cells = defaultdict(lambda: {"sources": 0, "own_panel": 0})
+            holed[b["material"]] += bool(generate.base_holes(b))
+    cells = defaultdict(lambda: {"sources": 0, "hole_chips": 0})
     for t, lst in sources.items():
         for a, i in lst:
             m = a.get("material") or "(no material)"
             cells[(t, m)]["sources"] += 1
-            cells[(t, m)]["own_panel"] += bool(a.get("front_face") and a.get("panel_confirmed"))
+            if "chip" in t.lower():
+                cells[(t, m)]["hole_chips"] += bool(getattr(generate.get_patch(a, i), "hole", None))
     mats = sorted(set(panels) | {m for _, m in cells})
     types = [x.name for x in ref.defects()]
-    return {"materials": mats, "panels": dict(panels), "types": types,
+    return {"materials": mats, "panels": dict(panels), "holed": dict(holed), "types": types,
             "cells": [{"type": t, "material": m, **v} for (t, m), v in cells.items()]}
 
 
@@ -529,7 +532,7 @@ class GenerateRequest(BaseModel):
     strength: float = 0.5
     dry_run: bool = False
     seed: int = 1
-    placement: str = "both"             # both / same-panel / same-material
+    placement: str = "same-material"    # blank panels of the same material (only option)
     plan_color: str = "prefer"          # prefer / strict / ignore
 
 
@@ -551,9 +554,8 @@ def job_generate(r: GenerateRequest):
     args.allow_paid = False          # never from the web app
     args.no_analyze = True           # analysis is its own step (Photos tab)
     args.confirmed_only = True       # only what people checked on the Photos tab
-    if r.placement not in ("both", "same-panel", "same-material"):
-        raise HTTPException(400, "bad placement")
-    args.placement = r.placement
+    # defects only ever go on blank panels: own-panel placement was removed (2026-12-14)
+    args.placement = "same-material"
     if r.plan_color not in ("prefer", "strict", "ignore"):
         raise HTTPException(400, "bad plan_color")
     args.plan_color = r.plan_color

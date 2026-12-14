@@ -48,6 +48,9 @@ SIZE_RULES = [
      (0.07, 0.15)),
 ]
 DEFAULT_SIZE = (0.12, 0.22)
+# A real defect shrunk much below its photographed size loses the fine detail that makes
+# it visible (a scratch at 1/4 size vanishes into the grain). Never shrink it below this.
+MIN_DOWNSCALE = 0.5
 
 # Quality check on every generated image. A defect must stand out from the panel's own
 # texture (grain, weave, speckle) by at least MIN_VISIBILITY (its colour/brightness change

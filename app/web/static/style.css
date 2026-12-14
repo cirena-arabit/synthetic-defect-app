@@ -128,12 +128,16 @@ img.sw { width: 34px; height: 22px; object-fit: cover; border: 1px solid #0003; 
 .btn.disabled { opacity: .5; }
 #runDetail .filters { gap: 12px; flex-wrap: wrap; }
 .scgroup h4 { margin: 18px 0 8px; font-size: 14px; } .scgroup h4 .muted { font-weight: 400; font-size: 12px; margin-left: 6px; }
-.rgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 14px; }
+.rgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(400px, 1fr)); gap: 14px; }
 .rcard { border: 1px solid var(--line); border-radius: 8px; overflow: hidden; background: #fff; }
 .rcard.approved { outline: 3px solid var(--ok); } .rcard.rejected { outline: 3px solid var(--bad); }
 .rcard.rejected .rimg img { opacity: .5; }
 .rimg { position: relative; cursor: zoom-in; background: #222; }
 .rimg img { width: 100%; display: block; }
+/* card: original | new, each cropped to the zoom half of its preview (the rightmost square) */
+.rpair { display: grid; grid-template-columns: 1fr 1fr; gap: 2px; }
+.rhalf { position: relative; aspect-ratio: 1; overflow: hidden; }
+.rhalf img { position: absolute; right: 0; top: 0; height: 100%; width: auto; max-width: none; }
 .rtag { position: absolute; left: 8px; top: 8px; background: #1d1f21d9; color: #fff; font-size: 11.5px; font-weight: 600; padding: 2px 8px; border-radius: 10px; pointer-events: none; }
 .rtag.orig { background: #1f5f8bee; }
 .rverdict { position: absolute; right: 8px; top: 8px; color: #fff; font-size: 11.5px; font-weight: 600; padding: 2px 8px; border-radius: 10px; }
@@ -158,9 +162,9 @@ img.sw { width: 34px; height: 22px; object-fit: cover; border: 1px solid #0003; 
 .viewer .vote button { padding: 6px 14px; font-size: 13.5px; }
 #vClose { color: #ddd; border-color: #555; }
 .vstage { flex: 1; display: flex; align-items: center; gap: 8px; padding: 10px; min-height: 0; }
-.vimg { flex: 1; height: 100%; position: relative; display: flex; align-items: center; justify-content: center; min-width: 0; }
+.vimg { flex: 1; height: 100%; position: relative; display: flex; align-items: center; justify-content: center; gap: 10px; min-width: 0; }
 .vwrap { position: relative; line-height: 0; }
-.vimg img { max-width: calc(100vw - 140px); max-height: calc(100vh - 150px); object-fit: contain; cursor: pointer; display: block; }
+.vimg img { max-width: calc((100vw - 150px) / 2); max-height: calc(100vh - 150px); object-fit: contain; display: block; }
 .vimg .rtag { font-size: 13px; padding: 4px 12px; line-height: 1.4; }
 .vnav { background: #ffffff14; border: 0; color: #fff; font-size: 34px; line-height: 1; width: 48px; height: 96px; border-radius: 8px; flex: none; }
 .vnav:disabled { opacity: .15; }

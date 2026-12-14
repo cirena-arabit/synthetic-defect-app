@@ -31,7 +31,7 @@ function shapesSection(p) {
   return `<label>Shapes <span class="muted small">(click-to-select)</span></label>
     <p class="small muted">${p.kind === "clean"
       ? "Paint the usable panel surface; defects are only placed inside it."
-      : "Outline each defect exactly - this is what gets moved. The panel area is optional (lets the defect move on its own panel)."}</p>
+      : "Outline each defect exactly - this is what gets moved. For a chip around a drill hole, include the chip; the hole itself is left behind automatically."}</p>
     <div class="shapelist">${items.map(([t, st, rv]) => `<button class="ghost shapebtn" data-shape="${t}">
       <span>${esc(shapeName(p, t))}</span>${pill(t, st, rv)}</button>
       ${rv && rv.note ? `<div class="small rvnote ${rv.verdict}">${esc(rv.note)}</div>` : ""}`).join("")}</div>`;

@@ -266,48 +266,6 @@ def _chip_core(lab: np.ndarray, bg_lab: np.ndarray, area: np.ndarray,
     return cv2.GaussianBlur(core.astype(np.float32), (0, 0), 1.0) * (area > 0)
 
 
-def _strip_hole(L: np.ndarray, Lb: np.ndarray, mask: np.ndarray, arc_deg: int = 110):
-    """Chipping around a hole (drill / hardware hole): the hole itself is not the defect.
-    Finds a dark, round hole inside the traced area and returns the chipped rim without
-    it - one section of the rim (arc_deg wide, the most chipped side), so it reads as a
-    chip rather than a halo. Returns (chip_mask, found_hole, chip_ok)."""
-    import math
-    m = (mask > 0).astype(np.uint8)
-    dark = ((L < 0.4 * Lb) & (m > 0)).astype(np.uint8)
-    dark = cv2.morphologyEx(dark, cv2.MORPH_OPEN, np.ones((5, 5), np.uint8))
-    n, lbl, st, cen = cv2.connectedComponentsWithStats(dark)
-    if n < 2:
-        return mask, False, True
-    k = 1 + int(np.argmax(st[1:, cv2.CC_STAT_AREA]))
-    hole = (lbl == k).astype(np.uint8)
-    if hole.sum() < 0.12 * m.sum():
-        return mask, False, True
-    cnts, _ = cv2.findContours(hole, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_NONE)
-    hull = cv2.convexHull(max(cnts, key=cv2.contourArea))
-    hole = np.zeros_like(hole)
-    cv2.drawContours(hole, [hull], -1, 1, -1)
-    per = cv2.arcLength(hull, True)
-    if 4 * math.pi * hole.sum() / max(per * per, 1) < 0.6:
-        return mask, False, True          # dark but not round: a deep chip, keep it all
-    r = math.sqrt(hole.sum() / math.pi)
-    ring = (m > 0) & (cv2.dilate(hole, cv2.getStructuringElement(
-        cv2.MORPH_ELLIPSE, (_odd(r * 0.25),) * 2)) == 0)
-    ys, xs = np.nonzero(ring)
-    if len(xs) < 0.15 * hole.sum():
-        return np.zeros_like(m), True, False   # only a hole with a hairline rim
-    cx, cy = cen[k]
-    ang = (np.degrees(np.arctan2(ys - cy, xs - cx)) + 360) % 360
-    hist = np.bincount(ang.astype(int) % 360, minlength=360)
-    win = np.convolve(np.r_[hist, hist], np.ones(arc_deg), "valid")[:360]
-    a0 = int(np.argmax(win))
-    sel = ((ang - a0) % 360) < arc_deg
-    out = np.zeros_like(m)
-    out[ys[sel], xs[sel]] = 1
-    out = cv2.morphologyEx(out, cv2.MORPH_OPEN, np.ones((3, 3), np.uint8))
-    ok = out.sum() >= 0.1 * hole.sum() and out.sum() >= 30
-    return out, True, ok
-
-
 def _fit_surface(lab: np.ndarray, roi: np.ndarray) -> np.ndarray:
     """Smooth lighting surface: a 2nd-order polynomial per Lab channel fitted to the
     pixels around the box (outside roi), evaluated everywhere."""
@@ -426,7 +384,7 @@ def extract(img: np.ndarray, box, source: str, index: int, dtype: str, on: str,
         (_, _), (a, b), _ = cv2.minAreaRect(np.stack([xs, ys], 1).astype(np.float32))
         ok = max(a, b) / max(1.0, min(a, b)) >= 2.5
     reason = "" if ok else "could not trace the defect"
-    clone, chip_core = False, None
+    clone, chip_core, hole = False, None, None
     if "chip" in (dtype or "").lower() and um is not None and ok:
         # chip outlined by a person: copy exactly that, blended in over a few pixels
         k = max(3, int(0.06 * max(ix1 - ix0, iy1 - iy0))) | 1
@@ -436,6 +394,8 @@ def extract(img: np.ndarray, box, source: str, index: int, dtype: str, on: str,
         if chip_core.sum() < 0.05 * um.sum():   # nothing stands out: trust the outline
             chip_core = cv2.GaussianBlur(um.astype(np.float32), (0, 0), max(1.0, k / 4)) * region
         mask, clone = region, True
+        # chipping around a drill hole: move only the chipped rim, never the hole
+        mask, chip_core, hole, ok, reason = _without_hole(lab, bg_lab, um, mask, chip_core)
     elif "chip" in (dtype or "").lower():
         # Chips expose core material with its own real colour, so they are copied as real
         # pixels and blended in (place.composite_clone), not applied as a brightness
@@ -444,24 +404,20 @@ def extract(img: np.ndarray, box, source: str, index: int, dtype: str, on: str,
         cv2.ellipse(ell, ((ix0 + ix1) // 2, (iy0 + iy1) // 2),
                     (max(2, int((ix1 - ix0) * 0.62)), max(2, int((iy1 - iy0) * 0.62))),
                     0, 0, 360, 1, -1)
-        # chipping around a drill / hardware hole only looks right with the hole, so it
-        # isn't used as a stand-alone chip
-        _, found_hole, _ = _strip_hole(lab[..., 0], bg_lab[..., 0], ell)
-        if found_hole:
-            ok, reason = False, "chipping around a hole"
-        else:
-            mask, ok, reason, clone = ell, True, "", True
-            # how much each pixel is "chip" rather than surface (0..1): copied from the
-            # source where it is chip, the target panel's own surface elsewhere, so no
-            # foreign texture comes along
-            chip_core = _chip_core(lab, bg_lab, ell, roi == 0)
-            if chip_core.sum() < 0.03 * ell.sum():
-                # nothing clearly stands out: fall back to the middle of the checked box
-                bw_, bh_ = ix1 - ix0, iy1 - iy0
-                inner = np.zeros((h, w), np.float32)
-                cv2.ellipse(inner, ((ix0 + ix1) // 2, (iy0 + iy1) // 2),
-                            (max(1, int(bw_ * 0.40)), max(1, int(bh_ * 0.40))), 0, 0, 360, 1.0, -1)
-                chip_core = cv2.GaussianBlur(inner, (0, 0), max(1.0, 0.08 * min(bw_, bh_))) * ell
+        mask, ok, reason, clone = ell, True, "", True
+        # how much each pixel is "chip" rather than surface (0..1): copied from the
+        # source where it is chip, the target panel's own surface elsewhere, so no
+        # foreign texture comes along
+        chip_core = _chip_core(lab, bg_lab, ell, roi == 0)
+        if chip_core.sum() < 0.03 * ell.sum():
+            # nothing clearly stands out: fall back to the middle of the checked box
+            bw_, bh_ = ix1 - ix0, iy1 - iy0
+            inner = np.zeros((h, w), np.float32)
+            cv2.ellipse(inner, ((ix0 + ix1) // 2, (iy0 + iy1) // 2),
+                        (max(1, int(bw_ * 0.40)), max(1, int(bh_ * 0.40))), 0, 0, 360, 1.0, -1)
+            chip_core = cv2.GaussianBlur(inner, (0, 0), max(1.0, 0.08 * min(bw_, bh_))) * ell
+        # chipping around a drill hole: move only the chipped rim, never the hole
+        mask, chip_core, hole, ok, reason = _without_hole(lab, bg_lab, ell, mask, chip_core)
     if not ok:
         # could not trace the defect: never fake it with a blob - the source is skipped
         mask = np.zeros((h, w), np.uint8)
@@ -485,4 +441,32 @@ def extract(img: np.ndarray, box, source: str, index: int, dtype: str, on: str,
     dp.origin = (cx0, cy0, s)        # patch pixel (x, y) = photo ((x / s) + cx0, ...)
     dp.core = chip_core if clone else None
     dp.user_mask = um is not None
+    dp.hole = hole if ok else None    # (cx, cy, r) of the hole it chipped around, patch px
     return dp
+
+
+def _without_hole(lab, bg_lab, traced, mask, core):
+    """If the traced chip surrounds a drill / hardware hole, cut the hole out: only the
+    chipped rim is moved, and it goes around a hole the target panel already has.
+    Returns (mask, core, hole, ok, reason); hole = (cx, cy, r) or None."""
+    from app.holes import source_hole
+    found = source_hole(lab[..., 0], bg_lab[..., 0], traced)
+    if found is None:
+        return mask, core, None, True, ""
+    hm, cx, cy, r = found
+    # a real hole has the traced chip all (or nearly all) the way round it. If not, what
+    # was found is probably dark chipping next to a metal insert: don't guess.
+    t = cv2.dilate(((traced > 0) | (hm > 0)).astype(np.uint8), np.ones((9, 9), np.uint8))
+    ang = np.linspace(0, 2 * np.pi, 72, endpoint=False)
+    xs = np.clip((cx + 1.1 * r * np.cos(ang)).astype(int), 0, t.shape[1] - 1)
+    ys = np.clip((cy + 1.1 * r * np.sin(ang)).astype(int), 0, t.shape[0] - 1)
+    if t[ys, xs].mean() < 0.55:      # 2026-12-14: real hole chips 0.62+, insert case 0.46
+        return (np.zeros_like(mask), core, None, False,
+                "chipping around a hole or insert that couldn't be separated from it")
+    k = max(3, int(0.06 * r)) | 1
+    keep = cv2.dilate(hm, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (k, k))) == 0
+    rim = (mask > 0) & keep
+    core = core * keep
+    if rim.sum() < 0.08 * hm.sum() or core.max() < 0.3:
+        return np.zeros_like(mask), core, None, False, "only a hole, no chipping around it"
+    return rim.astype(np.uint8), core.astype(np.float32), (cx, cy, r), True, ""

@@ -117,6 +117,12 @@ def get_patch(a: dict, i: int) -> DefectPatch:
         return _PATCHES[key]
 
 
+def base_holes(b: dict) -> list:
+    """The drill / hardware holes in a blank panel photo (cached)."""
+    from app.holes import find_holes
+    return find_holes(b["file"], PHOTOS.get(b["file"]), b.get("front_face"))
+
+
 def usable(src) -> bool:
     """Could the defect actually be traced? (Never fake it with a blob.)"""
     return bool(getattr(get_patch(*src), "ok", True))
@@ -137,6 +143,8 @@ class Job:
     same_panel: bool = False          # placed on the defect's own panel (base = its photo)
     fallback: tuple | None = None     # (bases, weights, mismatches): same-color panels to use
                                       # if it doesn't fit on its own panel
+    alternates: tuple = ()            # other (source, base, same_panel, mismatch, fallback)
+                                      # choices to try if this source doesn't fit anywhere
 
 
 def pair_weights(src, bases, log=None) -> tuple[list[float], list[float]]:
@@ -201,6 +209,30 @@ def placement_options(src, sc_bases, mode: str):
     return own, others
 
 
+def _choose_base(src, opt, r: random.Random, args):
+    """Where to put this source defect: (base, same_panel, mismatch, fallback).
+    opt = (own panel allowed, clean panels of the same material)."""
+    own, others = opt
+    base, same_panel, mm, fb = None, False, None, None
+    if own and (not others or r.random() < 0.5):
+        base, same_panel, mm = src[0], True, 0.0
+        if others and not args.dry_run:
+            key = (src[0]["file"], src[1], tuple(b["file"] for b in others))
+            if key not in _PAIRS:
+                _PAIRS[key] = pair_weights(src, others)
+            fb = (others, *_PAIRS[key])
+    elif len(others) > 1 and not args.dry_run:
+        key = (src[0]["file"], src[1], tuple(b["file"] for b in others))
+        if key not in _PAIRS:
+            _PAIRS[key] = pair_weights(src, others)
+        w, mms = _PAIRS[key]
+        j = r.choices(range(len(others)), weights=w)[0]
+        base, mm = others[j], mms[j]
+    else:
+        base = r.choice(others)
+    return base, same_panel, mm, fb
+
+
 def plan_jobs(scenarios, bases, sources, args) -> tuple[list[Job], list[dict]]:
     jobs, skipped = [], []
     methods = args.method
@@ -232,11 +264,19 @@ def plan_jobs(scenarios, bases, sources, args) -> tuple[list[Job], list[dict]]:
                             placement_options(s, sc_bases, mode)[1]) for s in srcs}
         else:
             opts = {id(s): placement_options(s, sc_bases, mode) for s in srcs}
+        if not args.dry_run:
+            for s_ in srcs:
+                if getattr(get_patch(*s_), "hole", None):
+                    # chipping around a hole: only the rim moves, onto a blank panel that
+                    # has a hole of its own (never on a face without one, never on an edge)
+                    own_, others_ = opts[id(s_)]
+                    opts[id(s_)] = (False, [] if sc.is_edge else
+                                    [b for b in others_ if base_holes(b)])
         placeable = [s for s in srcs if opts[id(s)][0] or opts[id(s)][1]]
         if srcs and not placeable:
             skipped.append({"scenario_id": sc.id, "reason":
-                            f"no clean panel of the same material as any '{sc.defect_type}' "
-                            "defect, and no checked panel outline on those defect photos"})
+                            f"no blank panel of the same material as any '{sc.defect_type}' "
+                            "defect (chips around a hole also need a blank panel with a hole)"})
             continue
         srcs = placeable
         # the plan names a panel color per scenario: use defects on that color when we can
@@ -259,29 +299,19 @@ def plan_jobs(scenarios, bases, sources, args) -> tuple[list[Job], list[dict]]:
                 if base is None:
                     continue
             else:
-                own, others = opts[id(src)]
-                fb = None
-                if own and (not others or r.random() < 0.5):
-                    base, same_panel, mm = src[0], True, 0.0
-                    if others and not args.dry_run:
-                        key = (src[0]["file"], src[1], tuple(b["file"] for b in others))
-                        if key not in _PAIRS:
-                            _PAIRS[key] = pair_weights(src, others)
-                        fb = (others, *_PAIRS[key])
-                elif len(others) > 1 and not args.dry_run:
-                    key = (src[0]["file"], src[1], tuple(b["file"] for b in others))
-                    if key not in _PAIRS:
-                        _PAIRS[key] = pair_weights(src, others)
-                    w, mms = _PAIRS[key]
-                    j = r.choices(range(len(others)), weights=w)[0]
-                    base, mm = others[j], mms[j]
-                else:
-                    base = r.choice(others)
+                base, same_panel, mm, fb = _choose_base(src, opts[id(src)], r, args)
+            # substitutes, in random order, if this source turns out not to fit anywhere
+            alts = ()
+            if src is not None and not args.dry_run:
+                rest = [s_ for s_ in srcs if s_ is not src]
+                r.shuffle(rest)
+                alts = tuple(rest[:4])
             for m in methods:
                 if m != "openai" and src is None:
                     continue
                 jobs.append(Job(sc, k + 1, m, base, src, seed, mm, same_panel,
-                                fb if src is not None else None))
+                                fb if src is not None else None,
+                                tuple((s_, opts[id(s_)]) for s_ in alts)))
     return jobs, skipped
 
 
@@ -352,11 +382,20 @@ def run_job(job: Job, out_dir: Path, args) -> dict:
     from app.match import visibility
     # Only the free local methods are retried; a paid image call is never repeated.
     n_try = RETRIES if job.method == "classical" else 1
+    holes = base_holes(job.base) if getattr(patch, "hole", None) else None
     best = None
     for attempt in range(n_try):
         grow = RETRY_GROW[min(attempt, len(RETRY_GROW) - 1)]
         r_ = rng if attempt == 0 else random.Random(job.seed * 7919 + attempt)
-        res = _attempt(job, args, base, quad, patch, sc, r_, light, avoid, fixed_scale, grow)
+        res = _attempt(job, args, base, quad, patch, sc, r_, light, avoid, fixed_scale, grow,
+                       holes)
+        if res is None and fixed_scale is not None:
+            # own panel: the defect at its real photographed size is often longer than the
+            # plan's zone (a 1600 px scratch vs a 600 px "Top Left"); size it by the plan instead
+            res = _attempt(job, args, base, quad, patch, sc, r_, light, avoid, None, grow,
+                           holes)
+            if res is not None:
+                res[5]["placement"] = "own panel (resized to fit zone)"
         if res is None:
             continue
         img, label, pl, pattern, placements, extra = res
@@ -389,10 +428,29 @@ def run_job(job: Job, out_dir: Path, args) -> dict:
             j = random.Random(job.seed).choices(range(len(others)), weights=w)[0]
             return run_job(dataclasses.replace(job, base=others[j], mismatch=mms[j],
                                                same_panel=False, fallback=None), out_dir, args)
-        return {**row, "qc": "fail", "qc_reason": "could not fit the defect in the zone"}
+        if job.alternates:
+            # this defect has no room anywhere it may go: use another real defect of the type
+            return _run_alternate(job, out_dir, args)
+        if job.same_panel:
+            why = (f"no free space in the {sc.zone or 'chosen'} zone of its own photo (the "
+                   "defects already there are in the way) and no clean panel of the same "
+                   "material to use instead")
+        elif holes is not None:
+            why = "no hole on that blank panel suits this chip (hole sizes too different)"
+        else:
+            why = f"could not fit the defect in the {sc.zone or 'chosen'} zone"
+        return {**row, "qc": "fail", "qc_reason": why}
     (_, vis, img, label, pl, pattern, placements, extra, inside, qc, reason,
      attempt, grow) = best
+    if qc != "pass" and job.alternates and job.method == "classical":
+        # too faint even after the retries: another real defect of the type may show up
+        # better. If none does, this (best) attempt is the one kept below.
+        alt = _run_alternate(job, out_dir, args)
+        if alt.get("qc") == "pass":
+            return alt
     row.update(extra)
+    if holes is not None:
+        row["placement"] += " (around one of its holes)"
     row.update(center=f"{pl.center[0]:.0f},{pl.center[1]:.0f}", angle_deg=f"{pl.angle:.1f}",
                scale=f"{pl.scale:.3f}", pattern=pattern, copies=len(placements),
                surface_mismatch="" if job.mismatch is None else f"{job.mismatch:.2f}",
@@ -417,11 +475,23 @@ def run_job(job: Job, out_dir: Path, args) -> dict:
             "seconds": f"{time.time() - t0:.1f}"}
 
 
-def _attempt(job, args, base, quad, patch, sc, rng, light, avoid, fixed_scale, grow):
+def _run_alternate(job: Job, out_dir: Path, args) -> dict:
+    """Run the job again with the next substitute source defect."""
+    (src2, opt2), rest = job.alternates[0], job.alternates[1:]
+    r2 = random.Random(job.seed * 31 + len(rest))
+    base2, same2, mm2, fb2 = _choose_base(src2, opt2, r2, args)
+    return run_job(dataclasses.replace(job, source=src2, base=base2, same_panel=same2,
+                                       mismatch=mm2, fallback=fb2, alternates=rest),
+                   out_dir, args)
+
+
+def _attempt(job, args, base, quad, patch, sc, rng, light, avoid, fixed_scale, grow,
+             holes=None):
     """One try at placing and blending the defect. Returns (image, label, first placement,
     pattern, placements, extra manifest fields) or None if it doesn't fit the zone."""
     pattern, placements = plan_pattern(base.shape, quad, patch, sc, rng, light=light,
-                                       avoid=avoid, fixed_scale=fixed_scale, grow=grow)
+                                       avoid=avoid, fixed_scale=fixed_scale, grow=grow,
+                                       holes=holes)
     if not placements:
         return None
     pl = placements[0]
@@ -602,10 +672,10 @@ def build_parser() -> argparse.ArgumentParser:
                    help="QC: minimum mean brightness change inside the defect")
     p.add_argument("--workers", type=int, default=4, help="parallel jobs (method openai only)")
     p.add_argument("--seed", type=int, default=1)
-    p.add_argument("--placement", default="both",
-                   choices=["both", "same-panel", "same-material", "any"],
-                   help="where defects go: their own panel, clean panels of the same material, "
-                        "both (default), or any clean panel (old behaviour)")
+    p.add_argument("--placement", default="same-material", choices=["same-material", "any"],
+                   help="which blank panels defects go on: the same material as the defect's "
+                        "own panel (default) or any blank panel. A defect photo is never "
+                        "used as the base.")
     p.add_argument("--plan-color", default="prefer", choices=["prefer", "strict", "ignore"],
                    help="use defects/panels of the scenario's color from the plan: prefer "
                         "(default; else any color pair), strict (skip if none), ignore")

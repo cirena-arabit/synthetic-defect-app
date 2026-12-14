@@ -24,7 +24,7 @@ from dataclasses import dataclass
 import cv2
 import numpy as np
 
-from app.config import DEFAULT_SIZE, SIZE_RULES
+from app.config import DEFAULT_SIZE, MIN_DOWNSCALE, SIZE_RULES
 from app.defects import DefectPatch
 
 FACE_ZONES = [["Top Left", "Middle Top", "Top Right"],
@@ -49,6 +49,7 @@ class Placement:
     gap: list | None = None       # "interrupted": stretches of the defect to hide,
                                   # [(t0, t1), ...] as fractions 0..1 along its length
     light_match: float | None = None   # how well its shadows match the photo's light (-1..1)
+    hole: tuple | None = None     # chips around a hole: (cx, cy, r) of the target's own hole
 
 
 # ---------------------------------------------------------------------------
@@ -123,6 +124,10 @@ def plan_placement(base_shape, quad, patch: DefectPatch, scenario, rng: random.R
         return None
     _, _, defect_len, defect_wid, _, _ = geom
     scale = min(target_len * scale_mult / defect_len, MAX_UPSCALE)  # bigger looks blurry
+    if patch.source != "(text only)":
+        # shrinking a real defect a lot wipes out its detail: keep at least MIN_DOWNSCALE
+        real = 1.0 / patch.origin[2] if getattr(patch, "origin", None) else 1.0   # patch -> photo px
+        scale = max(scale, MIN_DOWNSCALE * real * scale_mult)
     if fixed_scale is not None:
         scale = fixed_scale * scale_mult
     if scenario.is_edge:   # a defect on an edge can't be wider than the edge
@@ -213,10 +218,23 @@ def make_placement(patch: DefectPatch, center, deg: float, scale: float, flip: b
 
 
 def fits(pl: Placement, patch: DefectPatch, base_shape, inside) -> bool:
-    warped = cv2.warpAffine((placed_alpha(patch, pl) > 0.3).astype(np.uint8), pl.matrix,
-                            (base_shape[1], base_shape[0]), flags=cv2.INTER_NEAREST)
-    n = int(warped.sum())
-    return n > 0 and int((warped & inside).sum()) >= 0.98 * n
+    # warp only into the defect's bounding box: a full-photo warp per try was very slow
+    m = (placed_alpha(patch, pl) > 0.3).astype(np.uint8)
+    ph, pw = m.shape
+    corners = np.array([[0, 0, 1], [pw, 0, 1], [0, ph, 1], [pw, ph, 1]], float) @ pl.matrix.T
+    x0, y0 = np.floor(corners.min(0)).astype(int) - 1
+    x1, y1 = np.ceil(corners.max(0)).astype(int) + 1
+    M = pl.matrix.copy()
+    M[:, 2] -= (x0, y0)
+    warped = cv2.warpAffine(m, M, (int(x1 - x0), int(y1 - y0)), flags=cv2.INTER_NEAREST)
+    # as before: only the part on the photo counts (the panel may run past the frame)
+    H, W = base_shape[:2]
+    cx0, cy0, cx1, cy1 = max(x0, 0), max(y0, 0), min(x1, W), min(y1, H)
+    if cx1 <= cx0 or cy1 <= cy0:
+        return False
+    w = warped[cy0 - y0:cy1 - y0, cx0 - x0:cx1 - x0]
+    n = int(w.sum())
+    return n > 0 and int((w & inside[cy0:cy1, cx0:cx1]).sum()) >= 0.98 * n
 
 
 def placed_alpha(patch: DefectPatch, pl: Placement) -> np.ndarray:
@@ -261,13 +279,47 @@ def pattern_of(scenario) -> tuple[str, int | None]:
     return "single", n
 
 
+def place_at_hole(base_shape, quad, patch: DefectPatch, holes, rng: random.Random,
+                  light=None, avoid: np.ndarray | None = None) -> Placement | None:
+    """Chipping around a hole: put the chipped rim around one of the target panel's own
+    holes, scaled so the source's hole matches that hole, turned to a random side."""
+    hcx, hcy, hr = patch.hole
+    real = 1.0 / patch.origin[2] if getattr(patch, "origin", None) else 1.0
+    inside = quad_mask(base_shape, quad)
+    if avoid is not None:
+        inside = inside & (avoid == 0)
+    dcx, dcy = _patch_geom(patch)[:2]
+    order = list(holes)
+    rng.shuffle(order)
+    for bx, by, br in order:
+        scale = br / hr
+        if not (0.4 <= scale / real <= 2.5):     # hole sizes too different to look right
+            continue
+        for _ in range(6):
+            deg = rng.uniform(0, 360)
+            deg, flip, lm = orient(patch, (bx, by), deg, scale, light, rng)
+            pl = make_placement(patch, (bx, by), deg, scale, flip)
+            # move it so the source hole's center lands on the target hole's center
+            pl.matrix[:, 2] += np.array([bx, by]) - pl.matrix @ np.array([hcx, hcy, 1.0])
+            c = pl.matrix @ np.array([dcx, dcy, 1.0])
+            pl.center = (float(c[0]), float(c[1]))
+            pl.hole, pl.light_match = (bx, by, br), lm
+            if fits(pl, patch, base_shape, inside):
+                return pl
+    return None
+
+
 def plan_pattern(base_shape, quad, patch: DefectPatch, scenario,
                  rng: random.Random, light=None, avoid: np.ndarray | None = None,
                  fixed_scale: float | None = None,
-                 grow: float = 1.0) -> tuple[str, list[Placement]]:
+                 grow: float = 1.0, holes=None) -> tuple[str, list[Placement]]:
     """The scenario's pattern as a list of placements of the same real defect.
     `light`: direction towards the light in the target photo (or None).
-    `grow`: make the defect this much bigger than the plan's size (retries of faint ones)."""
+    `grow`: make the defect this much bigger than the plan's size (retries of faint ones).
+    `holes`: the target panel's holes; chips around a hole only go around one of them."""
+    if getattr(patch, "hole", None):
+        pl = place_at_hole(base_shape, quad, patch, holes or [], rng, light, avoid)
+        return "around a hole", ([pl] if pl else [])
     kind, n = pattern_of(scenario)
     primary = plan_placement(base_shape, quad, patch, scenario, rng,
                              scale_mult=(0.65 if kind == "cluster" else 1.0) * grow, light=light,
@@ -448,26 +500,42 @@ def composite_clone(base: np.ndarray, patch: DefectPatch, pl: Placement, quad,
     m = (cv2.warpAffine(patch.alpha, Ml, size) > 0.3).astype(np.uint8) * 255
     m[:2, :] = m[-2:, :] = 0
     m[:, :2] = m[:, -2:] = 0
+    if pl.hole:     # never paint over the target's own hole
+        bx, by, br = pl.hole
+        cv2.circle(m, (int(round(bx - x0)), int(round(by - y0))), int(br), 0, -1)
     if m.sum() == 0:
         return base, np.zeros((H, W), np.float32)
-    core = getattr(patch, "core", None)
-    if core is not None:
-        # source pixels only where it is chip; the target's own surface around it
-        w = cv2.warpAffine(core, Ml, size)[..., None]
-        if w.max() < 0.2:
-            return base, np.zeros((H, W), np.float32)
-        src = (w * src + (1 - w) * base[y0:y1, x0:x1]).astype(np.uint8)
     sig = 0.0
     if match_focus:
+        # blur only the copied source pixels to the target's focus; the target's own
+        # surface mixed in below must keep its texture (else a smooth smear appears)
         from app.match import focus_blur
         sig = focus_blur(patch, pl.scale, base, pl.center, int(max(size)))
         if sig > 0:
             src = cv2.GaussianBlur(src, (0, 0), sig)
     pl.focus_blur = sig
+    core = getattr(patch, "core", None)
+    if core is not None:
+        # source pixels only where it is chip; the target's own surface around it
+        w = cv2.warpAffine(core, Ml, size)
+        if w.max() < 0.2:
+            return base, np.zeros((H, W), np.float32)
+        if pl.hole:
+            # around a hole the traced area is mostly plain surface: blend only near the chip
+            near = cv2.dilate((w > 0.05).astype(np.uint8), np.ones((9, 9), np.uint8))
+            m = m * near
+            if m.sum() == 0:
+                return base, np.zeros((H, W), np.float32)
+        src = (w[..., None] * src + (1 - w[..., None]) * base[y0:y1, x0:x1]).astype(np.uint8)
     ys, xs = np.nonzero(m)
     c = (x0 + (xs.min() + xs.max()) // 2, y0 + (ys.min() + ys.max()) // 2)
     # seamlessClone overwrites the mask it is given: pass a copy, `m` is needed below
     out = cv2.seamlessClone(src, base, m.copy(), c, cv2.NORMAL_CLONE)
+    # seamlessClone also repaints what the mask encloses (a hole inside a ring-shaped
+    # chip): keep the target's own pixels everywhere outside the mask
+    keep = np.ones((H, W), bool)
+    keep[y0:y1, x0:x1] = m == 0
+    out[keep] = base[keep]
     # label: where the photo visibly changed, inside the blended area
     diff = cv2.absdiff(cv2.cvtColor(out, cv2.COLOR_BGR2LAB), cv2.cvtColor(base, cv2.COLOR_BGR2LAB))
     d = diff[..., 0].astype(np.float32) + diff[..., 1] + diff[..., 2]

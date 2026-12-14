@@ -241,14 +241,14 @@ async function loadCutouts(p) {
       const r = await fetch(`/api/cutout?i=${i}&file=${encodeURIComponent(file)}`);
       if (editor.file !== file) return;              // moved on to another photo
       if (!r.ok) { el.innerHTML = ""; continue; }
-      const ok = r.headers.get("X-Traced") === "1";
+      const ok = r.headers.get("X-Traced") === "1", atHole = r.headers.get("X-Hole") === "1";
       const why = r.headers.get("X-Reason") || "";
       const url = URL.createObjectURL(await r.blob());
       const d = p.defects.find(x => String(x.index) === String(i));
       el.innerHTML = `<img src="${url}" alt="">` + (ok
-        ? `<span class="small muted">Red = what gets transplanted${d && d.mask ? " (your saved outline)" : " (automatic - if it's off, fix it under Shapes)"}.</span>`
+        ? `<span class="small muted">Red = what gets transplanted${d && d.mask ? " (your saved outline)" : " (automatic - if it's off, fix it under Shapes)"}.${atHole ? " <b>Chipping around a hole:</b> only the chip moves (the hole stays behind), onto a blank panel that has a hole." : ""}</span>`
         : why.includes("hole")
-          ? `<span class="small warnt">Chipping around a hole - skipped automatically. To use it, outline it under Shapes.</span>`
+          ? `<span class="small warnt">${why.includes("insert") ? "Chipping around a hole or metal insert that couldn't be separated from it - not used. Outline just the chip under Shapes to use it." : "Only a hole, with no chipping around it - not used."}</span>`
           : `<span class="small warnt">Couldn't trace this defect automatically, so it won't be used. Outline it under Shapes below.</span>`);
     } catch (e) { el.innerHTML = ""; }
   }
@@ -406,7 +406,7 @@ async function startGenerate(dry) {
   }
   try {
     await api("/api/job/generate", { method: "POST", body: {
-      scenarios: ids, types, faces, count, methods, dry_run: dry, placement: $("#placement").value, plan_color: $("#planColor").value } });
+      scenarios: ids, types, faces, count, methods, dry_run: dry, plan_color: $("#planColor").value } });
     pollSoon();
   } catch (e) { alert(e.message); }
 }
@@ -425,14 +425,18 @@ async function loadCoverage() {
       h += `<tr><td>${esc(m)}</td><td class="${np ? "" : "gap"}">${np}</td>` + types.map(t => {
         const x = cell(t, m);
         if (!x) return `<td class="none">-</td>`;
-        const ok = np || x.own_panel;
-        return `<td class="${ok ? "good" : "gap"}" title="${x.sources} defect(s); ${x.own_panel} with checked outline (own panel); ${np} clean panel(s)">${x.sources}${x.own_panel ? ` <span class="muted">(${x.own_panel} own)</span>` : ""}</td>`;
+        const nh = (c.holed || {})[m] || 0, hc = x.hole_chips || 0;
+        // chips around a hole need a blank panel with a hole; the rest any blank panel
+        const usable = np ? x.sources - (nh ? 0 : hc) : 0;
+        const cls = usable === x.sources ? "good" : usable ? "" : "gap";
+        return `<td class="${cls}" title="${x.sources} defect(s)${hc ? `, ${hc} of them chipping around a hole` : ""}; ${np} blank panel(s), ${nh} with a hole">${x.sources}${hc ? ` <span class="muted">(${hc} at hole${nh ? "" : ", no holed panel"})</span>` : ""}</td>`;
       }).join("") + `</tr>`;
     }
     el.innerHTML = h + `</tbody></table>
-      <p class="small muted">Number = confirmed defects of that type on that color ("own" = can also move on its own panel). "≈" = color not confirmed yet.
-      <span class="gapk">Red</span>: no checked clean panel of that color and no own-panel outline, so those defects can't be used yet.
-      Fix by photographing clean panels of that color, or checking the outline on the defect photo.</p>`;
+      <p class="small muted">Number = confirmed defects of that type on that color. Defects only go on <b>blank</b> panels of the same color.
+      "at hole" = chipping around a drill hole: only the chip moves, and only onto a blank panel that has a hole. "≈" = color not confirmed yet.
+      <span class="gapk">Red</span>: no blank panel of that color (or, for chips at a hole, none with a hole), so those defects can't be used yet.
+      Fix by photographing blank panels of that color.</p>`;
   } catch (e) { el.innerHTML = `<p class="muted small">${esc(e.message)}</p>`; }
 }
 $("#dryBtn").onclick = () => startGenerate(true);
@@ -460,7 +464,7 @@ async function openRun(name) {
   state.run = name;
   $$(".runitem").forEach(el => el.classList.toggle("on", el.dataset.run === name));
   const d = await api(`/api/runs/${name}`);
-  if (rv.name !== name) { rv.filter = "all"; rv.show = {}; }
+  if (rv.name !== name) rv.filter = "all";
   Object.assign(rv, { name, rows: d.rows, skipped: d.skipped });
   renderRun();
 }
@@ -493,7 +497,7 @@ function renderRun() {
       <div class="seg" id="rvFilter">${[["all", "All"], ["todo", "To review"], ["approved", "Approved"], ["rejected", "Rejected"]]
         .concat(n.auto ? [["auto", "Failed auto-check"]] : [])
         .map(([k, t]) => `<button data-f="${k}" class="${rv.filter === k ? "on" : ""}" ${k === "auto" ? 'title="Defects the app judged too faint or too small to see. Not counted; you can still approve one if it looks fine."' : ""}>${t} (${n[k]})</button>`).join("")}</div>
-      <span class="small muted">Each card shows the <b>new image</b>; flip to <b>Original</b> to compare. Left = whole panel, right = zoom on the red box.</span>
+      <span class="small muted">Each card shows the <b>original</b> and the <b>new image</b> side by side, zoomed in on the defect. Click a card to see the whole panels.</span>
     </div>
     ${Object.entries(groups).map(([sid, rs]) => `<div class="scgroup"><h4>${esc(sid)}
         <span class="muted">${esc([rs[0].defect_type, rs[0].appearance, rs[0].face, rs[0].zone, rs[0].orientation, rs[0].size].filter(Boolean).join(" · "))}</span></h4>
@@ -514,7 +518,6 @@ function renderRun() {
     const file = el.dataset.file;
     if (!file) return;
     $$("[data-v]", el).forEach(b => b.onclick = () => vote(file, b.dataset.v));
-    $$("[data-show]", el).forEach(b => b.onclick = () => { rv.show[file] = b.dataset.show; updateCard(file); });
     $(".rimg", el).onclick = () => openViewer(file);
   });
 }
@@ -528,20 +531,18 @@ function notMade(rs) {
 
 const shortQc = s => /texture/.test(s) ? "lost in texture" : /small/.test(s) ? "too small" : /faint/.test(s) ? "too faint" : "auto-check failed";
 
-function cardSrc(r) {
-  return rv.show[r.file] === "before"
-    ? `/api/runs/${rv.name}/before?file=${encodeURIComponent(r.file)}`
-    : `/runs/${rv.name}/${esc(r.preview)}`;
-}
+// the review previews are "whole panel | 400px zoom"; the card shows just the zooms, side by side
+const beforeSrc = r => `/api/runs/${rv.name}/before?file=${encodeURIComponent(r.file)}`;
+const afterSrc = r => `/runs/${rv.name}/${esc(r.preview)}`;
 
 function runCard(r) {
-  const v = r.review, before = rv.show[r.file] === "before";
+  const v = r.review;
   return `<div class="rcard ${v}" data-file="${esc(r.file)}">
-    <div class="rimg" title="Click to open full screen"><img loading="lazy" src="${cardSrc(r)}" alt="">
-      <span class="rtag ${before ? "orig" : ""}">${before ? "Original (before)" : "New image"}</span>
+    <div class="rimg rpair" title="Click to open full screen">
+      <div class="rhalf"><img loading="lazy" src="${beforeSrc(r)}" alt=""><span class="rtag orig">Original</span></div>
+      <div class="rhalf"><img loading="lazy" src="${afterSrc(r)}" alt=""><span class="rtag">New</span></div>
       ${v ? `<span class="rverdict ${v}">${v === "approved" ? "✓ Approved" : "✕ Rejected"}</span>` : ""}</div>
     <div class="rbar">
-      <div class="seg mini"><button data-show="after" class="${before ? "" : "on"}">New</button><button data-show="before" class="${before ? "on" : ""}">Original</button></div>
       ${r.qc === "pass" ? "" : `<span class="pill warn" title="${esc(r.qc_reason)}">⚠ ${esc(shortQc(r.qc_reason))}</span>`}
       <span class="vote"><button data-v="approved" class="${v === "approved" ? "yes" : "off"}">✓ Looks real</button><button data-v="rejected" class="${v === "rejected" ? "no" : "off"}">✕ Reject</button></span>
     </div>
@@ -558,7 +559,6 @@ function updateCard(file) {
   const fresh = tmp.firstElementChild;
   el.replaceWith(fresh);
   $$("[data-v]", fresh).forEach(b => b.onclick = () => vote(file, b.dataset.v));
-  $$("[data-show]", fresh).forEach(b => b.onclick = () => { rv.show[file] = b.dataset.show; updateCard(file); });
   $(".rimg", fresh).onclick = () => openViewer(file);
 }
 
@@ -577,12 +577,13 @@ async function vote(file, verdict, toggle = true) {
 let rvDirty = false;
 
 // ---------------------------------------------------------------- full-screen reviewer
-const viewer = { open: false, list: [], file: null, which: "after", box: true };
+// original and new image side by side; the red box marks the defect on both
+const viewer = { open: false, list: [], file: null, box: true };
 
 function openViewer(file) {
   viewer.list = rvVisible().map(r => r.file);
   if (!viewer.list.includes(file)) viewer.list = rv.rows.filter(r => r.file && qcOk(r)).map(r => r.file);
-  viewer.file = file; viewer.which = "after"; viewer.open = true;
+  viewer.file = file; viewer.open = true;
   $("#viewer").classList.remove("hidden");
   renderViewer();
 }
@@ -594,45 +595,42 @@ function closeViewer() {
 function stepViewer(dir) {
   const i = viewer.list.indexOf(viewer.file) + dir;
   if (i < 0 || i >= viewer.list.length) return false;
-  viewer.file = viewer.list[i]; viewer.which = "after";
+  viewer.file = viewer.list[i];
   renderViewer();
   return true;
+}
+function viewerSrc(r, which) {
+  const f = encodeURIComponent(r.file);
+  if (viewer.box) return `/api/runs/${rv.name}/marked?file=${f}&which=${which}`;
+  return which === "after" ? `/runs/${rv.name}/${r.file.replace(/\\/g, "/")}`
+    : `/api/photo?file=${encodeURIComponent(r.base_photo)}&w=2400`;
 }
 function renderViewer() {
   const r = rv.rows.find(x => x.file === viewer.file);
   if (!r) return closeViewer();
   const i = viewer.list.indexOf(r.file), n = viewer.list.length;
-  const f = encodeURIComponent(r.file);
-  const src = viewer.box ? `/api/runs/${rv.name}/marked?file=${f}&which=${viewer.which}`
-    : viewer.which === "after" ? `/runs/${rv.name}/${r.file.replace(/\\/g, "/")}`
-    : `/api/photo?file=${encodeURIComponent(r.base_photo)}&w=2400`;
-  $("#viewerImg").src = src;
+  $("#vImgB").src = viewerSrc(r, "before");
+  $("#vImgA").src = viewerSrc(r, "after");
   $("#vPos").textContent = `${i + 1} of ${n}`;
   $("#vCap").textContent = `${r.scenario_id} · ${[r.defect_type, r.zone, r.size].filter(Boolean).join(" · ")}`;
-  $("#vTag").textContent = viewer.which === "after" ? "New image" : "Original (before)";
-  $("#vTag").classList.toggle("orig", viewer.which === "before");
-  $$("#vWhich button").forEach(b => b.classList.toggle("on", b.dataset.w === viewer.which));
   $("#vBox").checked = viewer.box;
   $("#vYes").className = r.review === "approved" ? "yes" : "off";
   $("#vNo").className = r.review === "rejected" ? "no" : "off";
   $("#vPrev").disabled = i <= 0; $("#vNext").disabled = i >= n - 1;
-  // warm the cache for the other side so flipping is instant
-  const other = viewer.which === "after" ? "before" : "after";
-  if (viewer.box) new Image().src = `/api/runs/${rv.name}/marked?file=${f}&which=${other}`;
+  // warm the cache for the next pair so stepping forward is quick
+  const nx = rv.rows.find(x => x.file === viewer.list[i + 1]);
+  if (nx) { new Image().src = viewerSrc(nx, "before"); new Image().src = viewerSrc(nx, "after"); }
 }
 async function viewerVote(verdict) {
   await vote(viewer.file, verdict, false);
   if (!stepViewer(1)) renderViewer();              // move on to the next image
 }
-const flipViewer = () => { viewer.which = viewer.which === "after" ? "before" : "after"; renderViewer(); };
-$$("#vWhich button").forEach(b => b.onclick = () => { viewer.which = b.dataset.w; renderViewer(); });
 $("#vBox").onchange = e => { viewer.box = e.target.checked; renderViewer(); };
 $("#vYes").onclick = () => viewerVote("approved");
 $("#vNo").onclick = () => viewerVote("rejected");
 $("#vPrev").onclick = () => stepViewer(-1);
 $("#vNext").onclick = () => stepViewer(1);
 $("#vClose").onclick = closeViewer;
-$("#viewerImg").onclick = flipViewer;
 $("#viewer").onclick = e => { if (e.target.id === "viewer" || e.target.classList.contains("vstage")) closeViewer(); };
 document.addEventListener("keydown", e => {
   if (!viewer.open) return;
@@ -640,7 +638,6 @@ document.addEventListener("keydown", e => {
   if (k === "escape") closeViewer();
   else if (k === "arrowright") stepViewer(1);
   else if (k === "arrowleft") stepViewer(-1);
-  else if (k === " " || k === "o") flipViewer();
   else if (k === "b") { viewer.box = !viewer.box; renderViewer(); }
   else if (k === "a") viewerVote("approved");
   else if (k === "r") viewerVote("rejected");
