@@ -1,1 +1,1 @@
-"# synthetic-defect-app" 
+# synthetic-defect-app
